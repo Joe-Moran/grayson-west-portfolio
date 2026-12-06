@@ -23,7 +23,7 @@ export default function HeaderNavMenu(props: HeaderNavMenuProps) {
 
   return (
     <>
-      <HeaderNavMenuDesktop currentPath={props.currentPath}>
+      <HeaderNavMenuDesktop>
         {NavListItems}
       </HeaderNavMenuDesktop>
 
@@ -62,7 +62,7 @@ const toListItemNavLink =
       disciplineForPath !== undefined && disciplineForPath === currentDiscipline;
 
     return (
-      <li key={index} className={isActiveDiscipline ? 'nav-item--active-discipline' : ''}>
+      <li key={index} className={isActiveDiscipline || isCurrent ? 'nav-item--active-discipline' : ''}>
         <span className="nav-item-inner">
           <HeaderNavMenuNavLink
             path={item.path}
@@ -73,13 +73,15 @@ const toListItemNavLink =
           />
 
           {/* ✅ Attach dropdown to the ACTIVE discipline link */}
-          {isActiveDiscipline && (
+          {isDisciplineLink && (
             <span className="nav-discipline-anchor">
+              {isActiveDiscipline ? (
               <HeaderDisciplineMenu
                 pages={disciplineSubpages[currentDiscipline]}
                 elementId={`discipline-${currentDiscipline}-menu`}
                 currentPath={currentPath}
               />
+              ) : <span className="nav-dropdown-placeholder" aria-hidden="true" />}
             </span>
           )}
         </span>

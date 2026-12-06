@@ -30,8 +30,10 @@ order: 5
 ---
 
 import LightboxImage from '../../../components/LightboxImage.astro';
-import enterprise1 from '../../../assets/content/ux/enterprise/enterprise-1.png';
-import enterprise2 from '../../../assets/content/ux/enterprise/enterprise-2.png';
+import enterprise1 from '../../../assets/content/ux/enterprise/optimized/enterprise-1-preview.webp';
+import enterprise1Full from '../../../assets/content/ux/enterprise/optimized/enterprise-1-large.webp';
+import enterprise2 from '../../../assets/content/ux/enterprise/optimized/enterprise-2-preview.webp';
+import enterprise2Full from '../../../assets/content/ux/enterprise/optimized/enterprise-2-large.webp';
 import researchToDesign from '../../../assets/content/ux/enterprise/research-to-design-draft.svg';
 import reportWorkflow from '../../../assets/content/ux/enterprise/report-workflow-draft.svg';
 
@@ -57,13 +59,11 @@ Different report types were handled by specialized teams through separate queues
 
 Leadership wanted a shared view of compliance work and better coordination across teams. Staff needed that broader visibility without losing the familiar ways they organized their day.
 
-<figure>
-  <LightboxImage
-  src={enterprise1}
-  alt="Diagram illustrating fragmented regulatory intake channels converging into a centralized triage system."
-  caption="Abstracted systems diagram showing the transition from siloed intake channels to a unified triage model."
-  />
-</figure>
+<LightboxImage
+src={enterprise1} fullSrc={enterprise1Full}
+alt="Diagram illustrating fragmented regulatory intake channels converging into a centralized triage system."
+caption="Abstracted systems diagram showing the transition from siloed intake channels to a unified triage model."
+/>
 
 ## Approach
 
@@ -73,13 +73,11 @@ We examined how reports arrived, what information staff needed to review them, a
 
 One finding became central to the design: people were comfortable working from an inbox. The difficulty came from everything they had to do outside it.
 
-<figure>
-  <LightboxImage
-    src={researchToDesign}
-    alt="Three research findings paired with design responses: familiar email workflows informed an inbox-style workspace, work across multiple tools informed information beside the report, and shared visibility with individual focus informed one queue with focused views."
-    caption="Research findings shaped the inbox-style workspace, information shown alongside reports, and focused views within a shared queue."
-  />
-</figure>
+<LightboxImage
+  src={researchToDesign}
+  alt="Three research findings paired with design responses: familiar email workflows informed an inbox-style workspace, work across multiple tools informed information beside the report, and shared visibility with individual focus informed one queue with focused views."
+  caption="Research findings shaped the inbox-style workspace, information shown alongside reports, and focused views within a shared queue."
+/>
 
 ## The work
 
@@ -91,13 +89,11 @@ This gave staff a familiar starting point: see what had arrived, identify what n
 
 The concept retained a recognizable interaction model while bringing more of the work into the application.
 
-<figure>
-  <LightboxImage
-  src={enterprise2}
-  alt="Conceptual interface diagram representing a centralized compliance intake and triage platform."
-  caption="Simplified representation of a unified intake interface, designed to reduce cross-system switching and cognitive load for processors."
-  />
-</figure>
+<LightboxImage
+src={enterprise2} fullSrc={enterprise2Full}
+alt="Conceptual interface diagram representing a centralized compliance intake and triage platform."
+caption="Simplified representation of a unified intake interface, designed to reduce cross-system switching and cognitive load for processors."
+/>
 
 ### Bringing information into the report
 
@@ -107,13 +103,11 @@ We designed the workspace to surface relevant records alongside the report, rath
 
 The aim was to reduce the amount of information people had to carry between applications.
 
-<figure>
-  <LightboxImage
-    src={reportWorkflow}
-    alt="Conceptual workflow comparison: staff switch between an intake channel, other systems, and email before returning to update a report. The proposed workspace keeps relevant records, attachments, submission details, and communication alongside the report."
-    caption="The proposed workspace brings supporting information and communication alongside the report, reducing the need to carry context between applications."
-  />
-</figure>
+<LightboxImage
+  src={reportWorkflow}
+  alt="Conceptual workflow comparison: staff switch between an intake channel, other systems, and email before returning to update a report. The proposed workspace keeps relevant records, attachments, submission details, and communication alongside the report."
+  caption="The proposed workspace brings supporting information and communication alongside the report, reducing the need to carry context between applications."
+/>
 
 ### Supporting shared and focused views
 

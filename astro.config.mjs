@@ -15,7 +15,7 @@ export default defineConfig({
       external: ['node:buffer'],
     },
     build: {
-      minify: false,
+      minify: 'esbuild',
     },
   },
   adapter: cloudflare({ imageService: 'cloudflare' }),

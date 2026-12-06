@@ -24,7 +24,7 @@ const pages = writingCollection
   }));
 ---
 
-<Layout title={entry.data.title} subPages={pages}>
+<Layout title={entry.data.title} description={entry.data.summary} subPages={pages}>
   <PostPageLayout title={entry.data.title} pages={pages}>
     <Content slot='content' />
     <BackgroundImage image={entry.data.background} alt='' />

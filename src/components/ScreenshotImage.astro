@@ -4,6 +4,7 @@ import { screenshotColors, screenshotShadow } from '../lib/screenshotStyles.js';
 
 interface Props {
   src: ImageMetadata | string;
+  fullSrc?: ImageMetadata | string;
   alt: string;
   caption?: string;
   background?: 'rust' | 'gold' | 'plum';
@@ -16,7 +17,7 @@ interface Props {
 }
 
 const {
-  src, alt, caption, background = 'rust', padding = 'medium',
+  src, fullSrc = src, alt, caption, background = 'rust', padding = 'medium',
   aspectRatio = 'auto', imageWidth = 100, rounded = false, shadow = true, device,
 } = Astro.props;
 
@@ -26,6 +27,7 @@ const spacing = {
   large: '3%',
 };
 const resolvedSrc = typeof src === 'string' ? src : src.src;
+const resolvedFullSrc = typeof fullSrc === 'string' ? fullSrc : fullSrc.src;
 ---
 
 <figure class="screenshot">
@@ -42,7 +44,7 @@ const resolvedSrc = typeof src === 'string' ? src : src.src;
       '--image-width': '100%',
     }}
     data-lightbox-device={device}
-    data-lightbox-src={resolvedSrc}
+    data-lightbox-src={resolvedFullSrc}
     data-lightbox-alt={alt}
     data-lightbox-caption={caption || ''}
     aria-label={`Enlarge: ${alt}`}

@@ -1,11 +1,10 @@
+import type { ReactNode } from 'react';
 import './HeaderNavMenu.scss';
 
 export default function HeaderNavMenuDesktop({
   children,
-  currentPath,
 }: {
-  children: React.ReactNode;
-  currentPath: string;
+  children: ReactNode;
 }) {
   return (
     <div className="nav-container nav-desktop">

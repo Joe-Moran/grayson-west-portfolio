@@ -22,61 +22,67 @@ order: 2
 ---
 
 import LightboxImage from '../../../components/LightboxImage.astro';
-import omniStockCertificate from '../../../assets/content/visual/omni-general/omni-stock-certificate.png';
-import omniMacworldBooth from '../../../assets/content/visual/booth-art/omni-macworld-booth.png';
-import omniGraffleBooth from '../../../assets/content/visual/booth-art/omnigraffle-booth.png';
-import omniWebBooth from '../../../assets/content/visual/booth-art/omniweb-booth.png';
-import discoastalLogo from '../../../assets/content/visual/discoastal/discoastal-logo.png';
-import discoastalLogoAlternate from '../../../assets/content/visual/discoastal/discoastal-logo-alternate.jpg';
-import limberUnity from '../../../assets/content/visual/discoastal/limber-unity.png';
-import omniNailGun1 from '../../../assets/content/visual/wallpaper/omni-nail-gun-1.png';
-import omniNailGun2 from '../../../assets/content/visual/wallpaper/omni-nail-gun-2.png';
-import omniButtons from '../../../assets/content/visual/omni-buttons/omni-buttons.png';
-import omniGraffleWallpaper from '../../../assets/content/visual/wallpaper/omnigraffle-wallpaper.png';
-import callingsWall1 from '../../../assets/content/visual/callings/callings-booth-1.png';
-import callingsWall2 from '../../../assets/content/visual/callings/callings-booth-2.png';
-import callingsBanner from '../../../assets/content/visual/callings/callings-booth-3.png';
+import omniStockCertificate from '../../../assets/content/visual/omni-general/optimized/omni-stock-certificate-preview.webp';
+import omniStockCertificateFull from '../../../assets/content/visual/omni-general/optimized/omni-stock-certificate-large.webp';
+import omniMacworldBooth from '../../../assets/content/visual/booth-art/optimized/omni-macworld-booth-preview.webp';
+import omniMacworldBoothFull from '../../../assets/content/visual/booth-art/optimized/omni-macworld-booth-large.webp';
+import omniGraffleBooth from '../../../assets/content/visual/booth-art/optimized/omnigraffle-booth-preview.webp';
+import omniGraffleBoothFull from '../../../assets/content/visual/booth-art/optimized/omnigraffle-booth-large.webp';
+import omniWebBooth from '../../../assets/content/visual/booth-art/optimized/omniweb-booth-preview.webp';
+import omniWebBoothFull from '../../../assets/content/visual/booth-art/optimized/omniweb-booth-large.webp';
+import discoastalLogo from '../../../assets/content/visual/discoastal/optimized/discoastal-logo-preview.webp';
+import discoastalLogoFull from '../../../assets/content/visual/discoastal/optimized/discoastal-logo-large.webp';
+import discoastalLogoAlternate from '../../../assets/content/visual/discoastal/optimized/discoastal-logo-alternate-preview.webp';
+import discoastalLogoAlternateFull from '../../../assets/content/visual/discoastal/optimized/discoastal-logo-alternate-large.webp';
+import limberUnity from '../../../assets/content/visual/discoastal/optimized/limber-unity-preview.webp';
+import limberUnityFull from '../../../assets/content/visual/discoastal/optimized/limber-unity-large.webp';
+import omniNailGun1 from '../../../assets/content/visual/wallpaper/optimized/omni-nail-gun-1-preview.webp';
+import omniNailGun1Full from '../../../assets/content/visual/wallpaper/optimized/omni-nail-gun-1-large.webp';
+import omniNailGun2 from '../../../assets/content/visual/wallpaper/optimized/omni-nail-gun-2-preview.webp';
+import omniNailGun2Full from '../../../assets/content/visual/wallpaper/optimized/omni-nail-gun-2-large.webp';
+import omniButtons from '../../../assets/content/visual/omni-buttons/optimized/omni-buttons-preview.webp';
+import omniButtonsFull from '../../../assets/content/visual/omni-buttons/optimized/omni-buttons-large.webp';
+import omniGraffleWallpaper from '../../../assets/content/visual/wallpaper/optimized/omnigraffle-wallpaper-preview.webp';
+import omniGraffleWallpaperFull from '../../../assets/content/visual/wallpaper/optimized/omnigraffle-wallpaper-large.webp';
+import callingsWall1 from '../../../assets/content/visual/callings/optimized/callings-booth-1-preview.webp';
+import callingsWall1Full from '../../../assets/content/visual/callings/optimized/callings-booth-1-large.webp';
+import callingsWall2 from '../../../assets/content/visual/callings/optimized/callings-booth-2-preview.webp';
+import callingsWall2Full from '../../../assets/content/visual/callings/optimized/callings-booth-2-large.webp';
+import callingsBanner from '../../../assets/content/visual/callings/optimized/callings-booth-3-preview.webp';
+import callingsBannerFull from '../../../assets/content/visual/callings/optimized/callings-booth-3-large.webp';
 
 
 ## Omni Stock Certificate
 I designed this stock certificate for The Omni Group to reflect the company’s care for its work and its independence. I drew on traditional financial certificates, engraved illustrations, and early computing ephemera, with a few references to software culture worked into the typography and ornamentation. I wanted it to feel formal enough to mark ownership in the company, but still have some personality.
 
-<figure>
-  <LightboxImage
-    src={omniStockCertificate}
-    alt="Decorative stock certificate for Omni Development, Inc., featuring ornate borders, geometric patterns, formal typography, and seal elements. The design uses a muted green palette and references traditional engraved financial documents with subtle modern and technical details."
-    caption="Common Stock — a contemporary take on a classic financial artifact, created for The Omni Group."
-  />
-</figure>
+<LightboxImage
+  src={omniStockCertificate} fullSrc={omniStockCertificateFull}
+  alt="Decorative stock certificate for Omni Development, Inc., featuring ornate borders, geometric patterns, formal typography, and seal elements. The design uses a muted green palette and references traditional engraved financial documents with subtle modern and technical details."
+  caption="Common Stock — a contemporary take on a classic financial artifact, created for The Omni Group."
+/>
 
 ---
 
 ## Omni Convention Booth Designs
 I designed these modular booth panels for The Omni Group to use across several Macworld conventions. Each focused on a product, including OmniGraffle and OmniWeb, or represented the company as a whole. I drew on scientific diagrams, interface elements, and early computing graphics to give the panels a shared style. They needed to be recognizable across a crowded convention floor, with enough detail to reward a closer look.
 
-<figure>
-  <LightboxImage
-    src={omniMacworldBooth}
-    alt="Large vertical booth graphic for The Omni Group featuring bold blue typography reading “The Omni Group” and “We’re Passionate About Productivity,” with circular icons representing Omni products connected in a flowing diagram over a blue, circuit-like background."
-    caption="Primary Macworld booth panel for The Omni Group, introducing the broader product ecosystem through a clear, systems-oriented visual language."
-  />
-</figure>
+<LightboxImage
+  src={omniMacworldBooth} fullSrc={omniMacworldBoothFull}
+  alt="Large vertical booth graphic for The Omni Group featuring bold blue typography reading “The Omni Group” and “We’re Passionate About Productivity,” with circular icons representing Omni products connected in a flowing diagram over a blue, circuit-like background."
+  caption="Primary Macworld booth panel for The Omni Group, introducing the broader product ecosystem through a clear, systems-oriented visual language."
+/>
 
-<figure>
-  <LightboxImage
-    src={omniGraffleBooth}
-    alt="Vertical Macworld booth graphic for OmniGraffle 3.0 with a green background, hexagonal molecular-style shapes, grid overlays, and technical diagrams. The word “omnigraffle” appears prominently at the top."
-    caption="Macworld booth graphic for OmniGraffle, using diagrammatic forms and scientific references to reflect the product’s focus on structure, systems, and visual thinking."
-  />
-</figure>
+<LightboxImage
+  src={omniGraffleBooth} fullSrc={omniGraffleBoothFull}
+  alt="Vertical Macworld booth graphic for OmniGraffle 3.0 with a green background, hexagonal molecular-style shapes, grid overlays, and technical diagrams. The word “omnigraffle” appears prominently at the top."
+  caption="Macworld booth graphic for OmniGraffle, using diagrammatic forms and scientific references to reflect the product’s focus on structure, systems, and visual thinking."
+/>
 
-<figure>
-  <LightboxImage
-    src={omniWebBooth}
-    alt="Vertical Macworld booth graphic for OmniWeb 5.0 featuring a red background with hexagonal chains, waveform graphs, and chemical-style diagrams. The word “omniweb” appears at the top in white type."
-    caption="Macworld booth graphic for OmniWeb, translating web technology and performance concepts into bold, abstract visual forms within the larger Omni booth system."
-  />
-</figure>
+<LightboxImage
+  src={omniWebBooth} fullSrc={omniWebBoothFull}
+  alt="Vertical Macworld booth graphic for OmniWeb 5.0 featuring a red background with hexagonal chains, waveform graphs, and chemical-style diagrams. The word “omniweb” appears at the top in white type."
+  caption="Macworld booth graphic for OmniWeb, translating web technology and performance concepts into bold, abstract visual forms within the larger Omni booth system."
+/>
 
 ---
 
@@ -85,20 +91,20 @@ I designed these modular booth panels for The Omni Group to use across several M
 I designed two wall graphics and a banner for callings.ai’s booth at a recruiting convention.
 
 <LightboxImage
-  src={callingsWall1}
+  src={callingsWall1} fullSrc={callingsWall1Full}
   alt="Orange callings.ai booth wall graphic with large blue Outplacement 2.0 lettering and a smiling woman carrying a box of office belongings."
   caption="Booth wall graphic introducing callings.ai’s Outplacement 2.0 offering with the message We Turn Exits Into Alumni."
 />
 
 <LightboxImage
-  src={callingsWall2}
+  src={callingsWall2} fullSrc={callingsWall2Full}
   alt="Orange callings.ai booth wall graphic featuring a woman with a shoulder bag beside the words Total Career Transition Support and For every exit."
   caption="Companion wall graphic highlighting total career transition support for every exit."
 />
 
 <div style="width: 50%; margin-inline: auto;">
 <LightboxImage
-  src={callingsBanner}
+  src={callingsBanner} fullSrc={callingsBannerFull}
   alt="Tall black callings.ai banner with orange branding, white Outplacement lettering, a large blue 2.0, and the yellow message Better outcomes. Every exit."
   caption="Convention banner carrying the Outplacement 2.0 message in a narrow vertical format."
 />
@@ -109,34 +115,28 @@ I designed two wall graphics and a banner for callings.ai’s booth at a recruit
 ## Discoastal Culture Collective Logo
 Discoastal Culture Collective is where I bring together ambient music, generative visuals, photography, and design. I use it to experiment across those interests, letting sound influence images and following unexpected results. Some projects are collaborations; others give me room to work slowly and try things without a fixed outcome in mind.
 
-<figure>
-  <LightboxImage
-    src={discoastalLogo}
-    alt="Black-and-white logo for Discoastal Culture Collective featuring an abstract circular form. A waveform runs horizontally through the center, intersecting layered lines and textured shapes that resemble sound waves, terrain, or a horizon. The word “Discoastal” appears below the graphic in clean, uppercase lettering."
-    caption="Discoastal Culture Collective — a home for sound, image, and process-driven creative work."
-  />
-</figure>
+<LightboxImage
+  src={discoastalLogo} fullSrc={discoastalLogoFull}
+  alt="Black-and-white logo for Discoastal Culture Collective featuring an abstract circular form. A waveform runs horizontally through the center, intersecting layered lines and textured shapes that resemble sound waves, terrain, or a horizon. The word “Discoastal” appears below the graphic in clean, uppercase lettering."
+  caption="Discoastal Culture Collective — a home for sound, image, and process-driven creative work."
+/>
 
-<figure>
-  <LightboxImage
-    src={discoastalLogoAlternate}
-    alt="Alternate black-and-white Discoastal logo with a hexagonal mark containing connected points, radial lines, and concentric arcs above the words Discoastal and Sound / Culture / Exploration."
-    caption="Alternate Discoastal logo exploration, pairing a geometric mark with the tagline Sound / Culture / Exploration."
-  />
-</figure>
+<LightboxImage
+  src={discoastalLogoAlternate} fullSrc={discoastalLogoAlternateFull}
+  alt="Alternate black-and-white Discoastal logo with a hexagonal mark containing connected points, radial lines, and concentric arcs above the words Discoastal and Sound / Culture / Exploration."
+  caption="Alternate Discoastal logo exploration, pairing a geometric mark with the tagline Sound / Culture / Exploration."
+/>
 
 ---
 
 ## Limber Unity Logo
 I created Limber Unity for Discoastal Culture Collective, combining a seated meditation pose with a raised fist. I wanted to bring calm and resistance into the same image. The idea came from my interest in Daoist thought: knowing when to move with the current and when to push back. The name and logo explore how flexibility, awareness, and inner discipline can support collective action.
 
-<figure>
-  <LightboxImage
-    src={limberUnity}
-    alt="Illustrated logo featuring a seated, meditating figure in a lotus position. A small raised fist appears at the center of the chest over a lotus symbol. The figure sits atop layered, wave-like lines. The words “Limber Unity” appear below in bold lettering."
-    caption="Limber Unity — strength rooted in flexibility and collective calm. Created for the Discoastal Culture Collective."
-  />
-</figure>
+<LightboxImage
+  src={limberUnity} fullSrc={limberUnityFull}
+  alt="Illustrated logo featuring a seated, meditating figure in a lotus position. A small raised fist appears at the center of the chest over a lotus symbol. The figure sits atop layered, wave-like lines. The words “Limber Unity” appear below in bold lettering."
+  caption="Limber Unity — strength rooted in flexibility and collective calm. Created for the Discoastal Culture Collective."
+/>
 
 ---
 
@@ -144,47 +144,39 @@ I created Limber Unity for Discoastal Culture Collective, combining a seated med
 ### Omni Nail Gun
 The Omni Nail Gun was a tongue-in-cheek marketing illustration created as part of a series of internal and community-facing experiments for The Omni Group. The piece plays on the idea that OmniWeb was powerful enough to “drive nails”—a deliberately exaggerated metaphor that leans into absurdity rather than feature lists. Designed as a free, shareable artifact for users, the work reflects a broader approach to marketing rooted in humor, confidence, and respect for an audience that appreciates cleverness over hype.
 
-<figure>
-  <LightboxImage
-  src={omniNailGun1}
-  alt="Abstract illustration featuring flowing, distorted text and hand-drawn lines forming a loose narrative across a yellow and gray background. The composition feels kinetic and chaotic, suggesting motion, sound, and playful disruption."
-  caption="The Omni Nail Gun — a deliberately over-the-top metaphor for OmniWeb’s power, created as a free, playful marketing experiment."
-  />
-</figure>
+<LightboxImage
+src={omniNailGun1} fullSrc={omniNailGun1Full}
+alt="Abstract illustration featuring flowing, distorted text and hand-drawn lines forming a loose narrative across a yellow and gray background. The composition feels kinetic and chaotic, suggesting motion, sound, and playful disruption."
+caption="The Omni Nail Gun — a deliberately over-the-top metaphor for OmniWeb’s power, created as a free, playful marketing experiment."
+/>
 
 ### Le Pistolet d’Ongle d’Omni
 This poster expands on the Omni Nail Gun concept, presenting the joke as a bold, exhibition-style graphic. Borrowing the visual language of industrial tools and mid-century advertising, the design treats the metaphor seriously enough to sell the joke. Like the rest of the campaign, it was released freely to users, reinforcing an approach to marketing that favored generosity, wit, and shared cultural reference points over direct promotion.
 
-<figure>
-  <LightboxImage
-  src={omniNailGun2}
-  alt="Blue poster with large white French text reading “Enchaînement 5.0 d’Omni” and “Le Pistolet d’Ongle d’Omni.” A stylized mechanical nail gun illustration appears centered beneath the headline, framed like a product advertisement."
-  caption="A poster-format extension of the Omni Nail Gun concept—industrial, absurd, and intentionally unserious."
-  />
-</figure>
+<LightboxImage
+src={omniNailGun2} fullSrc={omniNailGun2Full}
+alt="Blue poster with large white French text reading “Enchaînement 5.0 d’Omni” and “Le Pistolet d’Ongle d’Omni.” A stylized mechanical nail gun illustration appears centered beneath the headline, framed like a product advertisement."
+caption="A poster-format extension of the Omni Nail Gun concept—industrial, absurd, and intentionally unserious."
+/>
 
 ---
 
 ### OmniGraffle Diagram Wallpaper
 This wallpaper was created as a free visual asset for OmniGraffle users, turning the product’s core ideas—structure, geometry, and visual thinking—into an ambient background rather than a marketing message. Built from diagrams, grids, and geometric constructions, the piece blurs the line between interface, illustration, and environment. It reflects a philosophy of meeting users where they are, offering useful, thoughtful artifacts without asking for attention in return.
 
-<figure>
-  <LightboxImage
-  src={omniGraffleWallpaper}
-  alt="Dark, technical wallpaper composed of geometric diagrams, grids, and construction lines. The OmniGraffle interface and icon appear layered over abstract diagrammatic shapes, evoking precision and visual logic."
-  caption="A free wallpaper for OmniGraffle users, built from the same visual language as the tool itself."
-  />
-</figure>
+<LightboxImage
+src={omniGraffleWallpaper} fullSrc={omniGraffleWallpaperFull}
+alt="Dark, technical wallpaper composed of geometric diagrams, grids, and construction lines. The OmniGraffle interface and icon appear layered over abstract diagrammatic shapes, evoking precision and visual logic."
+caption="A free wallpaper for OmniGraffle users, built from the same visual language as the tool itself."
+/>
 
 ---
 
 ## Macworld Button Series
 This series of buttons was created as free giveaways for Macworld conventions on behalf of The Omni Group. Rather than functioning as straightforward promotional items, the buttons leaned into humor, visual experimentation, and shared cultural reference points—from software metaphors and typographic jokes to abstract symbolism and self-aware branding. Each design stood on its own, while collectively reinforcing Omni’s identity as thoughtful, playful, and deeply connected to its user community. The goal wasn’t persuasion, but recognition: creating small, collectible objects that rewarded curiosity and signaled a shared way of thinking about tools, work, and craft.
 
-<figure>
-  <LightboxImage
-  src={omniButtons}
-  alt="Collection of circular pin-back buttons displayed together, each featuring a different graphic or typographic design related to The Omni Group. Designs include abstract logos, playful text, symbolic illustrations, and software-themed imagery in a variety of color palettes."
-  caption="A series of collectible buttons created as free Macworld giveaways for The Omni Group—playful, referential, and intentionally non-promotional."
-  />
-</figure>
+<LightboxImage
+src={omniButtons} fullSrc={omniButtonsFull}
+alt="Collection of circular pin-back buttons displayed together, each featuring a different graphic or typographic design related to The Omni Group. Designs include abstract logos, playful text, symbolic illustrations, and software-themed imagery in a variety of color palettes."
+caption="A series of collectible buttons created as free Macworld giveaways for The Omni Group—playful, referential, and intentionally non-promotional."
+/>

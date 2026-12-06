@@ -1,25 +1,27 @@
 ---
 interface Props {
   src: any;              // can be imported image metadata OR string URL
+  fullSrc?: any;
   alt: string;
   caption?: string;
 }
 
-const { src, alt, caption } = Astro.props;
+const { src, fullSrc = src, alt, caption } = Astro.props;
 
 // Normalize to a plain string URL for <img> and data attributes
 const resolvedSrc = typeof src === 'string' ? src : src?.src;
+const resolvedFullSrc = typeof fullSrc === 'string' ? fullSrc : fullSrc?.src;
 ---
 
 <figure class="lb-thumb">
   <button
 	type="button"
 	class="lb-thumb-button"
-	data-lightbox-src={resolvedSrc}
+	data-lightbox-src={resolvedFullSrc}
 	data-lightbox-alt={alt}
 	data-lightbox-caption={caption || ''}
   >
-	<img src={resolvedSrc} alt={alt} loading="lazy" />
+	<img src={resolvedSrc} alt={alt} width={typeof src === 'string' ? undefined : src?.width} height={typeof src === 'string' ? undefined : src?.height} loading="lazy" decoding="async" />
   </button>
 
   {caption && <figcaption class="lb-thumb-caption">{caption}</figcaption>}

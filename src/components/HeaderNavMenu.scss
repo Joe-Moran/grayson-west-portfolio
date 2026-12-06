@@ -24,6 +24,11 @@
   align-items: stretch;
 }
 
+.nav-dropdown-placeholder {
+  display: inline-block;
+  width: 30px;
+}
+
 /* Mobile-first: show mobile, hide desktop */
 .nav-container.nav-desktop {
   display: none;
@@ -33,12 +38,12 @@
 .nav-container.nav-container--mobile,
 .nav-container.nav-mobile {
   display: flex;
-  justify-content: flex-end;
   align-items: center;
+  justify-content: flex-end;
 }
 
 /* Desktop breakpoint */
-@media screen and (min-width: 769px) {
+@media screen and (width >= 769px) {
   .nav-container.nav-desktop {
     display: block;
   }

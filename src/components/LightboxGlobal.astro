@@ -10,7 +10,7 @@ import '../styles/device-frames.css';
 <div id="lightbox-root" hidden>
   <div class="lb-backdrop"></div>
 
-  <figure class="lb-modal">
+  <figure class="lb-modal" role="dialog" aria-modal="true" aria-label="Enlarged image" tabindex="-1">
     <button
       type="button"
       class="lb-close"
@@ -144,6 +144,24 @@ import '../styles/device-frames.css';
       const captionEl = root.querySelector('.lb-caption');
       const frameEl = root.querySelector('.lb-image-frame');
       const closeBtn = root.querySelector('.lb-close');
+      const modal = root.querySelector('.lb-modal');
+      let returnFocus = null;
+      let previousOverflow = '';
+      const backgroundElements = new Map();
+
+      function setBackgroundInert() {
+        let branch = root;
+        while (branch.parentElement) {
+          for (const sibling of branch.parentElement.children) {
+            if (sibling !== branch && sibling instanceof HTMLElement) {
+              backgroundElements.set(sibling, sibling.inert);
+              sibling.inert = true;
+            }
+          }
+          branch = branch.parentElement;
+          if (branch === document.body) break;
+        }
+      }
 
       function openLightbox(src, alt, caption, trigger) {
         const framed = trigger.classList.contains('screenshot-frame');
@@ -178,13 +196,25 @@ import '../styles/device-frames.css';
           }
         }
 
+        if (root.hidden) {
+          returnFocus = trigger;
+          previousOverflow = document.body.style.overflow;
+          setBackgroundInert();
+        }
+        modal.setAttribute('aria-label', alt ? `Enlarged image: ${alt}` : 'Enlarged image');
         root.hidden = false;
         document.body.style.overflow = 'hidden';
+        closeBtn.focus({ preventScroll: true });
       }
 
       function closeLightbox() {
+        if (root.hidden) return;
         root.hidden = true;
-        document.body.style.overflow = '';
+        document.body.style.overflow = previousOverflow;
+        backgroundElements.forEach((wasInert, element) => { element.inert = wasInert; });
+        backgroundElements.clear();
+        if (returnFocus?.isConnected) returnFocus.focus({ preventScroll: true });
+        returnFocus = null;
       }
 
       document.addEventListener('click', (event) => {
@@ -214,7 +244,14 @@ import '../styles/device-frames.css';
       }
 
       window.addEventListener('keydown', (event) => {
+        if (root.hidden) return;
+        if (event.key === 'Tab') {
+          // The close button is the dialog's only interactive control.
+          event.preventDefault();
+          closeBtn.focus({ preventScroll: true });
+        }
         if (event.key === 'Escape' && !root.hidden) {
+          event.preventDefault();
           closeLightbox();
         }
       });

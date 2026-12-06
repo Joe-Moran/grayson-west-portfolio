@@ -32,19 +32,27 @@ order: 2.5
 
 import ScreenshotImage from '../../../components/ScreenshotImage.astro';
 import LightboxImage from '../../../components/LightboxImage.astro';
-import panePersonas from '../../../assets/content/ux/omnifocus/personas/omnifocus-pane-persona.png';
-import screenClasses from '../../../assets/content/ux/omnifocus/three-pane-prototype/screen-classes.png';
-import threePaneCard from '../../../assets/content/ux/omnifocus/three-pane-card.png';
+import panePersonas from '../../../assets/content/ux/omnifocus/personas/optimized/omnifocus-pane-persona-preview.webp';
+import panePersonasFull from '../../../assets/content/ux/omnifocus/personas/optimized/omnifocus-pane-persona-large.webp';
+import screenClasses from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/screen-classes-preview.webp';
+import screenClassesFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/screen-classes-large.webp';
+import threePaneCard from '../../../assets/content/ux/omnifocus/optimized/three-pane-card-preview.webp';
+import threePaneCardFull from '../../../assets/content/ux/omnifocus/optimized/three-pane-card-large.webp';
 import CaseStudyVideo from '../../../components/CaseStudyVideo.astro';
 import PrototypeComparison from '../../../components/PrototypeComparison.astro';
-import landscapeFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/landscape-full.png';
-import portraitFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/portrait-full.png';
-import landscapeHalf from '../../../assets/content/ux/omnifocus/three-pane-prototype/landscape-half.png';
-import portraitTwoThirds from '../../../assets/content/ux/omnifocus/three-pane-prototype/portrait-two-thirds.png';
-import landscapeOverlay from '../../../assets/content/ux/omnifocus/three-pane-prototype/landscape-overlay.png';
+import landscapeFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-full-preview.webp';
+import landscapeFullFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-full-large.webp';
+import portraitFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/portrait-full-preview.webp';
+import portraitFullFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/portrait-full-large.webp';
+import landscapeHalf from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-half-preview.webp';
+import landscapeHalfFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-half-large.webp';
+import portraitTwoThirds from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/portrait-two-thirds-preview.webp';
+import portraitTwoThirdsFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/portrait-two-thirds-large.webp';
+import landscapeOverlay from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-overlay-preview.webp';
+import landscapeOverlayFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-overlay-large.webp';
 
 <ScreenshotImage
-  src={threePaneCard}
+  src={threePaneCard} fullSrc={threePaneCardFull}
   background="rust"
   alt="OmniFocus showing project navigation on the left, a task outline in the center, and the selected action’s inspector on the right."
   caption="OmniFocus with navigation, the task outline, and the action inspector visible side by side."
@@ -69,7 +77,7 @@ A more Mac-like experience was the most frequently requested improvement for Omn
 The challenge was making that experience work within the changing space available on an iPad. A layout that accommodated three panes in landscape might not fit in portrait or alongside another application.
 
 <LightboxImage
-  src={screenClasses}
+  src={screenClasses} fullSrc={screenClassesFull}
   alt="A matrix of iPhone and iPad device sizes in portrait and landscape, including iPad multitasking configurations with different available widths."
   caption="Device sizes, orientations, and multitasking configurations considered when defining the pane system’s layout behavior."
 />
@@ -81,7 +89,7 @@ We also needed to consider maintenance. The engineering team generally favored A
 We used two personas to balance quick, straightforward task management with the needs of people who wanted multiple panes and greater control over their workspace.
 
 <LightboxImage
-  src={panePersonas}
+  src={panePersonas} fullSrc={panePersonasFull}
   alt="Two OmniFocus personas: Alex, a university student who needs quick and simple task management, and Dr. Thompson, a power user who needs multiple panes and a customizable workspace."
   caption="Two personas helped us evaluate the layout against different needs: quick task management and sustained work across multiple panes."
 />
@@ -97,7 +105,7 @@ We used repeated prototyping and testing to refine those behaviors before settli
 The engineer and I built this prototype to test pane widths, visibility, and layout behavior before applying the framework to OmniFocus. Colored regions isolated each pane so we could evaluate the structure independently of the finished interface. Blue represented navigation, red the task outline, and green the inspector.
 
 <ScreenshotImage
-  src={landscapeFull}
+  src={landscapeFull} fullSrc={landscapeFullFull}
   background="gold"
   alt="Landscape prototype showing all three panes: blue navigation on the left, a wider red task outline in the center, and a green inspector on the right, with pane-width readouts."
   caption="Landscape, full screen: the working prototype displays all three panes and their widths to help evaluate the balance between navigation, the task outline, and the inspector."
@@ -161,25 +169,25 @@ We prioritized the task outline and reduced the surrounding panes in sequence:
 
 <PrototypeComparison>
   <ScreenshotImage
-    src={portraitFull}
+    src={portraitFull} fullSrc={portraitFullFull}
     background="rust"
     alt="Portrait prototype with the red primary workspace and green secondary pane side by side, without the blue navigation pane."
     caption="Portrait, full screen: two panes remain visible within the narrower layout."
   />
   <ScreenshotImage
-    src={landscapeHalf}
+    src={landscapeHalf} fullSrc={landscapeHalfFull}
     background="plum"
     alt="Landscape iPad multitasking view with the red prototype workspace occupying the left half and Safari on the right."
     caption="Landscape, half screen: the primary workspace fits alongside Safari."
   />
   <ScreenshotImage
-    src={portraitTwoThirds}
+    src={portraitTwoThirds} fullSrc={portraitTwoThirdsFull}
     background="gold"
     alt="Portrait multitasking view with a red prototype workspace on the left and Safari in the narrower right-hand area."
     caption="Portrait, two-thirds screen: the primary workspace remains visible as available width decreases."
   />
   <ScreenshotImage
-    src={landscapeOverlay}
+    src={landscapeOverlay} fullSrc={landscapeOverlayFull}
     background="rust"
     alt="A narrow red prototype pane overlays Safari at the right edge of the iPad screen, with a displayed width of 375 points."
     caption="Landscape, narrow overlay: a single pane remains accessible over another application."

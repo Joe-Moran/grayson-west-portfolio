@@ -4,9 +4,9 @@
   "version": "0.0.87",
   "scripts": {
     "dev": "astro dev",
-    "lint": "eslint --ext .js,.astro,.ts src",
+    "lint": "eslint --ext .astro,.js,.jsx,.mjs,.mts,.ts,.tsx src e2e",
     "lint:staged": "eslint",
-    "stylelint": "stylelint '**/*.{astro,css}'",
+    "stylelint": "stylelint 'src/**/*.{astro,css,scss}'",
     "stylelint:staged": "stylelint",
     "test": "vitest",
     "start": "astro dev",

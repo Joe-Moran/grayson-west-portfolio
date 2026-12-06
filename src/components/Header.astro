@@ -52,7 +52,7 @@ const currentPath = new URL(Astro.request.url).pathname;
     currentPath={currentPath}
     disciplineSubpages={disciplineSubpages}
     currentDiscipline={currentDiscipline}
-    client:only='react'
+    client:load
   />
 </header>
 
@@ -67,6 +67,25 @@ const currentPath = new URL(Astro.request.url).pathname;
     clip: rect(1px, 1px, 1px, 1px);
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+
+  .skip-link:focus {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 10002;
+    width: auto;
+    height: auto;
+    padding: 12px 16px;
+    overflow: visible;
+    clip: auto;
+    clip-path: none;
+    color: #281f2c;
+    text-decoration: none;
+    background: #f7c163;
+    border-radius: 4px;
+    outline: 3px solid #281f2c;
+    outline-offset: 2px;
   }
 
   .header {

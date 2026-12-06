@@ -1,88 +1,59 @@
-import { it, expect } from 'vitest';
-import '@testing-library/jest-dom';
-import { render, fireEvent, screen } from '@testing-library/react';
-import HeaderNavMenu from './HeaderNavMenu.tsx';
+import { expect, it } from 'vitest';
+import { fireEvent, render, screen, within } from '@testing-library/react';
+import HeaderNavMenu from './HeaderNavMenu';
 
-const disciplineSubpages = {
-  ux: [],
-  visual: [],
-  photo: [],
-  sound: [],
+const examplePath = '/the-work/ux/example';
+const props = {
+  navItems: [{ path: '/ux', title: 'UX' }, { path: '/about', title: 'About' }],
+  disciplineSubpages: {
+    ux: [{ path: examplePath, title: 'Example case study' }],
+    visual: [],
+    photo: [],
+    sound: [],
+  },
 };
 
-const defaultProps = {
-  navItems: [{ path: '', title: '' }],
-  currentPath: '',
-  isMobile: false,
-  disciplineSubpages,
-};
+it('marks About as the current page in the desktop navigation', () => {
+  const { container } = render(<HeaderNavMenu {...props} currentPath="/about" />);
 
-const menuButtonName = /open navigation drawer/i;
-
-it('Renders nav link on mount when props.isMobile = false and propsl.navItems contains entries', () => {
-  renderHeaderNavMenu({ ...defaultProps, navItems: [{ path: '/', title: 'Home' }] });
-
-  const navLink = screen.getByRole('link', { name: 'Home' });
-  expect(navLink).toBeInTheDocument();
+  const desktop = within(container.querySelector<HTMLElement>('.nav-desktop')!);
+  expect(desktop.getByRole('link', { name: 'About' })).toHaveAttribute('aria-current', 'page');
+  expect(desktop.getByRole('link', { name: 'UX' })).not.toHaveAttribute('aria-current');
+  expect(desktop.queryByRole('button', { name: 'Select a page' })).not.toBeInTheDocument();
 });
 
-it('Renders nav link with aria-current="page" when props.currentPath matches the nav link path', () => {
-  renderHeaderNavMenu({
-    ...defaultProps,
-    navItems: [{ path: '/', title: 'Home' }],
-    currentPath: '/',
-  });
+it('opens the desktop discipline dropdown, marks the current case study, and closes on Escape', () => {
+  render(<HeaderNavMenu {...props} currentPath={examplePath} currentDiscipline="ux" />);
 
-  const navLink = screen.getByRole('link', { name: 'Home' });
-  expect(navLink).toHaveAttribute('aria-current', 'page');
+  const toggle = screen.getByRole('button', { name: 'Select a page' });
+  expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  expect(screen.queryByRole('navigation', { name: 'Discipline pages' })).not.toBeInTheDocument();
+
+  fireEvent.click(toggle);
+  const dropdown = screen.getByRole('navigation', { name: 'Discipline pages' });
+  const current = within(dropdown).getByRole('link', { name: 'Example case study' });
+  expect(current).toHaveAttribute('href', examplePath);
+  expect(current).toHaveAttribute('aria-current', 'page');
+  expect(toggle).toHaveAttribute('aria-expanded', 'true');
+
+  fireEvent.keyUp(current, { key: 'Escape' });
+  expect(dropdown).not.toBeInTheDocument();
+  expect(toggle).toHaveAttribute('aria-expanded', 'false');
 });
 
-it('Does not render nav items on mount when props.isMobile = true', () => {
-  renderHeaderNavMenu({ ...defaultProps, isMobile: true });
+it('opens and closes the mobile drawer with the menu toggle', () => {
+  render(<HeaderNavMenu {...props} currentPath="/about" />);
 
-  const navElement = screen.queryByRole('navigation');
-  expect(navElement).not.toBeInTheDocument();
+  const toggle = screen.getByRole('button', { name: 'Open navigation menu' });
+  expect(screen.queryByRole('dialog', { name: 'Site navigation menu' })).not.toBeInTheDocument();
+
+  fireEvent.click(toggle);
+  const drawer = screen.getByRole('dialog', { name: 'Site navigation menu' });
+  const drawerNavigation = drawer.querySelector<HTMLElement>('#mobile-navigation-drawer')!;
+  expect(within(drawerNavigation).getByRole('link', { name: 'About' })).toHaveAttribute('href', '/about');
+  fireEvent.click(within(drawer).getByRole('button', { name: 'Close navigation menu' }));
+
+  expect(drawerNavigation).not.toBeInTheDocument();
+  expect(screen.queryByRole('dialog', { name: 'Site navigation menu' })).not.toBeInTheDocument();
+  expect(toggle).toHaveAttribute('aria-expanded', 'false');
 });
-
-it('Renders menu button when props.isMobile = true', () => {
-  renderHeaderNavMenu({ ...defaultProps, isMobile: true });
-
-  const menuButton = screen.getByRole('button', { name: menuButtonName });
-  expect(menuButton).toBeInTheDocument();
-});
-
-it('Does not render menu button when props.isMobile = false', () => {
-  renderHeaderNavMenu({ ...defaultProps, isMobile: false });
-
-  const menuButton = screen.queryByRole('button', { name: menuButtonName });
-  expect(menuButton).not.toBeInTheDocument();
-});
-
-it('Renders nav element when props.isMobile = true and the menu button is clicked', () => {
-  renderHeaderNavMenu({ ...defaultProps, isMobile: true });
-  const menuButton = screen.getByRole('button', { name: menuButtonName });
-  fireEvent.click(menuButton);
-  const navElement = screen.getByRole('navigation');
-  expect(navElement).toBeInTheDocument();
-});
-
-it('Removes nav element when props.isMobile = true and the menu button is clicked once to activate, again to deactivate', () => {
-  renderHeaderNavMenu({ ...defaultProps, isMobile: true });
-  const menuButton = screen.getByRole('button', { name: menuButtonName });
-  fireEvent.click(menuButton);
-  fireEvent.click(menuButton);
-  const navElement = screen.queryByRole('navigation');
-
-  expect(navElement).not.toBeInTheDocument();
-});
-
-function renderHeaderNavMenu(props) {
-  return render(
-    <HeaderNavMenu
-      navItems={props.navItems}
-      currentPath={props.currentPath}
-      isMobile={props.isMobile}
-      disciplineSubpages={props.disciplineSubpages}
-    />,
-  );
-}

@@ -4,7 +4,12 @@ import { getCollection } from 'astro:content';
 import Intro from '../components/Intro.astro';
 import Hero from '../components/Hero.astro';
 import WorkCard from '../components/WorkCard.astro';
-import uxHero from '../assets/hero-ux.png';
+import type { ImageMetadata } from 'astro';
+
+const cardImages = import.meta.glob<ImageMetadata>('../assets/ux-cards/*.webp', {
+  eager: true,
+  import: 'default',
+});
 
 const portfolioCollection = await getCollection('portfolio', ({ data }) =>
   !data.disciplines || data.disciplines.includes('ux')
@@ -13,9 +18,9 @@ const portfolioCollection = await getCollection('portfolio', ({ data }) =>
 ---
 
 <Layout title="UX" currentDiscipline="ux">
-  <Hero title="User Experience" image={uxHero} />
+  <Hero title="User Experience" image="ux" />
 
-  <main id="main">
+  <div id="main">
     <div class="intro-container">
       <Intro
         greeting="I lead UX and product design work that connects strategy, research, and execution."
@@ -38,9 +43,11 @@ const portfolioCollection = await getCollection('portfolio', ({ data }) =>
             .filter((item) => item.data.title.toLowerCase() !== 'template')
             .sort((a, b) => a.data.order - b.data.order)
             .map((item) => {
-              // IMPORTANT: use .src so WorkCard gets URL strings, not metadata objects
-              const background = item.data.background?.src;
-              const screenshot = item.data.screenshot?.image?.src;
+              const cardSlug = item.slug.split('/').pop();
+              const background = cardImages[`../assets/ux-cards/${cardSlug}-background.webp`]?.src
+                ?? item.data.background?.src;
+              const screenshot = cardImages[`../assets/ux-cards/${cardSlug}-preview.webp`]
+                ?? item.data.screenshot?.image;
 
               const label =
                 Array.isArray(item.data.platforms) && item.data.platforms.length
@@ -52,10 +59,11 @@ const portfolioCollection = await getCollection('portfolio', ({ data }) =>
                   title={item.data.title}
                   href={`/the-work/${item.slug}`}
                   background={background}
-                  image={screenshot}
+                  image={screenshot?.src}
+                  imageWidth={screenshot?.width}
+                  imageHeight={screenshot?.height}
                   imageAlt={item.data.screenshot?.altText}
                   frameColor={item.data.screenshot?.frameColor}
-                  imageRatio={item.data.screenshot ? item.data.screenshot.image.width / item.data.screenshot.image.height : undefined}
                   label={label}
                 />
               );
@@ -63,7 +71,7 @@ const portfolioCollection = await getCollection('portfolio', ({ data }) =>
         }
       </div>
     </section>
-  </main>
+  </div>
 </Layout>
 
 <style is:global>

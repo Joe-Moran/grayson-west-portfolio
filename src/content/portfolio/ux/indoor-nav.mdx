@@ -31,8 +31,10 @@ order: 4
 
 import LightboxImage from '../../../components/LightboxImage.astro';
 
-import indoorNav1 from '../../../assets/content/ux/indoor-nav/indoor-nav-1.png';
-import indoorNav2 from '../../../assets/content/ux/indoor-nav/indoor-nav-2.png';
+import indoorNav1 from '../../../assets/content/ux/indoor-nav/optimized/indoor-nav-1-preview.webp';
+import indoorNav1Full from '../../../assets/content/ux/indoor-nav/optimized/indoor-nav-1-large.webp';
+import indoorNav2 from '../../../assets/content/ux/indoor-nav/optimized/indoor-nav-2-preview.webp';
+import indoorNav2Full from '../../../assets/content/ux/indoor-nav/optimized/indoor-nav-2-large.webp';
 
 
 > _This case study reflects work completed in a consultancy environment. Client names, internal terminology, and visual artifacts have been removed or generalized due to confidentiality agreements. Because this platform was internal to the organization, original UI screens and workflow diagrams are not included. The structural challenges, leadership decisions, and measurable outcomes are accurately represented._
@@ -45,13 +47,11 @@ I joined to lead product design for the web application. Early designs were in p
 
 The work focused on making the mapping workspace easier to use and establishing an interaction model that design and engineering could develop together.
 
-<figure>
-  <LightboxImage
-  src={indoorNav1}
-  alt="Diagram illustrating a dual-platform indoor navigation system connecting a mobile user interface with a web-based mapping and configuration platform."
-  caption="Conceptual system architecture showing the relationship between the mobile navigation experience and the web-based mapping tool used to configure complex indoor environments."
-  />
-</figure>
+<LightboxImage
+src={indoorNav1} fullSrc={indoorNav1Full}
+alt="Diagram illustrating a dual-platform indoor navigation system connecting a mobile user interface with a web-based mapping and configuration platform."
+caption="Conceptual system architecture showing the relationship between the mobile navigation experience and the web-based mapping tool used to configure complex indoor environments."
+/>
 
 ## My role
 
@@ -75,13 +75,11 @@ Access to representative users was limited. I researched facilities managers’ 
 
 I advocated returning to low-fidelity wireframes. Working at that level made it easier to explore alternatives, invite engineering input, and change direction as we learned more.
 
-<figure>
-  <LightboxImage
-  src={indoorNav2}
-  alt="Abstract diagram representing structured interaction states within a web-based indoor navigation configuration platform."
-  caption="Simplified interaction model illustrating how mapping states, route logic, and configuration behaviors were structured to stabilize the platform."
-  />
-</figure>
+<LightboxImage
+src={indoorNav2} fullSrc={indoorNav2Full}
+alt="Abstract diagram representing structured interaction states within a web-based indoor navigation configuration platform."
+caption="Simplified interaction model illustrating how mapping states, route logic, and configuration behaviors were structured to stabilize the platform."
+/>
 
 ## The work
 

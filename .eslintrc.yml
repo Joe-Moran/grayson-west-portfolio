@@ -12,3 +12,9 @@ extends:
   - 'eslint:recommended'
   - 'plugin:react/jsx-runtime'
   - 'plugin:astro/recommended'
+overrides:
+  - files: ['*.jsx', '*.mts', '*.ts', '*.tsx']
+    parser: '@typescript-eslint/parser'
+  - files: ['src/**/*.{js,jsx,mjs,mts,ts,tsx}', 'e2e/**/*.ts']
+    env:
+      browser: true

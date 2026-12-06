@@ -7,7 +7,7 @@ if (!import.meta.env.DEV) return Astro.redirect('/404');
 ---
 
 <Layout title="Screenshot frame preview">
-  <main>
+  <div class="screenshot-preview">
     <h1>Screenshot frames</h1>
     <p>One screenshot, three backgrounds. Click a frame to enlarge the original.</p>
     <h2>Rust</h2>
@@ -16,11 +16,14 @@ if (!import.meta.env.DEV) return Astro.redirect('/404');
     <ScreenshotImage src={screenshot} alt="OmniGraffle artboard layer diagram" background="gold" caption="Gold · 2% padding · drop shadow" />
     <h2>Plum</h2>
     <ScreenshotImage src={screenshot} alt="OmniGraffle artboard layer diagram" background="plum" caption="Plum · 2% padding · drop shadow" />
-  </main>
+  </div>
 </Layout>
 
 <style>
-  main { width: min(800px, calc(100% - 40px)); margin: 40px auto; }
+  .screenshot-preview {
+    width: min(800px, calc(100% - 40px));
+    margin: 40px auto;
+  }
   h1 { margin-bottom: 16px; }
   h2 { margin: 32px 0 16px; }
   p { margin-bottom: 24px; }

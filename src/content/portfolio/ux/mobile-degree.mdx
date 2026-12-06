@@ -33,8 +33,10 @@ import LightboxImage from '../../../components/LightboxImage.astro';
 import firstReleaseScope from '../../../assets/content/ux/mobile-app/first-release-scope.svg';
 import studentLearningJourney from '../../../assets/content/ux/mobile-app/student-learning-journey.svg';
 
-import mobileApp1 from '../../../assets/content/ux/mobile-app/mobileapp1.png';
-import mobileApp2 from '../../../assets/content/ux/mobile-app/mobileapp2.png';
+import mobileApp1 from '../../../assets/content/ux/mobile-app/optimized/mobileapp1-preview.webp';
+import mobileApp1Full from '../../../assets/content/ux/mobile-app/optimized/mobileapp1-large.webp';
+import mobileApp2 from '../../../assets/content/ux/mobile-app/optimized/mobileapp2-preview.webp';
+import mobileApp2Full from '../../../assets/content/ux/mobile-app/optimized/mobileapp2-large.webp';
 
 
 > _This case study reflects work completed in a consultancy environment. Client names, internal terminology, and visual artifacts have been removed or generalized due to confidentiality agreements. Because this platform was internal to the organization, original UI screens and workflow diagrams are not included. The structural challenges, leadership decisions, and measurable outcomes are accurately represented._
@@ -81,13 +83,11 @@ The experience needed to support a sequence of related activities: accessing cou
 
 I worked through these as connected flows. The goal was to make each step understandable and help students recognize what they had completed and what came next.
 
-<figure>
-  <LightboxImage
-  src={mobileApp1}
-  alt="Structured academic hierarchy diagram showing Degree, Series (Core Questions), Season (Course), Episode (Week), Parts, and linked assessment and progress tracking components aligned to accredited progression."
-  caption="Program Architecture Model: High-level academic structure aligning degree requirements, course sequencing, and mobile interaction flows."
-  />
-</figure>
+<LightboxImage
+src={mobileApp1} fullSrc={mobileApp1Full}
+alt="Structured academic hierarchy diagram showing Degree, Series (Core Questions), Season (Course), Episode (Week), Parts, and linked assessment and progress tracking components aligned to accredited progression."
+caption="Program Architecture Model: High-level academic structure aligning degree requirements, course sequencing, and mobile interaction flows."
+/>
 
 ### Designing around different assessment rules
 
@@ -97,13 +97,11 @@ I developed rough interaction models for each type before moving into visual ref
 
 Working through the behavior first kept the design grounded in the academic requirements.
 
-<figure>
-  <LightboxImage
-  src={mobileApp2}
-  alt="Assessment flow diagram illustrating video content, practice quizzes, graded assessments, competency mapping, progress tracking, and versioning logic designed to satisfy accreditation requirements on mobile."
-  caption="Assessment Flow Model: Structural interaction map showing how grading logic, competency mapping, and progress tracking connect within a mobile-first academic experience."
-  />
-</figure>
+<LightboxImage
+src={mobileApp2} fullSrc={mobileApp2Full}
+alt="Assessment flow diagram illustrating video content, practice quizzes, graded assessments, competency mapping, progress tracking, and versioning logic designed to satisfy accreditation requirements on mobile."
+caption="Assessment Flow Model: Structural interaction map showing how grading logic, competency mapping, and progress tracking connect within a mobile-first academic experience."
+/>
 
 ### Using familiar mobile interactions
 

@@ -6,12 +6,13 @@ import type { WebPage } from '../types/Page.mts';
 
 interface Props {
   title: string;
+  description?: string;
   currentDiscipline?: 'ux' | 'visual' | 'photo' | 'sound';
   subPages?: WebPage[];
 }
 
 const siteTitle = 'Grayson Gail West';
-const { title } = Astro.props;
+const { title, description = 'Portfolio of Grayson Gail West, featuring UX and product design case studies, visual design, photography, and sound projects.' } = Astro.props;
 const titleFormatted = title === siteTitle ? siteTitle : `${title} | ${siteTitle}`;
 import '../styles/index.css';
 
@@ -22,16 +23,19 @@ const mainLandmarkId = 'main-content';
 <html lang='en'>
   <head>
     <meta charset='UTF-8' />
-    <meta name='description' content='Astro description' />
+    <meta name='description' content={description} />
     <meta name='viewport' content='width=device-width' />
     <link rel='icon' type='image/svg+xml' href='/favicon.svg' />
     <meta name='generator' content={Astro.generator} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700;1,800;1,900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" />
     <title>{titleFormatted}</title>
   </head>
 
   <body>
     <Header mainLandmarkId={mainLandmarkId} currentDiscipline={Astro.props.currentDiscipline} />
-    <main id={mainLandmarkId}>
+    <main id={mainLandmarkId} tabindex="-1">
       <slot />
     </main>
     <Footer />

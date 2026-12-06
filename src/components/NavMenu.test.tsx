@@ -1,4 +1,4 @@
-import { render, fireEvent, screen } from '@testing-library/react';
+import { render, fireEvent, screen, within } from '@testing-library/react';
 import { it, expect } from 'vitest';
 import NavMenu from './NavMenu';
 const defaultProps = {
@@ -17,8 +17,12 @@ it('Does not render nav menu list on mount', () => {
 
 it('Renders nav menu list on click of activator button', () => {
   renderNavMenu();
-  fireEvent.click(screen.getByRole('button', { name: 'Expand navigation menu' }));
-  expect(screen.getByRole('navigation')).toBeInTheDocument();
+  const toggle = screen.getByRole('button', { name: 'Select subpage' });
+  fireEvent.click(toggle);
+  const menu = within(screen.getByRole('navigation', { name: 'Subpages' }));
+  expect(menu.getByRole('link', { name: 'story' })).toHaveAttribute('href', '/a');
+  expect(menu.getByRole('link', { name: 'story 23' })).toHaveAttribute('aria-current', 'page');
+  expect(toggle).toHaveAttribute('aria-expanded', 'true');
 });
 
 function renderNavMenu(props = defaultProps) {

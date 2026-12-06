@@ -1,6 +1,10 @@
-'*.{js,jsx,mjs,ts,astro,html}':
+'*.astro':
   - 'npm run lint:staged -- --fix'
   - 'npm run stylelint:staged -- --fix'
 
-'*.{js, jsx,ts}':
-  - 'npm run test -- --passWithNoTests'
+'src/**/*.{css,scss}':
+  - 'npm run stylelint:staged -- --fix'
+
+'*.{js,jsx,mjs,mts,ts,tsx}':
+  - 'npm run lint:staged -- --fix'
+  - 'npm run test -- related --run --passWithNoTests'

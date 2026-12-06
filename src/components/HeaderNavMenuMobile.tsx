@@ -1,5 +1,5 @@
 import type { WebPage } from '../types/Page.mts';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import './HeaderNavMenuMobile.scss';
 
 type DisciplineKey = 'ux' | 'visual' | 'photo' | 'sound';
@@ -19,6 +19,12 @@ export default function HeaderNavMenuMobile({
   disciplineSubpages,
 }: Props) {
   const [isOpen, setIsOpen] = useState(false);
+  const [isEnhanced, setIsEnhanced] = useState(false);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const drawerRef = useRef<HTMLElement>(null);
+
+  useEffect(() => setIsEnhanced(true), []);
 
   const subpagesForCurrent = useMemo(() => {
     if (!currentDiscipline) return [];
@@ -27,6 +33,7 @@ export default function HeaderNavMenuMobile({
 
   const isCurrentPath = (path: string) =>
     currentPath === path || currentPath.startsWith(path + '/');
+  const pagePath = currentPath.replace(/\/$/, '');
 
   const closeMenu = () => setIsOpen(false);
 
@@ -45,21 +52,71 @@ export default function HeaderNavMenuMobile({
       body.style.paddingRight = `${scrollbarWidth}px`;
     }
 
+    const background = new Map<HTMLElement, boolean>();
+    let branch: HTMLElement | null = containerRef.current;
+    while (branch?.parentElement) {
+      for (const sibling of branch.parentElement.children) {
+        if (sibling !== branch && sibling instanceof HTMLElement) {
+          background.set(sibling, sibling.inert);
+          sibling.inert = true;
+        }
+      }
+      branch = branch.parentElement;
+      if (branch === body) break;
+    }
+
+    drawerRef.current?.querySelector<HTMLAnchorElement>('a')?.focus();
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        setIsOpen(false);
+      }
+      if (event.key === 'Tab') {
+        const controls = [buttonRef.current, ...Array.from(
+          drawerRef.current?.querySelectorAll<HTMLAnchorElement>('a[href]') ?? []
+        )].filter((element): element is HTMLButtonElement | HTMLAnchorElement => !!element);
+        const index = controls.indexOf(document.activeElement as HTMLAnchorElement);
+        const next = event.shiftKey
+          ? (index <= 0 ? controls.length - 1 : index - 1)
+          : (index + 1) % controls.length;
+        event.preventDefault();
+        controls[next]?.focus();
+      }
+    };
+    const onResize = () => { if (window.innerWidth >= 769) setIsOpen(false); };
+    window.addEventListener('keydown', onKeyDown);
+    window.addEventListener('resize', onResize);
+
     return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      window.removeEventListener('resize', onResize);
+      background.forEach((wasInert, element) => { element.inert = wasInert; });
       body.style.overflow = prevOverflow;
       body.style.paddingRight = prevPaddingRight;
+      buttonRef.current?.focus({ preventScroll: true });
     };
   }, [isOpen]);
 
   return (
-    <div className="nav-container nav-container--mobile">
+    <div ref={containerRef} className="nav-container nav-container--mobile" data-enhanced={isEnhanced}
+      role={isOpen ? 'dialog' : undefined} aria-modal={isOpen ? true : undefined}
+      aria-label={isOpen ? 'Site navigation menu' : undefined}>
+      <nav className="nav-mobile-fallback" aria-label="Main site navigation">
+        {navItems.map((item) => (
+          <a key={item.path} href={item.path} aria-current={isCurrentPath(item.path) ? 'page' : undefined}>
+            {item.title}
+          </a>
+        ))}
+      </nav>
       <div className="nav-drawer-button-slot">
         <button
+          ref={buttonRef}
           type="button"
           className={`nav-drawer-button ${isOpen ? 'is-open' : ''}`}
           onClick={() => setIsOpen((v) => !v)}
           aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={isOpen}
+          aria-controls="mobile-navigation-drawer"
         >
           <span className="hamburger" aria-hidden="true">
             <span />
@@ -74,11 +131,12 @@ export default function HeaderNavMenuMobile({
           <button
             type="button"
             className="nav-drawer-backdrop"
-            aria-label="Close navigation menu"
+            aria-hidden="true"
+            tabIndex={-1}
             onClick={closeMenu}
           />
 
-          <nav className="nav-drawer" aria-label="Main site navigation">
+          <nav ref={drawerRef} id="mobile-navigation-drawer" className="nav-drawer" aria-label="Main site navigation">
             <div className="nav-drawer-header">
               <a href="/" className="logo nav-drawer-logo" onClick={closeMenu}>
                 GGW
@@ -107,6 +165,7 @@ export default function HeaderNavMenuMobile({
                   <li className="nav-drawer-item" key={item.path}>
                     <a
                       href={item.path}
+                      aria-current={pagePath === item.path ? 'page' : undefined}
                       className={`nav-drawer-link ${isCurrentPath(item.path) ? 'is-current' : ''}`}
                       onClick={closeMenu}
                     >
@@ -120,6 +179,7 @@ export default function HeaderNavMenuMobile({
                           <li key={p.path}>
                             <a
                               href={p.path}
+                              aria-current={pagePath === p.path ? 'page' : undefined}
                               className={`nav-drawer-sublink ${
                                 isCurrentPath(p.path) ? 'is-current' : ''
                               }`}

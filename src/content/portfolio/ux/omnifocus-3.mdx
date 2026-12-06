@@ -31,18 +31,25 @@ order: 2
 
 import LightboxImage from '../../../components/LightboxImage.astro';
 import ScreenshotImage from '../../../components/ScreenshotImage.astro';
-import tagsSidebar from '../../../assets/content/ux/omnifocus/tags-sidebar.png';
-import omniFocusIpad from '../../../assets/content/ux/omnifocus/omnifocus-3-ipad.png';
+import tagsSidebar from '../../../assets/content/ux/omnifocus/optimized/tags-sidebar-preview.webp';
+import tagsSidebarFull from '../../../assets/content/ux/omnifocus/optimized/tags-sidebar-large.webp';
+import omniFocusIpad from '../../../assets/content/ux/omnifocus/optimized/omnifocus-3-ipad-preview.webp';
+import omniFocusIpadFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-3-ipad-large.webp';
 
-import omniFocusForecast from '../../../assets/content/ux/omnifocus/omnifocus-forecast.png';
-import omniFocusInspectors from '../../../assets/content/ux/omnifocus/omnifocus-inspectors.png';
-import omniFocusIos from '../../../assets/content/ux/omnifocus/of4-hero.png';
-import omniFocusPerspectives from '../../../assets/content/ux/omnifocus/omnifocus-perspectives.png';
-import omniFocusTags from '../../../assets/content/ux/omnifocus/omnifocus-tags.png';
+import omniFocusForecast from '../../../assets/content/ux/omnifocus/optimized/omnifocus-forecast-preview.webp';
+import omniFocusForecastFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-forecast-large.webp';
+import omniFocusInspectors from '../../../assets/content/ux/omnifocus/optimized/omnifocus-inspectors-preview.webp';
+import omniFocusInspectorsFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-inspectors-large.webp';
+import omniFocusIos from '../../../assets/content/ux/omnifocus/optimized/of4-hero-preview.webp';
+import omniFocusIosFull from '../../../assets/content/ux/omnifocus/optimized/of4-hero-large.webp';
+import omniFocusPerspectives from '../../../assets/content/ux/omnifocus/optimized/omnifocus-perspectives-preview.webp';
+import omniFocusPerspectivesFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-perspectives-large.webp';
+import omniFocusTags from '../../../assets/content/ux/omnifocus/optimized/omnifocus-tags-preview.webp';
+import omniFocusTagsFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-tags-large.webp';
 
 
 <ScreenshotImage
-  src={omniFocusIos}
+  src={omniFocusIos} fullSrc={omniFocusIosFull}
   background="gold"
   alt="OmniFocus displayed on a desktop Mac, MacBook, iPad, iPhone, and Apple Watch."
   caption="OmniFocus across Mac, iPad, iPhone, and Apple Watch."
@@ -54,7 +61,7 @@ import omniFocusTags from '../../../assets/content/ux/omnifocus/omnifocus-tags.p
 OmniFocus is a task management application for Mac, iPhone, and iPad. Version 3 focused on giving people more flexibility in how they organized and viewed their work.
 
 <ScreenshotImage
-  src={omniFocusIpad}
+  src={omniFocusIpad} fullSrc={omniFocusIpadFull}
   background="rust"
   alt="OmniFocus 3 on iPad showing Home navigation, a project outline with tagged tasks, and the selected action’s inspector."
   caption="OmniFocus 3 on iPad, with navigation, a project outline, and an action inspector displayed side by side."
@@ -97,7 +104,7 @@ Moving from one context to multiple tags sounded straightforward. Once we began 
 **Use the language customers already understood**
 
 <ScreenshotImage
-  src={tagsSidebar}
+  src={tagsSidebar} fullSrc={tagsSidebarFull}
   background="plum"
   alt="OmniFocus 3’s Tags view with a nested tag hierarchy in the sidebar, a selected coworker tag, and a matching action in the outline."
   caption="OmniFocus 3’s Tags view, showing nested tags in the sidebar and matching actions in the outline."
@@ -121,13 +128,11 @@ We experimented with showing every tag in the fluid layout, but heavily tagged a
 
 This let people assign the tags they needed while keeping the task list manageable.
 
-<figure>
-  <LightboxImage
-    src={omniFocusTags}
-    alt="OmniFocus 3 in dark mode with nested tags, an action outline, and the selected action’s tag inspector."
-    caption="OmniFocus 3’s dark-mode Tags view, showing the tag hierarchy, task outline, and tag editing controls in the inspector."
-  />
-</figure>
+<LightboxImage
+  src={omniFocusTags} fullSrc={omniFocusTagsFull}
+  alt="OmniFocus 3 in dark mode with nested tags, an action outline, and the selected action’s tag inspector."
+  caption="OmniFocus 3’s dark-mode Tags view, showing the tag hierarchy, task outline, and tag editing controls in the inspector."
+/>
 
 ### Making custom perspectives more flexible
 
@@ -139,13 +144,11 @@ On Mac, we used the native predicate editor framework as the foundation for conf
 
 The expanded perspectives were warmly received by advanced users and became a frequent topic of discussion in the OmniFocus community.
 
-<figure>
-  <LightboxImage
-    src={omniFocusPerspectives}
-    alt="OmniFocus 3’s custom perspective editor with the filter criteria menu open."
-    caption="The custom perspective editor, with filtering rules for task availability, status, duration, tags, and projects."
-  />
-</figure>
+<LightboxImage
+  src={omniFocusPerspectives} fullSrc={omniFocusPerspectivesFull}
+  alt="OmniFocus 3’s custom perspective editor with the filter criteria menu open."
+  caption="The custom perspective editor, with filtering rules for task availability, status, duration, tags, and projects."
+/>
 
 ### Bringing tasks and calendar events into one timeline
 
@@ -157,13 +160,11 @@ We integrated calendar events into the Forecast outline alongside tasks. To keep
 
 The combined timeline made the relationship between scheduled events and due tasks easier to see while preserving familiar calendar cues.
 
-<figure>
-  <LightboxImage
-    src={omniFocusForecast}
-    alt="OmniFocus 3’s Forecast view with due tasks and green calendar events, highlighted by a Calendar Events callout."
-    caption="Forecast brings due tasks and calendar events into one outline, using calendar colors and icons to distinguish events."
-  />
-</figure>
+<LightboxImage
+  src={omniFocusForecast} fullSrc={omniFocusForecastFull}
+  alt="OmniFocus 3’s Forecast view with due tasks and green calendar events, highlighted by a Calendar Events callout."
+  caption="Forecast brings due tasks and calendar events into one outline, using calendar colors and icons to distinguish events."
+/>
 
 ### Letting people configure the iOS inspector
 
@@ -173,13 +174,11 @@ We designed a way to reorder the controls and hide less frequently used fields. 
 
 This allowed people to put their most-used controls first and reduce the amount they had to scan. It preserved the application’s capabilities while giving users more control over their editing experience.
 
-<figure>
-  <LightboxImage
-    src={omniFocusInspectors}
-    alt="OmniFocus 3 on iPhone showing the action inspector and Customize Inspector panel with draggable control rows."
-    caption="The iOS action inspector alongside its customization panel, where users can reorder controls to suit their workflow."
-  />
-</figure>
+<LightboxImage
+  src={omniFocusInspectors} fullSrc={omniFocusInspectorsFull}
+  alt="OmniFocus 3 on iPhone showing the action inspector and Customize Inspector panel with draggable control rows."
+  caption="The iOS action inspector alongside its customization panel, where users can reorder controls to suit their workflow."
+/>
 
 ## Results
 

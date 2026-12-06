@@ -1,27 +1,63 @@
 ---
+// Original React version is retained in ValuesReact.astro for easy rollback.
 import { getEntry } from 'astro:content';
 const allTraits = await getEntry('personality', 'traits');
-import Marquee from './Marquee.jsx';
 ---
 
-<div class='my-personality'>
-  <Marquee client:only='react' className='personality-traits'>
-    {
-      allTraits.data.traits.map((trait: string, index: number) => (
-        <>
-          <span class='trait'>{trait}</span>
-          <img class='trait-asset' src={allTraits.data.assets[index]} />
-        </>
-      ))
-    }
-  </Marquee>
-</div>
+<section class="my-personality" aria-label="Values and interests">
+  <input class="pause-toggle" type="checkbox" id="pause-values" />
+  <label class="pause-label" for="pause-values">Pause scrolling</label>
+  <div class="values-viewport">
+    <div class="values-track">
+      {[0, 1].map((copy) => (
+        <div class="values-group" aria-hidden={copy === 1 ? 'true' : undefined}>
+          {allTraits.data.traits.map((trait: string, index: number) => (
+            <span class="trait-item">
+              <span class="trait">{trait}</span>
+              {allTraits.data.assets[index] && (
+                <img class="trait-asset" src={allTraits.data.assets[index]} alt="" width="36" height="36" />
+              )}
+            </span>
+          ))}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
 
 <style>
   .my-personality {
+    position: relative;
+    min-width: 0;
     padding: 8px 0;
     border-top: 3px solid var(--color-border);
     border-bottom: 3px solid var(--color-border);
+  }
+
+  .values-viewport {
+    overflow: hidden;
+  }
+
+  .values-track {
+    display: flex;
+    width: max-content;
+    animation: values-scroll 320s linear infinite;
+  }
+
+  .values-group {
+    display: flex;
+    flex-shrink: 0;
+    gap: 39px;
+    align-items: center;
+    padding-right: 39px;
+  }
+
+  .trait-item {
+    display: inline-flex;
+    flex-shrink: 0;
+    gap: 39px;
+    align-items: center;
+    white-space: nowrap;
   }
 
   .trait {
@@ -32,15 +68,74 @@ import Marquee from './Marquee.jsx';
   }
 
   .trait-asset {
+    width: 36px;
     height: 36px;
+    object-fit: contain;
   }
-</style>
 
-<style is:global>
-  /* Child component selection requires global styling to apply */
-  .personality-traits .rfm-child {
-    display: flex;
-    gap: 39px;
-    align-items: center;
+  .pause-toggle,
+  .pause-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .pause-toggle:focus-visible + .pause-label,
+  .my-personality:hover .pause-label,
+  .pause-toggle:checked + .pause-label {
+    top: 100%;
+    right: 12px;
+    z-index: 1;
+    width: auto;
+    height: auto;
+    padding: 4px 10px;
+    clip-path: none;
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    background: var(--color-background);
+    border: 1px solid currentcolor;
+    border-radius: 4px;
+  }
+
+  .pause-toggle:focus-visible + .pause-label {
+    outline: 2px solid var(--orange);
+    outline-offset: 2px;
+  }
+
+  .pause-toggle:checked ~ .values-viewport .values-track {
+    animation-play-state: paused;
+  }
+
+  @keyframes values-scroll {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .values-track {
+      width: 100%;
+      animation: none;
+    }
+
+    .values-group {
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      padding: 8px 16px;
+    }
+
+    .values-group[aria-hidden='true'],
+    .pause-toggle,
+    .pause-label {
+      display: none;
+    }
+
+    .trait-item {
+      gap: 16px;
+      white-space: normal;
+    }
   }
 </style>

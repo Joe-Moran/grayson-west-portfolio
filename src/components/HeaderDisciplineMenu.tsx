@@ -1,5 +1,5 @@
 import type { WebPage } from '../types/Page.mts';
-import { useRef, useState } from 'react';
+import { useRef, useState, type FocusEvent, type KeyboardEvent } from 'react';
 import './HeaderDisciplineMenu.scss';
 
 export default function HeaderDisciplineMenu({
@@ -14,11 +14,11 @@ export default function HeaderDisciplineMenu({
   const self = useRef<HTMLDivElement>(null);
   const [isActive, setIsActive] = useState(false);
 
-  const keyUpListener = (event: React.KeyboardEvent<HTMLDivElement>) => {
+  const keyUpListener = (event: KeyboardEvent<HTMLDivElement>) => {
     if (event.key === 'Escape') setIsActive(false);
   };
 
-  const blurListener = (event: React.FocusEvent<HTMLButtonElement>) => {
+  const blurListener = (event: FocusEvent<HTMLButtonElement>) => {
     const isSelfOrChildInFocus = self.current?.contains(event.relatedTarget as Node);
     if (!isSelfOrChildInFocus) setIsActive(false);
   };

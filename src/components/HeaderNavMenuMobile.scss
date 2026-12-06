@@ -1,10 +1,10 @@
 /* ✅ Mobile nav container should keep a stable width in the header
    even when the hamburger becomes position:fixed (open state). */
-.nav-container--mobile { 
-  flex: 1;
+.nav-container--mobile {
   display: flex;
-  justify-content: flex-end;
+  flex: 1;
   align-items: center;
+  justify-content: flex-end;
 
   /* ✅ This prevents header GGW from shifting when button becomes fixed */
   min-width: 56px;
@@ -12,31 +12,42 @@
 
 /* ✅ Keeps header layout stable even when the real button becomes fixed */
 .nav-drawer-button-slot {
-  width: 56px;
-  height: 56px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  width: 56px;
+  height: 56px;
 }
 
 /* Hamburger button (in header) */
+.nav-mobile-fallback {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  justify-content: flex-end;
+  padding: 12px 16px;
+}
+
+.nav-container--mobile[data-enhanced='true'] .nav-mobile-fallback,
+.nav-container--mobile[data-enhanced='false'] .nav-drawer-button-slot {
+  display: none;
+}
+
 .nav-drawer-button {
-  color: var(--color-nav);
-  background: transparent;
-  border: 0;
+  position: relative;
+  z-index: 10000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
   /* ✅ fixed button size so header layout is stable */
   width: 56px;
   height: 56px;
-
   padding: 10px;
+  color: var(--color-nav);
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  position: relative;
-  z-index: 10000;
+  background: transparent;
+  border: 0;
 
   &:not(:focus-visible) {
     outline: none;
@@ -52,18 +63,18 @@
 }
 
 .hamburger {
-  width: 26px;
-  height: 18px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  width: 26px;
+  height: 18px;
 }
 
 .hamburger span {
   display: block;
-  height: 2px;
   width: 100%;
-  background: currentColor;
+  height: 2px;
+  background: currentcolor;
   border-radius: 999px;
   transition: transform 160ms ease, opacity 160ms ease;
 }
@@ -72,9 +83,11 @@
 .nav-drawer-button[aria-expanded='true'] .hamburger span:nth-child(1) {
   transform: translateY(8px) rotate(45deg);
 }
+
 .nav-drawer-button[aria-expanded='true'] .hamburger span:nth-child(2) {
   opacity: 0;
 }
+
 .nav-drawer-button[aria-expanded='true'] .hamburger span:nth-child(3) {
   transform: translateY(-8px) rotate(-45deg);
 }
@@ -84,28 +97,28 @@
   position: fixed;
   inset: 0;
   z-index: 9997;
-  border: 0;
-  background: rgba(0, 0, 0, 0.45);
   cursor: pointer;
+  background: rgb(0 0 0 / 45%);
+  border: 0;
 }
 
 /* Full-screen drawer */
 .nav-drawer {
   position: fixed;
-  z-index: 9998;
   inset: 0;
+  z-index: 9998;
   width: 100vw;
-  background: var(--color-background);
   padding: 18px 16px;
   overflow-y: auto;
+  background: var(--color-background);
 }
 
 /* Top row inside the drawer */
 .nav-drawer-header {
   display: flex;
+  gap: 12px;
   align-items: center;
   justify-content: flex-start;
-  gap: 12px;
 
   /* space for the pinned X button */
   padding-right: 56px;
@@ -114,12 +127,14 @@
 
 /* Drawer logo link wrapper */
 .nav-drawer-logo {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
 }
 
 /* ✅ Match the real header logo exactly (from Header.astro) */
 .nav-drawer-header .logo {
+  display: inline-flex;
+  align-items: center;
   padding: 10px;
   font-size: 2.5rem;
   font-style: italic;
@@ -127,75 +142,68 @@
   line-height: 1;
   color: var(--orange);
   text-decoration: none;
-
-  display: inline-flex;
-  align-items: center;
 }
 
 /* Menu list */
 .nav-drawer-list {
-  list-style: none;
-  margin: 8px 0 0 0;
   padding: 0;
+  margin: 8px 0 0;
+  list-style: none;
 }
 
 .nav-drawer-item {
-  margin: 0;
   padding: 0;
+  margin: 0;
 }
 
 /* Main links */
 .nav-drawer-link {
   display: block;
+  padding: 10px 6px;
   font-size: 1.05rem;
   font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
   color: var(--color-nav);
   text-decoration: none;
-
-  padding: 10px 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
   border-radius: 8px;
 
   &:hover,
   &:focus-visible {
     text-decoration: none;
-    background: rgba(255, 255, 255, 0.06);
+    background: rgb(255 255 255 / 6%);
   }
 }
 
 .nav-drawer-link.is-current {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgb(255 255 255 / 8%);
 }
 
 /* Subpages list */
 .nav-drawer-sublist {
+  padding: 6px 0 0;
+  margin: 6px 0 14px;
   list-style: none;
-  margin: 6px 0 14px 0;
-  padding: 6px 0 0 0;
-  border-left: 2px solid rgba(255, 255, 255, 0.08);
+  border-left: 2px solid rgb(255 255 255 / 8%);
 }
 
 .nav-drawer-sublink {
   display: block;
   padding: 10px 10px 10px 14px;
   margin-left: 6px;
-
-  color: var(--white);
-  text-decoration: none;
-
   font-size: 1rem;
   font-weight: 650;
-
+  color: var(--white);
+  text-decoration: none;
   border-radius: 10px;
 
   &:hover,
   &:focus-visible {
     text-decoration: none;
-    background: rgba(255, 255, 255, 0.06);
+    background: rgb(255 255 255 / 6%);
   }
 }
 
 .nav-drawer-sublink.is-current {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgb(255 255 255 / 8%);
 }
