@@ -1,0 +1,8 @@
+---
+interface Props { items: { value: string; label: string }[]; attribution?: string; }
+const { items, attribution } = Astro.props;
+---
+<div class:list={['outcome-index', { 'outcome-index-qualitative': items.every(item => !/[0-9]/.test(item.value)) }]}>
+  <dl>{items.map(item => <div class="outcome-row"><dt>{item.value.replace(/^\+/, '')}</dt><dd>{item.label}</dd></div>)}</dl>
+  {attribution && <p class="outcome-attribution">{attribution}</p>}
+</div>

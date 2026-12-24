@@ -1,0 +1,111 @@
+---
+interface Item { value: number; unit: string; label: string; tone?: 'ink' | 'accent'; }
+interface Group { title: string; items: Item[]; compare?: boolean; }
+interface Props { groups: Group[]; note?: string; }
+const { groups, note } = Astro.props;
+---
+<div class="case-results-highlights">
+  <div class="highlights-groups">
+    {groups.map(group => <section aria-label={group.title}>
+      <h3>{group.title}</h3>
+      <div class:list={['highlight-items', { 'highlight-items-paired': group.items.length > 1 }]}>
+        {group.items.map(item => <div class:list={['highlight-item', { 'highlight-ink': item.tone === 'ink' }]}>
+          <p class="highlight-number">{item.value}<span>{item.unit}</span></p>
+          <p class="highlight-label">{item.label}</p>
+          {group.compare && <div class="highlight-track" aria-hidden="true"><span style={{ width: `${item.value / Math.max(...group.items.map(item => item.value)) * 100}%` }} /></div>}
+        </div>)}
+      </div>
+    </section>)}
+  </div>
+  {note && <p class="highlights-note">{note}</p>}
+</div>
+
+<style>
+  .case-results-highlights {
+    min-width: 0;
+    padding-block: 24px;
+    border-block: 1px solid var(--rule);
+    container-type: inline-size;
+  }
+
+  .highlights-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 32px;
+  }
+
+  .highlights-groups h3 {
+    margin: 0 0 24px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .highlight-items {
+    display: grid;
+    gap: 24px;
+  }
+
+  .highlight-items-paired {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .highlight-item {
+    --highlight-color: var(--accent);
+
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .highlight-ink {
+    --highlight-color: var(--ink);
+  }
+
+  .highlight-number {
+    margin: 0;
+    font-size: clamp(52px, 9cqw, 76px);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    color: var(--highlight-color);
+    letter-spacing: -0.05em;
+  }
+
+  .highlight-number span {
+    font-size: 0.45em;
+    letter-spacing: -0.02em;
+  }
+
+  .highlight-label {
+    margin: 12px 0 0;
+    font-size: 17px;
+    line-height: 1.4;
+  }
+
+  .highlight-track {
+    padding-top: 16px;
+    margin-top: auto;
+  }
+
+  .highlight-track span {
+    display: block;
+    height: 9px;
+    background: var(--highlight-color);
+  }
+
+  .highlights-note {
+    margin-top: 24px;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--muted);
+  }
+
+  @media (width <= 767px) {
+    .highlights-groups {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

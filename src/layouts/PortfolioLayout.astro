@@ -1,0 +1,56 @@
+---
+import geist from '../assets/fonts/geist/Geist-variable.ttf?url';
+import LightboxGlobal from '../components/LightboxGlobal.astro';
+import '../styles/portfolio.css';
+interface Props { title: string; description: string; theme?: 'light' | 'dark'; pageClass?: string; socialImage?: string; socialImageAlt?: string; }
+const { title, description, theme = 'light', pageClass, socialImage, socialImageAlt } = Astro.props;
+const pathname = Astro.url.pathname;
+const canonical = new URL(pathname, 'https://graysongwest.com').href;
+const links = [{ href: '/', label: 'Product Design', current: pathname === '/' || pathname.startsWith('/the-work/ux/') }, { href: '/creative', label: 'Creative Work', current: pathname.startsWith('/creative') }, { href: '/about', label: 'About', current: pathname === '/about' }, { href: '/documents/grayson-west-resume.pdf', label: 'Résumé', current: false }];
+---
+<!doctype html>
+<html lang="en" data-theme={theme}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta property="og:title" content={`${title} | Grayson West`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    {socialImage && <><meta property="og:image" content={new URL(socialImage, 'https://graysongwest.com').href} /><meta property="og:image:alt" content={socialImageAlt || title} /></>}
+    <meta property="og:url" content={canonical} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href={geist} as="font" type="font/ttf" crossorigin />
+    <title>{title} | Grayson West</title>
+  </head>
+  <body class:list={['portfolio-site', pageClass]}>
+    <a class="portfolio-skip" href="#main-content">Skip to main content</a>
+    <header class="portfolio-header page-width">
+      <a class="portfolio-name" href="/">Grayson West</a>
+      <nav class="portfolio-desktop-nav" aria-label="Main site navigation">{links.map(link => <a href={link.href} aria-current={link.current ? 'page' : undefined}>{link.label}</a>)}</nav>
+      <details class="portfolio-menu">
+        <summary class="portfolio-menu-toggle" aria-label="Menu" aria-controls="portfolio-mobile-nav">
+          <span class="portfolio-menu-icon" aria-hidden="true"></span>
+        </summary>
+        <nav id="portfolio-mobile-nav" aria-label="Mobile site navigation">{links.map(link => <a href={link.href} aria-current={link.current ? 'page' : undefined}>{link.label}</a>)}</nav>
+      </details>
+    </header>
+    <main id="main-content" tabindex="-1"><slot /></main>
+    <footer class="portfolio-footer">
+      <div class="page-width footer-grid">
+        <a class="portfolio-name" href="/">Grayson West</a>
+        <nav aria-label="Contact links"><a href="mailto:graysongwest@protonmail.com">Contact</a><a href="https://www.linkedin.com/in/graysongwest">LinkedIn</a><a href="/documents/grayson-west-resume.pdf">Résumé</a><a href="/how-i-think">Writing</a></nav>
+      </div>
+    </footer>
+    <LightboxGlobal />
+    <script>
+      const menu = document.querySelector<HTMLDetailsElement>('.portfolio-menu');
+      menu?.addEventListener('keydown', event => {
+        if (event.key !== 'Escape' || !menu.open) return;
+        menu.open = false;
+        menu.querySelector('summary')?.focus();
+      });
+    </script>
+  </body>
+</html>

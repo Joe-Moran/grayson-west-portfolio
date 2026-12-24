@@ -1,0 +1,33 @@
+---
+import EditorialSection from './EditorialSection.astro';
+---
+<EditorialSection number="04" label="Results" id="results">
+  <div class="case-results-composition"><slot /></div>
+</EditorialSection>
+
+<style is:global>
+  .case-editorial .case-results-composition {
+    display: grid;
+    gap: 24px;
+    max-width: 65ch;
+  }
+
+  .case-editorial .case-results-composition > p {
+    margin: 0;
+  }
+
+  .case-editorial .case-results-composition > p:first-child {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  .case-editorial .case-results-composition > ul {
+    margin-block: 0;
+  }
+
+  .case-editorial .case-results-composition > p strong, .case-editorial .case-results-composition > ul strong {
+    color: var(--accent);
+  }
+</style>

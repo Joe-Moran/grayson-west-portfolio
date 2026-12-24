@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Mapping the way indoors.</title><desc id="desc">A fictional building map represents the web application designed for facilities managers. Mapping information supports a separate smartphone navigation application for blind and low-vision people. The web application was the designer's focus.</desc>
+<rect width="1440" height="900" fill="#F3F2ED"/>
+<g font-family="Geist, Arial, sans-serif" fill="#242424">
+<text x="64" y="65" font-size="19" font-weight="600" letter-spacing="2" fill="#C74330">ACCESSIBILITY NAVIGATION / PRODUCT DESIGN</text>
+<text x="64" y="143" font-size="65" font-weight="700" letter-spacing="-2">Mapping the way indoors.</text>
+<text x="66" y="190" font-size="25" fill="#656560">Two applications. One accessible indoor navigation platform.</text>
+<path d="M64 228H1376" stroke="#96968F"/>
+<text x="64" y="268" font-size="19" font-weight="700" fill="#C74330">01 / WEB APPLICATION</text>
+<text x="64" y="304" font-size="30" font-weight="700">Building mapping and configuration</text>
+<text x="64" y="332" font-size="20" fill="#656560">For facilities managers</text>
+<text x="1040" y="268" font-size="19" font-weight="700" fill="#C74330">02 / MOBILE APPLICATION</text>
+<text x="1040" y="302" font-size="26" font-weight="700">Accessible indoor</text><text x="1040" y="331" font-size="26" font-weight="700">navigation</text>
+<g transform="translate(64 360)">
+<rect width="836" height="350" fill="#E4E3DE"/>
+<path d="M24 24H812V238H682V326H24Z" fill="#FAFAF8" stroke="#242424" stroke-width="4"/>
+<g fill="#E4E3DE"><path d="M28 28H220V132H28Z M224 28H455V132H224Z M459 28H808V132H459Z M28 218H220V322H28Z M224 218H405V322H224Z M409 218H678V322H409Z"/></g>
+<g stroke="#242424" stroke-width="3" fill="none"><path d="M24 134H102 M142 134H315 M355 134H600 M640 134H812 M24 216H102 M142 216H290 M330 216H525 M565 216H682 M222 24V134 M457 24V134 M222 216V326 M407 216V326"/></g>
+<g font-size="17" fill="#656560" text-anchor="middle"><text x="122" y="82">Office</text><text x="340" y="82">Meeting room</text><text x="635" y="60">Room C</text><text x="65" y="295">Lobby</text><text x="315" y="280">Room A</text><text x="540" y="280">Room B</text></g>
+<g stroke="#96968F" stroke-width="2" stroke-dasharray="5 6" fill="none"><path d="M122 175H740 M122 134V216 M335 134V175 M310 175V216 M545 175V216 M620 134V175"/></g>
+<path d="M122 272V175H620V91" fill="none" stroke="#C74330" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#F3F2ED" stroke="#C74330" stroke-width="3"><circle cx="122" cy="175" r="7"/><circle cx="310" cy="175" r="7"/><circle cx="545" cy="175" r="7"/><circle cx="620" cy="175" r="7"/></g>
+<circle cx="122" cy="272" r="10" fill="#C74330"/><circle cx="620" cy="91" r="12" fill="#F3F2ED" stroke="#C74330" stroke-width="4"/><circle cx="620" cy="91" r="4" fill="#C74330"/>
+<text x="140" y="278" font-size="15" font-weight="600" fill="#C74330">START</text><text x="638" y="97" font-size="15" font-weight="600" fill="#C74330">DESTINATION</text>
+</g>
+<path d="M910 535H1030" stroke="#C74330" stroke-width="2" stroke-dasharray="5 5"/><text x="970" y="508" font-size="15" text-anchor="middle" fill="#656560">Mapping data</text><text x="970" y="527" font-size="15" text-anchor="middle" fill="#656560">supports</text>
+<rect x="1110" y="350" width="170" height="360" rx="26" fill="#242424"/><rect x="1117" y="357" width="156" height="346" rx="20" fill="#FAFAF8"/>
+<rect x="1169" y="366" width="52" height="10" rx="5" fill="#242424"/>
+<text x="1128" y="405" font-size="16" font-weight="700">Navigating</text>
+<text x="1128" y="424" font-size="14">Room C</text>
+<rect x="1125" y="438" width="140" height="166" rx="8" fill="#FFFFFF" stroke="#E4E3DE"/>
+<path d="M1148 482H1190" stroke="#D1D0CA" stroke-width="9"/>
+<path d="M1169 509V460 M1155 474L1169 460L1183 474" fill="none" stroke="#C74330" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1137" y="529" font-size="16" font-weight="600">Continue</text><text x="1137" y="548" font-size="16" font-weight="600">straight to</text><text x="1137" y="567" font-size="16" font-weight="600">the corridor</text><text x="1137" y="592" font-size="23" font-weight="700">30 ft</text>
+<rect x="1124" y="644" width="142" height="38" rx="7" fill="#FFFFFF" stroke="#E4E3DE"/>
+<text x="1158" y="659" font-size="10" font-weight="600" text-anchor="middle">Review</text><text x="1158" y="671" font-size="10" font-weight="600" text-anchor="middle">directions</text>
+<rect x="1193" y="650" width="65" height="26" rx="13" fill="#242424"/><text x="1225.5" y="668" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Stop</text>
+<rect x="1165" y="688" width="60" height="4" rx="2" fill="#242424"/>
+<rect x="64" y="729" width="164" height="30" fill="#C74330"/><text x="146" y="750" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">MY DESIGN FOCUS</text>
+<text x="1040" y="739" font-size="18" fill="#656560">For blind and low-vision people</text><text x="1040" y="762" font-size="16" fill="#656560">Separate application</text>
+<path d="M64 789H1376" stroke="#96968F"/>
+<path d="M64 815H103" stroke="#C74330" stroke-width="4"/><text x="116" y="821" font-size="17">Illustrative route</text><path d="M350 815H389" stroke="#96968F" stroke-width="2" stroke-dasharray="5 5"/><text x="402" y="821" font-size="17">Navigation network</text>
+<text x="64" y="864" font-size="17" fill="#656560">Fictional building and generalized mobile guidance illustration. Not original client artwork.</text>
+</g></svg>

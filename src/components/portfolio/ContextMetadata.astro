@@ -1,0 +1,7 @@
+---
+interface Props { groups: { label: string; items: { label: string; value: string }[] }[]; }
+const { groups } = Astro.props;
+---
+<div class="case-meta-groups">
+  {groups.map(group => <div class="case-meta-group"><p class="metadata-group-label">{group.label}</p><dl class="case-meta-list">{group.items.map(item => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl></div>)}
+</div>

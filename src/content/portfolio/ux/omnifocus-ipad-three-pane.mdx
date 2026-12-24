@@ -30,14 +30,15 @@ disciplines:
 order: 2.5
 ---
 
-import ScreenshotImage from '../../../components/ScreenshotImage.astro';
+import ApprovedDiagram from '../../../components/portfolio/ApprovedDiagram.astro';
+import adaptivePreview from '../../../assets/redesign/omnifocus-three-pane/omnifocus-adaptive-pane-framework.png';
+import pinnedPreview from '../../../assets/redesign/omnifocus-three-pane/omnifocus-temporary-pinned-panes.png';
+import adaptivePanes from '../../../assets/redesign/omnifocus-three-pane/omnifocus-adaptive-pane-framework.svg?raw';
+import pinnedPanes from '../../../assets/redesign/omnifocus-three-pane/omnifocus-temporary-pinned-panes.svg?raw';
 import LightboxImage from '../../../components/LightboxImage.astro';
-import panePersonas from '../../../assets/content/ux/omnifocus/personas/optimized/omnifocus-pane-persona-preview.webp';
-import panePersonasFull from '../../../assets/content/ux/omnifocus/personas/optimized/omnifocus-pane-persona-large.webp';
+import panePersonas from '../../../assets/content/ux/omnifocus/personas/omnifocus-personas.svg';
 import screenClasses from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/screen-classes-preview.webp';
 import screenClassesFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/screen-classes-large.webp';
-import threePaneCard from '../../../assets/content/ux/omnifocus/optimized/three-pane-card-preview.webp';
-import threePaneCardFull from '../../../assets/content/ux/omnifocus/optimized/three-pane-card-large.webp';
 import CaseStudyVideo from '../../../components/CaseStudyVideo.astro';
 import PrototypeComparison from '../../../components/PrototypeComparison.astro';
 import landscapeFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-full-preview.webp';
@@ -50,49 +51,53 @@ import portraitTwoThirds from '../../../assets/content/ux/omnifocus/three-pane-p
 import portraitTwoThirdsFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/portrait-two-thirds-large.webp';
 import landscapeOverlay from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-overlay-preview.webp';
 import landscapeOverlayFull from '../../../assets/content/ux/omnifocus/three-pane-prototype/optimized/landscape-overlay-large.webp';
+import EditorialSection from '../../../components/portfolio/EditorialSection.astro';
+import ContextMetadata from '../../../components/portfolio/ContextMetadata.astro';
+import CaseStudyResults from '../../../components/portfolio/CaseStudyResults.astro';
+import { caseDetails } from '../../../lib/projects';
+import ResultsHighlights from '../../../components/portfolio/ResultsHighlights.astro';
 
-<ScreenshotImage
-  src={threePaneCard} fullSrc={threePaneCardFull}
-  background="rust"
-  alt="OmniFocus showing project navigation on the left, a task outline in the center, and the selected action’s inspector on the right."
-  caption="OmniFocus with navigation, the task outline, and the action inspector visible side by side."
-/>
-
-## Overview
+<EditorialSection number="01" label="Context" id="context">
 
 OmniFocus users wanted an iPad experience that offered more of the visibility and control they had on the Mac. Moving between navigation, tasks, and editing controls required too many taps and made it difficult to keep the surrounding context in view.
 
 We designed a flexible three-pane layout that could show navigation, the task outline, and the inspector together. The layout adapted to different iPad sizes, device orientations, and multitasking configurations.
 
-## My role
+<ContextMetadata groups={caseDetails['omnifocus-ipad-three-pane'].metadataGroups || []} />
 
 I developed the layout concept and interaction framework in collaboration with a senior engineer. I led research, interaction design, and UI design for the project.
 
 Throughout development, I worked directly with the CEO, CTO, project manager, and QA team. Close collaboration with engineering was central to exploring the behavior and making sure the custom layout could be maintained over time.
 
-## The challenge
+</EditorialSection>
+
+<EditorialSection number="02" label="Challenge" id="challenge">
 
 A more Mac-like experience was the most frequently requested improvement for OmniFocus on iOS. People wanted to see more of their work at once and reach frequently used controls without repeatedly moving between screens.
 
 The challenge was making that experience work within the changing space available on an iPad. A layout that accommodated three panes in landscape might not fit in portrait or alongside another application.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
 <LightboxImage
   src={screenClasses} fullSrc={screenClassesFull}
   alt="A matrix of iPhone and iPad device sizes in portrait and landscape, including iPad multitasking configurations with different available widths."
   caption="Device sizes, orientations, and multitasking configurations considered when defining the pane system’s layout behavior."
 />
+</div>
 
 We also needed to consider maintenance. The engineering team generally favored Apple’s standard interface frameworks and was concerned that a custom layout could require substantial repairs after operating-system updates.
 
-## Approach
+### Approach
 
 We used two personas to balance quick, straightforward task management with the needs of people who wanted multiple panes and greater control over their workspace.
 
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
 <LightboxImage
-  src={panePersonas} fullSrc={panePersonasFull}
+  src={panePersonas} fullSrc={panePersonas}
   alt="Two OmniFocus personas: Alex, a university student who needs quick and simple task management, and Dr. Thompson, a power user who needs multiple panes and a customizable workspace."
   caption="Two personas helped us evaluate the layout against different needs: quick task management and sustained work across multiple panes."
 />
+</div>
 
 We began by working through what was technically possible and maintainable with engineering.
 
@@ -104,14 +109,17 @@ We used repeated prototyping and testing to refine those behaviors before settli
 
 The engineer and I built this prototype to test pane widths, visibility, and layout behavior before applying the framework to OmniFocus. Colored regions isolated each pane so we could evaluate the structure independently of the finished interface. Blue represented navigation, red the task outline, and green the inspector.
 
-<ScreenshotImage
+<div class="editorial-evidence editorial-evidence-reading-width">
+<LightboxImage
   src={landscapeFull} fullSrc={landscapeFullFull}
-  background="gold"
   alt="Landscape prototype showing all three panes: blue navigation on the left, a wider red task outline in the center, and a green inspector on the right, with pane-width readouts."
   caption="Landscape, full screen: the working prototype displays all three panes and their widths to help evaluate the balance between navigation, the task outline, and the inspector."
 />
+</div>
 
-## The work
+</EditorialSection>
+
+<EditorialSection number="03" label="The work" id="work">
 
 ### Establishing a flexible three-pane layout
 
@@ -121,6 +129,11 @@ The task outline remained the central workspace. Navigation appeared on the left
 
 The resizable prototype helped us establish practical pane widths for the first implementation. It also gave design and engineering a shared way to evaluate the balance between useful context and sufficient working space.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
+<ApprovedDiagram id="omni-adaptive-pane-framework" svg={adaptivePanes} preview={adaptivePreview} showCaption={false} alt="Conceptual diagram of navigation, task outline and inspector adapting to available workspace width." caption="One framework adapts the workspace to available width while keeping the task outline central. Conceptual illustration; the original interface is shown below." />
+</div>
+
+<div class="editorial-evidence editorial-evidence-reading-width">
 <CaseStudyVideo
   src="/media/omnifocus-three-pane/editing-demo.mp4"
   poster="/media/omnifocus-three-pane/editing-demo-poster.jpg"
@@ -129,6 +142,7 @@ The resizable prototype helped us establish practical pane widths for the first 
   width={960}
   height={720}
 />
+</div>
 
 ### Making the controls discoverable
 
@@ -148,6 +162,11 @@ We added pinning through the same pane controls. Once pinned, a pane stayed alon
 
 People could keep either side pane open, or both when space allowed. This made the layout useful for sustained work as well as quick task updates.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
+<ApprovedDiagram id="omni-temporary-pinned-panes" svg={pinnedPanes} preview={pinnedPreview} showCaption={false} alt="Conceptual comparison of temporary panes for brief interactions and pinned panes for sustained work." caption="Temporary panes support brief interactions; pinned panes stay alongside the outline when space permits. Conceptual illustration." />
+</div>
+
+<div class="editorial-evidence editorial-evidence-reading-width">
 <CaseStudyVideo
   src="/media/omnifocus-three-pane/pane-controls-demo.mp4"
   poster="/media/omnifocus-three-pane/pane-controls-demo-poster.jpg"
@@ -156,6 +175,7 @@ People could keep either side pane open, or both when space allowed. This made t
   width={960}
   height={720}
 />
+</div>
 
 ### Defining behavior as the screen changed
 
@@ -167,40 +187,44 @@ We prioritized the task outline and reduced the surrounding panes in sequence:
 - The left navigation pane was dismissed next as the available width decreased.
 - The outline adjusted to the remaining space.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
 <PrototypeComparison>
-  <ScreenshotImage
+  <LightboxImage
     src={portraitFull} fullSrc={portraitFullFull}
-    background="rust"
     alt="Portrait prototype with the red primary workspace and green secondary pane side by side, without the blue navigation pane."
     caption="Portrait, full screen: two panes remain visible within the narrower layout."
   />
-  <ScreenshotImage
+  <LightboxImage
     src={landscapeHalf} fullSrc={landscapeHalfFull}
-    background="plum"
     alt="Landscape iPad multitasking view with the red prototype workspace occupying the left half and Safari on the right."
     caption="Landscape, half screen: the primary workspace fits alongside Safari."
   />
-  <ScreenshotImage
+  <LightboxImage
     src={portraitTwoThirds} fullSrc={portraitTwoThirdsFull}
-    background="gold"
     alt="Portrait multitasking view with a red prototype workspace on the left and Safari in the narrower right-hand area."
     caption="Portrait, two-thirds screen: the primary workspace remains visible as available width decreases."
   />
-  <ScreenshotImage
+  <LightboxImage
     src={landscapeOverlay} fullSrc={landscapeOverlayFull}
-    background="rust"
     alt="A narrow red prototype pane overlays Safari at the right edge of the iPad screen, with a displayed width of 375 points."
     caption="Landscape, narrow overlay: a single pane remains accessible over another application."
   />
 </PrototypeComparison>
+</div>
 
 Both side panes remained accessible through their toolbar controls, even when there was not enough room to keep them alongside the outline.
 
+The prototype images show exploration, rather than a specification of the final shipped rules.
+
 These rules made the transitions predictable while preserving access to navigation and editing.
 
-## Results
+</EditorialSection>
+
+<CaseStudyResults>
 
 Customer and media feedback on the three-pane layout was positive. Users described being able to do more substantial work in OmniFocus on their iPads, with more context visible and fewer trips between views.
+
+<ResultsHighlights groups={caseDetails['omnifocus-ipad-three-pane'].resultGroups || []} note={caseDetails['omnifocus-ipad-three-pane'].impactNote} />
 
 The custom framework also held up through the next two iOS updates with virtually no technical fallout, addressing an important engineering concern.
 
@@ -211,3 +235,5 @@ For the broader OmniFocus 3 for iOS release:
 - Sales and active-user numbers exceeded OmniFocus 2 for iOS.
 
 These figures reflect the full release, which included the three-pane layout alongside other improvements.
+
+</CaseStudyResults>

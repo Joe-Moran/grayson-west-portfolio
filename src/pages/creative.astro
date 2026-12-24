@@ -1,0 +1,89 @@
+---
+import PortfolioLayout from '../layouts/PortfolioLayout.astro';
+import CreativePortfolio from '../components/creative/CreativePortfolio.astro';
+
+---
+<PortfolioLayout title="Creative Work" description="Graphic design, art direction, fine art photography, moving images and music by Grayson West." theme="dark">
+  <div class="page-width creative-publication">
+    <section class="publication-opening" aria-labelledby="creative-title">
+      <p class="publication-label">Selected work / Four disciplines</p>
+      <h1 id="creative-title">Creative<br />Work.</h1>
+      <p class="publication-intro">I've always enjoyed working across different creative mediums. Each gives me a different way to tell a story, express an idea, or explore how people experience the things we create.</p>
+    </section>
+    <CreativePortfolio />
+  </div>
+</PortfolioLayout>
+
+<style>
+  .publication-opening {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 16px 32px;
+    padding-block: 40px;
+  }
+
+  .publication-label {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+  }
+
+  .publication-opening h1 {
+    grid-column: 1 / 8;
+    margin: 0;
+    font-size: clamp(88px, 10.5vw, 160px);
+    font-weight: 700;
+    line-height: 0.87;
+    letter-spacing: -0.065em;
+  }
+
+  .publication-intro {
+    grid-column: 8 / -1;
+    align-self: end;
+    max-width: 35ch;
+    margin: 0;
+    font-size: clamp(18px, 1.6vw, 24px);
+    line-height: 1.45;
+  }
+
+  @media (width <= 1023px) {
+    .publication-opening {
+      grid-template-columns: repeat(8, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .publication-opening h1, .publication-intro {
+      grid-column: 1 / -1;
+    }
+
+    .publication-opening h1 {
+      font-size: clamp(80px, 12vw, 120px);
+    }
+
+    .publication-intro {
+      max-width: 52ch;
+      font-size: 18px;
+    }
+  }
+
+  @media (width <= 767px) {
+    .publication-opening {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px 16px;
+      padding-block: 32px;
+    }
+
+    .publication-opening h1 {
+      font-size: clamp(80px, 20vw, 128px);
+    }
+
+    .publication-label {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+    }
+  }
+</style>

@@ -1,0 +1,4 @@
+---
+const items = [{ href: '/creative?category=graphic-design', label: 'Graphic Design & Art Direction' }, { href: '/creative?category=photography', label: 'Photography' }, { href: '/creative?category=motion', label: 'Motion & Video' }, { href: '/creative?category=sound', label: 'Sound & Music' }];
+---
+<nav class="creative-nav" aria-label="Creative disciplines">{items.map(item => <a href={item.href} aria-current={`${Astro.url.pathname}${Astro.url.search}` === item.href ? 'page' : undefined}>{item.label}</a>)}</nav>

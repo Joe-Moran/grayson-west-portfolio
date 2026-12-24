@@ -29,55 +29,45 @@ disciplines:
 order: 2
 ---
 
+import omnifocustagdensityrefinedPng from '../../../assets/redesign/omnifocus-3/omnifocus-tag-density-refined.png';
+import omnifocusforecastintegrationPng from '../../../assets/redesign/omnifocus-3/omnifocus-forecast-integration.png';
 import LightboxImage from '../../../components/LightboxImage.astro';
-import ScreenshotImage from '../../../components/ScreenshotImage.astro';
-import tagsSidebar from '../../../assets/content/ux/omnifocus/optimized/tags-sidebar-preview.webp';
-import tagsSidebarFull from '../../../assets/content/ux/omnifocus/optimized/tags-sidebar-large.webp';
-import omniFocusIpad from '../../../assets/content/ux/omnifocus/optimized/omnifocus-3-ipad-preview.webp';
-import omniFocusIpadFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-3-ipad-large.webp';
-
-import omniFocusForecast from '../../../assets/content/ux/omnifocus/optimized/omnifocus-forecast-preview.webp';
-import omniFocusForecastFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-forecast-large.webp';
-import omniFocusInspectors from '../../../assets/content/ux/omnifocus/optimized/omnifocus-inspectors-preview.webp';
-import omniFocusInspectorsFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-inspectors-large.webp';
+import tagsSidebar from '../../../assets/content/ux/omnifocus/optimized/editorial/tags-sidebar-window-preview.webp';
+import tagsSidebarFull from '../../../assets/content/ux/omnifocus/optimized/editorial/tags-sidebar-window-large.webp';
+import omniFocusForecast from '../../../assets/content/ux/omnifocus/optimized/editorial/omnifocus-forecast-window-preview.webp';
+import omniFocusForecastFull from '../../../assets/content/ux/omnifocus/optimized/editorial/omnifocus-forecast-window-large.webp';
+import omniFocusInspectors from '../../../assets/content/ux/omnifocus/optimized/editorial/omnifocus-inspectors-panels-preview.webp';
+import omniFocusInspectorsFull from '../../../assets/content/ux/omnifocus/optimized/editorial/omnifocus-inspectors-panels-large.webp';
 import omniFocusIos from '../../../assets/content/ux/omnifocus/optimized/of4-hero-preview.webp';
 import omniFocusIosFull from '../../../assets/content/ux/omnifocus/optimized/of4-hero-large.webp';
-import omniFocusPerspectives from '../../../assets/content/ux/omnifocus/optimized/omnifocus-perspectives-preview.webp';
-import omniFocusPerspectivesFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-perspectives-large.webp';
-import omniFocusTags from '../../../assets/content/ux/omnifocus/optimized/omnifocus-tags-preview.webp';
-import omniFocusTagsFull from '../../../assets/content/ux/omnifocus/optimized/omnifocus-tags-large.webp';
+import omniFocusPerspectives from '../../../assets/content/ux/omnifocus/optimized/editorial/omnifocus-perspectives-window-preview.webp';
+import omniFocusPerspectivesFull from '../../../assets/content/ux/omnifocus/optimized/editorial/omnifocus-perspectives-window-large.webp';
+import omniFocusTags from '../../../assets/content/ux/omnifocus/optimized/editorial/omnifocus-tags-window-preview.webp';
+import omniFocusTagsFull from '../../../assets/content/ux/omnifocus/optimized/editorial/omnifocus-tags-window-large.webp';
+import tagDensityWeb from '../../../assets/redesign/omnifocus-3/web/omnifocus-tag-density-refined-web.svg?raw';
+import forecastWeb from '../../../assets/redesign/omnifocus-3/web/omnifocus-forecast-integration-web.svg?raw';
+import EditorialSection from '../../../components/portfolio/EditorialSection.astro';
+import EditorialDiagram from '../../../components/portfolio/EditorialDiagram.astro';
+import ContextMetadata from '../../../components/portfolio/ContextMetadata.astro';
+import OmniFocus3Results from '../../../components/portfolio/OmniFocus3Results.astro';
+import { caseDetails } from '../../../lib/projects';
 
 
-<ScreenshotImage
-  src={omniFocusIos} fullSrc={omniFocusIosFull}
-  background="gold"
-  alt="OmniFocus displayed on a desktop Mac, MacBook, iPad, iPhone, and Apple Watch."
-  caption="OmniFocus across Mac, iPad, iPhone, and Apple Watch."
-/>
-
-
-## Overview
+<EditorialSection number="01" label="Context" id="context">
 
 OmniFocus is a task management application for Mac, iPhone, and iPad. Version 3 focused on giving people more flexibility in how they organized and viewed their work.
 
-<ScreenshotImage
-  src={omniFocusIpad} fullSrc={omniFocusIpadFull}
-  background="rust"
-  alt="OmniFocus 3 on iPad showing Home navigation, a project outline with tagged tasks, and the selected action’s inspector."
-  caption="OmniFocus 3 on iPad, with navigation, a project outline, and an action inspector displayed side by side."
-/>
-
 We replaced contexts with tags, expanded custom perspectives, brought calendar events into the Forecast timeline, and introduced customizable inspectors on iOS. Across these changes, the goal was to preserve the depth people valued while making everyday interactions easier to manage.
 
-## My role
+<ContextMetadata groups={caseDetails['omnifocus-3'].metadataGroups || []} />
 
 I led research and design for the release, managing a team of five UX designers, UI designers, and researchers.
 
 I worked with the CEO and product manager to define the scope and priorities. Throughout development, I partnered with engineering on implementation and worked closely with QA and support to coordinate feedback from testers and customers.
 
-My responsibilities included research planning, design strategy, design operations, and UX and UI direction.
+</EditorialSection>
 
-## The challenge
+<EditorialSection number="02" label="Challenge" id="challenge">
 
 OmniFocus supported detailed task management, but some of its established patterns were limiting how people could work.
 
@@ -87,7 +77,7 @@ On iOS, the inspector presented 12 controls for an action. People who needed onl
 
 We needed to make these workflows more flexible while keeping outlines readable, controls accessible, and familiar concepts understandable.
 
-## Approach
+### Approach
 
 Research and customer requests helped us identify four priorities: tags, custom perspectives, Forecast, and iOS inspectors.
 
@@ -95,32 +85,35 @@ As we explored solutions, we worked through the details in sketches, whiteboard 
 
 Feedback from testers, customers, QA, and support helped us refine the work. We paid particular attention to how each change fit into the existing application and what it meant for people already comfortable with OmniFocus.
 
-## The work
+</EditorialSection>
+
+<EditorialSection number="03" label="The work" id="work">
 
 ### Replacing contexts with tags
 
 Moving from one context to multiple tags sounded straightforward. Once we began designing it, several questions emerged: Should we retain the familiar name? How should tags appear throughout the application? How many could we show before they interfered with reading tasks?
 
-**Use the language customers already understood**
+#### Use the language customers already understood
 
-<ScreenshotImage
+<div class="editorial-evidence editorial-evidence-detail editorial-evidence-centered editorial-evidence-reading-width">
+<LightboxImage
   src={tagsSidebar} fullSrc={tagsSidebarFull}
-  background="plum"
   alt="OmniFocus 3’s Tags view with a nested tag hierarchy in the sidebar, a selected coworker tag, and a matching action in the outline."
   caption="OmniFocus 3’s Tags view, showing nested tags in the sidebar and matching actions in the outline."
 />
+</div>
 
 Contexts had been part of OmniFocus since its inception, but the concept was often difficult to explain. Customers requesting more flexible organization usually called the feature “tags.”
 
 We adopted that term rather than carrying the old name into the new model. After release, we received very few requests to return to contexts.
 
-**Keep the outline easy to scan**
+#### Keep the outline easy to scan
 
 Tags appeared in navigation, the main outline, and the inspector. We initially tried carrying the tag iconography from the sidebars into the outline, but repeating those icons made task lists visually cluttered.
 
 We moved to simple, single-color capsules in the outline and inspector. The capsules separated tags from task text without competing with it, and using the same treatment in both places connected the task’s display with its editing controls.
 
-**Give tags a limit within each row**
+#### Give tags a limit within each row
 
 The outline supported two layouts, and the design needed to work in both.
 
@@ -128,11 +121,15 @@ We experimented with showing every tag in the fluid layout, but heavily tagged a
 
 This let people assign the tags they needed while keeping the task list manageable.
 
+<div class="editorial-evidence editorial-evidence-wide editorial-evidence-reading-width">
 <LightboxImage
   src={omniFocusTags} fullSrc={omniFocusTagsFull}
   alt="OmniFocus 3 in dark mode with nested tags, an action outline, and the selected action’s tag inspector."
   caption="OmniFocus 3’s dark-mode Tags view, showing the tag hierarchy, task outline, and tag editing controls in the inspector."
 />
+</div>
+
+<EditorialDiagram showCaption={false} showEnlarge={false} id="omni-tag-density-refined" svg={tagDensityWeb} notes={["Conceptual comparison using fictional task content. Ellipses represent additional tags schematically.", "Not original interface artwork or a reconstruction of historical controls."]} preview={omnifocustagdensityrefinedPng} alt="Conceptual comparison of readable tag rows and overloaded tag rows." caption="Limiting the tags displayed in each row preserves a readable task outline. Conceptual illustration." />
 
 ### Making custom perspectives more flexible
 
@@ -144,11 +141,13 @@ On Mac, we used the native predicate editor framework as the foundation for conf
 
 The expanded perspectives were warmly received by advanced users and became a frequent topic of discussion in the OmniFocus community.
 
+<div class="editorial-evidence editorial-evidence-detail editorial-evidence-centered editorial-evidence-reading-width">
 <LightboxImage
   src={omniFocusPerspectives} fullSrc={omniFocusPerspectivesFull}
   alt="OmniFocus 3’s custom perspective editor with the filter criteria menu open."
   caption="The custom perspective editor, with filtering rules for task availability, status, duration, tags, and projects."
 />
+</div>
 
 ### Bringing tasks and calendar events into one timeline
 
@@ -160,11 +159,15 @@ We integrated calendar events into the Forecast outline alongside tasks. To keep
 
 The combined timeline made the relationship between scheduled events and due tasks easier to see while preserving familiar calendar cues.
 
+<EditorialDiagram showCaption={false} showEnlarge={false} id="omni-forecast-integration" svg={forecastWeb} notes={["Conceptual comparison using fictional events, tasks and times.", "Not original interface artwork."]} preview={omnifocusforecastintegrationPng} alt="Conceptual comparison of separate task and calendar lists with an integrated Forecast timeline." caption="Integrating events with tasks makes the shape of the day easier to see. Conceptual illustration; the real Forecast view follows." />
+
+<div class="editorial-evidence editorial-evidence-wide editorial-evidence-reading-width">
 <LightboxImage
   src={omniFocusForecast} fullSrc={omniFocusForecastFull}
   alt="OmniFocus 3’s Forecast view with due tasks and green calendar events, highlighted by a Calendar Events callout."
   caption="Forecast brings due tasks and calendar events into one outline, using calendar colors and icons to distinguish events."
 />
+</div>
 
 ### Letting people configure the iOS inspector
 
@@ -174,18 +177,14 @@ We designed a way to reorder the controls and hide less frequently used fields. 
 
 This allowed people to put their most-used controls first and reduce the amount they had to scan. It preserved the application’s capabilities while giving users more control over their editing experience.
 
+<div class="editorial-evidence editorial-evidence-comparison editorial-evidence-reading-width">
 <LightboxImage
   src={omniFocusInspectors} fullSrc={omniFocusInspectorsFull}
   alt="OmniFocus 3 on iPhone showing the action inspector and Customize Inspector panel with draggable control rows."
   caption="The iOS action inspector alongside its customization panel, where users can reorder controls to suit their workflow."
 />
+</div>
 
-## Results
+</EditorialSection>
 
-OmniFocus 3 exceeded OmniFocus 2’s sales and active-user numbers.
-
-- Daily active users increased by **12% on Mac** and **17% on iOS**.
-- The iOS application spent **six weeks as a top-25 grossing app** on the App Store.
-- The Mac application spent **four weeks as a top-25 grossing app** on the App Store.
-
-Customer feedback was particularly positive around customizable inspectors and the expanded perspectives. The transition from contexts to tags also received few requests to restore the previous terminology.
+<OmniFocus3Results />

@@ -1,0 +1,125 @@
+---
+import { individualWorks } from '../../lib/creative/catalogue';
+
+const advertising = new Set(['graphic-design-omnigraffle-ad', 'graphic-design-omni-ed-ad-1', 'graphic-design-omni-ed-ad-2', 'graphic-design-omni-ad-1', 'graphic-design-omniplan-ad', 'graphic-design-omni-ad-2']);
+const packaging = new Set(['graphic-design-og-box-front-back', 'graphic-design-of-box-front', 'graphic-design-oo-box-dyeline', 'graphic-design-ow-box-front']);
+const apparel = new Set(['graphic-design-omni-badge-shirt', 'graphic-design-omni-robot-shirt', 'graphic-design-omni-dazzle-shirt', 'graphic-design-omni-focus-shirt', 'graphic-design-omni-graffle-shirt', 'graphic-design-omni-giraffe-shirt']);
+const groupFor = (work: typeof individualWorks[number]) => work.category === 'motion' ? 'motion' : work.category === 'sound' ? 'audio' : advertising.has(work.id) ? 'advertising' : packaging.has(work.id) ? 'packaging' : apparel.has(work.id) ? 'apparel' : 'identity-print';
+const related = individualWorks.filter(work => work.collectionId === 'omni-brand-collection' && work.gallery !== false);
+const groups = [
+  {id: 'advertising', title: 'Advertising'},
+  {id: 'identity-print', title: 'Identity & Print'},
+  {id: 'packaging', title: 'Packaging'},
+  {id: 'apparel', title: 'Apparel'},
+  {id: 'motion', title: 'Motion'},
+  {id: 'audio', title: 'Audio'},
+].map(group => ({...group, works: related.filter(work => groupFor(work) === group.id)})).filter(group => group.works.length);
+---
+<section class="omni-gallery" aria-labelledby="omni-gallery-title" data-omni-gallery>
+  <h2 id="omni-gallery-title">Work for The Omni Group.</h2>
+  {groups.map((group, index) => <section class="omni-gallery-group" aria-labelledby={`omni-${group.id}-title`}>
+    <header class="omni-group-heading"><h3 id={`omni-${group.id}-title`}>{String(index + 1).padStart(2, '0')} / {group.title}</h3><span>{group.works.length} {group.works.length === 1 ? 'work' : 'works'}</span></header>
+    {group.id === 'motion' && <div id="omni-video-production">
+      <h4>Building Omni’s video program</h4>
+      <p>I founded Omni’s in-house video program to help people understand and use our software. I initially handled writing, directing, shooting, screen recording, and editing, then hired and led a three-person team. The work ranged from product introductions and tutorials to customer stories and live sessions.</p>
+    </div>}
+    <div class="omni-group-art" data-omni-group>
+      {group.works.map(work => <a id={`${work.id}-support`} href={work.destination} class="omni-work" data-omni-work={work.id} data-aspect={work.aspect}>
+        <img src={work.thumbnail} width={work.width} height={work.height} alt={work.alt} loading="lazy" decoding="async" />
+        <span>{work.title}</span>
+      </a>)}
+    </div>
+  </section>)}
+</section>
+
+<script>
+  import { mountOmniGallery } from '../../lib/creative/omni-gallery';
+  mountOmniGallery();
+</script>
+
+<style is:global>
+  .creative-work-page .omni-gallery {
+    margin-top: 48px;
+  }
+
+  .creative-work-page .omni-gallery > h2 {
+    margin-bottom: 24px;
+  }
+
+  .creative-work-page .omni-gallery-group {
+    margin-top: 32px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .creative-work-page .omni-group-heading {
+    display: flex;
+    gap: 24px;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-block: 16px 24px;
+  }
+
+  .creative-work-page .omni-group-heading h3 {
+    margin: 0;
+    font: 600 13px/1.4 Geist, sans-serif;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  .creative-work-page .omni-group-heading > span {
+    font-size: 13px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .creative-work-page .omni-group-art {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 16px;
+  }
+
+  .creative-work-page #omni-video-production h4 {
+    margin: 0 0 16px;
+    font: 600 26px/1.2 Geist, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .creative-work-page #omni-video-production {
+    margin-bottom: 24px;
+  }
+
+  .creative-work-page .omni-gallery-row {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .creative-work-page .omni-work {
+    display: block;
+    flex: 0 0 auto;
+    width: min(100%, 280px);
+    max-width: 100%;
+    text-decoration: none;
+  }
+
+  .creative-work-page .omni-work img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .creative-work-page .omni-work > span {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .creative-work-page .omni-work:hover > span {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+</style>

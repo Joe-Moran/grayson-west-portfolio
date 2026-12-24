@@ -29,37 +29,46 @@ disciplines:
 order: 4
 ---
 
+import ApprovedDiagram from '../../../components/portfolio/ApprovedDiagram.astro';
+import navigationGuidance from '../../../assets/redesign/accessibility-navigation/accessibility-navigation-context-detail.svg?raw';
+import navigationGuidancePreview from '../../../assets/redesign/accessibility-navigation/accessibility-navigation-context-detail.svg';
 import LightboxImage from '../../../components/LightboxImage.astro';
+import mappingInteractionLimitations from '../../../assets/redesign/accessibility-navigation/accessibility-mapping-interaction-limitations.svg';
+import visibleToolbar from '../../../assets/redesign/accessibility-navigation/accessibility-visible-toolbar.svg';
+import inspectorComparison from '../../../assets/redesign/accessibility-navigation/accessibility-inspector-comparison.svg';
+import crossFloor from '../../../assets/redesign/accessibility-navigation/accessibility-cross-floor-connections.svg';
+import accessibilityworkspacecomparisonv from '../../../assets/redesign/accessibility-navigation/accessibility-workspace-comparison-detail.svg?raw';
+import accessibilityworkspacecomparisonvPng from '../../../assets/redesign/accessibility-navigation/accessibility-workspace-comparison-detail.svg';
+import EditorialSection from '../../../components/portfolio/EditorialSection.astro';
+import ContextMetadata from '../../../components/portfolio/ContextMetadata.astro';
+import AccessibilityResults from '../../../components/portfolio/AccessibilityResults.astro';
+import { caseDetails } from '../../../lib/projects';
 
-import indoorNav1 from '../../../assets/content/ux/indoor-nav/optimized/indoor-nav-1-preview.webp';
-import indoorNav1Full from '../../../assets/content/ux/indoor-nav/optimized/indoor-nav-1-large.webp';
-import indoorNav2 from '../../../assets/content/ux/indoor-nav/optimized/indoor-nav-2-preview.webp';
-import indoorNav2Full from '../../../assets/content/ux/indoor-nav/optimized/indoor-nav-2-large.webp';
+<EditorialSection number="01" label="Context" id="context">
 
+> This work was completed in a consultancy environment. Client names, internal terminology, and original visual artifacts have been removed or generalized due to confidentiality agreements. The illustrations in this case study explain design concepts rather than reproduce the original application.
 
-> _This case study reflects work completed in a consultancy environment. Client names, internal terminology, and visual artifacts have been removed or generalized due to confidentiality agreements. Because this platform was internal to the organization, original UI screens and workflow diagrams are not included. The structural challenges, leadership decisions, and measurable outcomes are accurately represented._
-
-## Overview
+<h3 style="font-size: 26px; font-weight: 600;">Mapping the way indoors</h3>
 
 This indoor navigation system was designed to help blind and low-vision people navigate buildings. A mobile application provided navigation assistance, while a web application allowed facilities teams to configure the building information and routes behind that experience.
+
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<ApprovedDiagram showCaption={false} svg={navigationGuidance} preview={navigationGuidancePreview} alt="A conceptual relationship between the web mapping workspace and mobile accessible navigation." caption="Keeping building information and accessible navigation connected. Conceptual illustration, not original client UI." />
+</div>
 
 I joined to lead product design for the web application. Early designs were in place, but important interactions remained unresolved. As the team explored additional requirements, those designs became difficult to extend.
 
 The work focused on making the mapping workspace easier to use and establishing an interaction model that design and engineering could develop together.
 
-<LightboxImage
-src={indoorNav1} fullSrc={indoorNav1Full}
-alt="Diagram illustrating a dual-platform indoor navigation system connecting a mobile user interface with a web-based mapping and configuration platform."
-caption="Conceptual system architecture showing the relationship between the mobile navigation experience and the web-based mapping tool used to configure complex indoor environments."
-/>
-
-## My role
+<ContextMetadata groups={caseDetails['indoor-nav'].metadataGroups || []} />
 
 I led product design, UX design, and design strategy for the web application.
 
 I reviewed the existing designs, researched facilities managers’ responsibilities, and worked with engineering to rethink the mapping and editing experience. Much of my contribution involved low-fidelity exploration: making proposed behavior tangible, identifying technical constraints, and resolving questions before investing in detailed interface design.
 
-## The challenge
+</EditorialSection>
+
+<EditorialSection number="02" label="Challenge" id="challenge">
 
 Facilities teams needed to upload floor plans, define locations, and connect them into navigable routes. They also needed to maintain that information as buildings changed.
 
@@ -67,7 +76,11 @@ The existing designs approached much of this work through mobile-style interacti
 
 There were also unresolved questions about how the system would support more complex buildings and connections between floors. We needed to work through those behaviors without treating the existing screen designs as fixed constraints.
 
-## Approach
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={mappingInteractionLimitations} fullSrc={mappingInteractionLimitations} alt="Conceptual illustration of interaction limitations in the building-mapping workspace." />
+</div>
+
+### Approach
 
 I began by reviewing the designs with the development team and identifying where interaction decisions were creating usability or implementation problems.
 
@@ -75,13 +88,9 @@ Access to representative users was limited. I researched facilities managers’ 
 
 I advocated returning to low-fidelity wireframes. Working at that level made it easier to explore alternatives, invite engineering input, and change direction as we learned more.
 
-<LightboxImage
-src={indoorNav2} fullSrc={indoorNav2Full}
-alt="Abstract diagram representing structured interaction states within a web-based indoor navigation configuration platform."
-caption="Simplified interaction model illustrating how mapping states, route logic, and configuration behaviors were structured to stabilize the platform."
-/>
+</EditorialSection>
 
-## The work
+<EditorialSection number="03" label="The work" id="work">
 
 ### Keeping the map at the center
 
@@ -89,11 +98,19 @@ The map was the main workspace, but several interactions took users away from it
 
 I proposed keeping floor controls directly within the mapping interface so people could move between levels without leaving their work. A supporting list of map elements also provided another way to find and select items.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
+<ApprovedDiagram showCaption={false} svg={accessibilityworkspacecomparisonv} preview={accessibilityworkspacecomparisonvPng} alt="Conceptual comparison of contextual controls covering the map and a persistent inspector beside it." caption="Separating editing controls into a persistent inspector keeps the map and surrounding elements visible while the user works. Conceptual illustration." />
+</div>
+
 The aim was to keep the information needed for an editing decision visible together.
 
 ### Making frequently used tools visible
 
 Creating map elements required accessing tools through a floating action button.
+
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={visibleToolbar} fullSrc={visibleToolbar} alt="A visible mapping toolbar keeps frequently used tools available above the building map." />
+</div>
 
 For this desktop workspace, I proposed a visible toolbar above the map. This gave frequently used tools a consistent location and reduced the need to open a menu before beginning an action.
 
@@ -101,9 +118,16 @@ For this desktop workspace, I proposed a visible toolbar above the map. This gav
 
 Contextual editing menus could cover other elements on the map, making it harder to understand the surrounding layout.
 
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={inspectorComparison} fullSrc={inspectorComparison} alt="Comparison of contextual editing menus covering the map and a persistent inspector beside the mapping workspace." />
+</div>
+
 I proposed moving editing controls into an inspector beside the map. Its contents changed with the selected element, bringing the relevant information and controls into one place.
 
 This let users inspect an item’s properties while retaining a view of the map around it.
+
+
+
 
 ### Working through connections between floors
 
@@ -113,10 +137,10 @@ I worked with engineering on how users would connect locations across levels. We
 
 This was one example of why we needed to define behavior together before refining the interface.
 
-## Results
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={crossFloor} fullSrc={crossFloor} alt="Illustration of an elevator connecting accessible routes between two building floors." caption="Connecting locations across floors allows the navigation network to extend beyond a single floor plan. Conceptual illustration." />
+</div>
 
-Internal testing with our facilities manager provided encouraging feedback on the revised interactions.
+</EditorialSection>
 
-The low-fidelity approach also gave design and engineering a more productive way to work through unresolved requirements. We could compare alternatives and discuss implementation constraints before committing to detailed screens.
-
-Development was later paused because of funding constraints. The project did not reach a broader release during my involvement, so the available feedback reflects internal evaluation rather than demonstrated outcomes for the wider user population.
+<AccessibilityResults />

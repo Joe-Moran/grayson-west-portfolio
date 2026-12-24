@@ -1,0 +1,2504 @@
+[
+  {
+    "id": "omni-brand-collection",
+    "title": "The Omni Group",
+    "subtitle": "Brand Identity, Art Direction & Multimedia",
+    "category": "graphic-design",
+    "secondary": [
+      "motion",
+      "sound"
+    ],
+    "kind": "project",
+    "thumbnail": "src/assets/creative-landing/omnigraffle-ad.webp",
+    "full": "src/assets/creative-landing/omnigraffle-ad.webp",
+    "alt": "OmniGraffle Definition advertisement.",
+    "description": [
+      "The thing I'm most proud of from my time at Omni is the period when I helped shape the company's brand identity. I designed full-page magazine ads, websites, t-shirts, software boxes, and more.",
+      "It was the creative high point for me at the company. I took the personalities of the people there, the time we were in, and my own design style and combined them into something unique and identifiable.",
+      "It was illustrative and bold, with a lot of typography, strong graphic lines, and some Swiss design influence. When you saw some Omni marketing from that period, you knew right away you were looking at some Omni."
+    ],
+    "collection": "The Omni Group",
+    "featured": false,
+    "gallery": false,
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "the-omni-group",
+    "supporting": [
+      {
+        "id": "graphic-design-omni-ed-ad-1-support",
+        "thumbnail": "src/assets/content/visual/omni-ads/optimized/omni-ed-ad-1-preview.webp",
+        "full": "src/assets/content/visual/omni-ads/optimized/omni-ed-ad-1-large.webp",
+        "alt": "Full-page Macworld magazine ad featuring a minimal illustration of a man standing stiffly against a blue background, paired with text describing his suspicion that something in his routine has gone wrong. Headline reads, “The right fit makes all the difference.",
+        "caption": "Full-page Macworld magazine ad for The Omni Group, using understated humor to talk about software fit."
+      },
+      {
+        "id": "graphic-design-og-box-front-back-support",
+        "thumbnail": "src/assets/content/visual/omni-boxes/optimized/og-box-front-back-preview.webp",
+        "full": "src/assets/content/visual/omni-boxes/optimized/og-box-front-back-large.webp",
+        "alt": "Front and back of the OmniGraffle 5 Professional software box, featuring diagram layouts and interface illustrations.",
+        "caption": "OmniGraffle 5 Professional retail box design, used for the boxed software release."
+      },
+      {
+        "id": "graphic-design-omni-badge-shirt-support",
+        "thumbnail": "src/assets/content/visual/omni-tshirts/optimized/omni-badge-shirt-preview.webp",
+        "full": "src/assets/content/visual/omni-tshirts/optimized/omni-badge-shirt-large.webp",
+        "alt": "Black t-shirt featuring a centered red-and-white badge-style emblem inspired by vintage propaganda and heraldic graphics. The design includes a star, geometric patterns, and decorative elements arranged in a symmetrical, crest-like layout with “The Omni Group” text.",
+        "caption": "Internal t-shirt design for The Omni Group, using propaganda-inspired graphic language to explore identity, craft, and shared culture."
+      },
+      {
+        "id": "graphic-design-omni-letterhead-support",
+        "thumbnail": "src/assets/content/visual/omni-general/optimized/omni-letterhead-preview.webp",
+        "full": "src/assets/content/visual/omni-general/optimized/omni-letterhead-large.webp",
+        "alt": "Letterhead and business card designs for The Omni Group featuring a clean layout, blue accent bars, the Omni logo, and contact information set on a light background.",
+        "caption": "Letterhead and business card system for The Omni Group, designed for day-to-day use across internal and external communication."
+      },
+      {
+        "id": "graphic-design-omni-macworld-booth-support",
+        "thumbnail": "src/assets/content/visual/booth-art/optimized/omni-macworld-booth-preview.webp",
+        "full": "src/assets/content/visual/booth-art/optimized/omni-macworld-booth-large.webp",
+        "alt": "Large vertical booth graphic for The Omni Group featuring bold blue typography reading “The Omni Group” and “We’re Passionate About Productivity,” with circular icons representing Omni products connected in a flowing diagram over a blue, circuit-like background.",
+        "caption": "Primary Macworld booth panel for The Omni Group, introducing the broader product ecosystem through a clear, systems-oriented visual language."
+      },
+      {
+        "id": "graphic-design-omni-buttons-support",
+        "thumbnail": "src/assets/content/visual/omni-buttons/optimized/omni-buttons-preview.webp",
+        "full": "src/assets/content/visual/omni-buttons/optimized/omni-buttons-large.webp",
+        "alt": "Collection of circular pin-back buttons displayed together, each featuring a different graphic or typographic design related to The Omni Group. Designs include abstract logos, playful text, symbolic illustrations, and software-themed imagery in a variety of color palettes.",
+        "caption": "A series of collectible buttons created as free Macworld giveaways for The Omni Group—playful, referential, and intentionally non-promotional."
+      }
+    ],
+    "collectionId": null,
+    "destination": "/creative/projects/the-omni-group",
+    "composition": "split",
+    "narrative": "omni-brand",
+    "legacyAnchors": [
+      "the-omni-group"
+    ]
+  },
+  {
+    "id": "graphic-design-omnigraffle-ad",
+    "title": "OmniGraffle — “Definition” Macworld Ad",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/creative-landing/omnigraffle-ad.webp",
+    "full": "src/assets/creative-landing/omnigraffle-ad.webp",
+    "alt": "Full-page Macworld magazine ad for OmniGraffle showing a side profile of a human head filled with diagramming symbols, inspired by historical phrenology charts.",
+    "caption": "Full-page Macworld magazine ad for OmniGraffle, using phrenology-inspired imagery to frame diagramming as a way of thinking, not just drawing.",
+    "description": [
+      "This full-page advertisement for OmniGraffle appeared in Macworld magazine. The illustration was inspired by old phrenology charts, which attempted to map different mental faculties to regions of the human head. I replaced those with shapes, connectors, and diagramming elements from OmniGraffle.",
+      "There was a bit of dry humor in using an antiquated and discredited theory about how the brain works to advertise a piece of software that helps people visualize their thoughts and ideas."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-definition.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omnigraffle-ad",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omnigraffle-ad",
+    "featured": true,
+    "legacyAnchors": [
+      "omnigraffle--definition-macworld-ad",
+      "omnigraffle-ad"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-ed-ad-1",
+    "title": "The Omni Group — Macworld Full-Page Ad",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-ads/optimized/omni-ed-ad-1-preview.webp",
+    "full": "src/assets/content/visual/omni-ads/optimized/omni-ed-ad-1-large.webp",
+    "alt": "Full-page Macworld magazine ad featuring a minimal illustration of a man standing stiffly against a blue background, paired with text describing his suspicion that something in his routine has gone wrong. Headline reads, “The right fit makes all the difference.",
+    "caption": "Full-page Macworld magazine ad for The Omni Group, using understated humor to talk about software fit.",
+    "description": [
+      "This full-page advertisement was part of a series of ads for The Omni Group that ran in Macworld magazine. The premise was that using the wrong piece of software can make an otherwise simple task unnecessarily uncomfortable.",
+      "The illustration and typography were deliberately understated, letting the absurdity of the situation and the accompanying copy carry the humor. It was a departure from the more conventional software advertisements of the time, which tended to rely on screenshots and lists of features."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-ed-ads.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-ed-ad-1",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-ed-ad-1",
+    "legacyAnchors": [
+      "the-omni-group--macworld-full-page-ad",
+      "omni-ed-ad-1"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-ed-ad-2",
+    "title": "OmniOutliner — Macworld Full-Page Ad",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-ads/optimized/omni-ed-ad-2-preview.webp",
+    "full": "src/assets/content/visual/omni-ads/optimized/omni-ed-ad-2-large.webp",
+    "alt": "Full-page Macworld magazine ad showing a line illustration of a man carefully using a chainsaw for a task requiring precision. Supporting text explains that the consequences of choosing the wrong tool become clear very quickly.",
+    "caption": "Full-page Macworld magazine ad for OmniOutliner, built around a visual metaphor for using the wrong tool.",
+    "description": [
+      "This full-page advertisement for OmniOutliner ran in Macworld magazine and played on the idea of using the wrong tool for the job. The illustration depicts a man carefully attempting to perform a rather delicate task with a chainsaw.",
+      "The humor comes from treating an absurd situation with complete seriousness, both in the illustration and the accompanying copy. It was a way of making a point about choosing the right piece of software without getting into a lengthy explanation of the application's features."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-ed-ads.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-ed-ad-2",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-ed-ad-2",
+    "legacyAnchors": [
+      "omnioutliner--macworld-full-page-ad",
+      "omni-ed-ad-2"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-ad-1",
+    "title": "“You’d Be Home by Now” Macworld Ad",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-ads/optimized/omni-ad-1-preview.webp",
+    "full": "src/assets/content/visual/omni-ads/optimized/omni-ad-1-large.webp",
+    "alt": "Full-page Macworld magazine ad showing a man asleep at his desk late at night, surrounded by notes, a whiteboard diagram, and a computer. Callouts point to OmniOutliner, OmniGraffle, and OmniWeb, suggesting each task could have been finished earlier using Omni software.",
+    "caption": "Full-page Macworld magazine ad for The Omni Group, using dark humor to connect time lost at work with the choice of tools.",
+    "description": [
+      "This full-page advertisement for The Omni Group ran in Macworld magazine. The illustration depicts a man who has fallen asleep at his desk after a long day at work. Scattered throughout the illustration are callouts pointing to things he could have accomplished more efficiently using OmniOutliner, OmniGraffle, and OmniWeb.",
+      "There is a slightly bleak sense of humor to the ad. Rather than illustrating all the wonderful things you could do with our software, it illustrates the unfortunate consequences of not using it. The headline, “You’d Be Home by Now,” makes the point without having to say much else."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-other-ads.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-ad-1",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-ad-1",
+    "legacyAnchors": [
+      "youd-be-home-by-now-macworld-ad",
+      "omni-ad-1"
+    ]
+  },
+  {
+    "id": "graphic-design-omniplan-ad",
+    "title": "OmniPlan — “Scratch-Off” Macworld Ad",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-ads/optimized/omniplan-ad-preview.webp",
+    "full": "src/assets/content/visual/omni-ads/optimized/omniplan-ad-large.webp",
+    "alt": "Full-page Macworld magazine ad designed like a scratch-off lottery ticket, titled “On Time & On Budget,” surrounded by cut-line graphics. The ad promotes OmniPlan as an alternative to gambling on project success.",
+    "caption": "Full-page Macworld magazine ad for OmniPlan, using a scratch-off lottery ticket parody to argue against managing projects by luck.",
+    "description": [
+      "This full-page advertisement for OmniPlan ran in Macworld magazine. The premise was pretty simple: if you're relying on luck to bring a project in on time and on budget, you might as well be playing the lottery.",
+      "I borrowed the typography and graphic elements of a scratch-off lottery ticket, complete with cut lines, to create an advertisement that looked more like something you'd pick up at a convenience store than an ad for project management software."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-other-ads.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omniplan-ad",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omniplan-ad",
+    "legacyAnchors": [
+      "omniplan--scratch-off-macworld-ad",
+      "omniplan-ad"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-ad-2",
+    "title": "“We Take Application Development Seriously” — Macworld Ad",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-ads/optimized/omni-ad-2-preview.webp",
+    "full": "src/assets/content/visual/omni-ads/optimized/omni-ad-2-large.webp",
+    "alt": "Full-page Macworld magazine ad showing a mock internal group chat filled with humorous messages under the headline “We take application development seriously.”",
+    "caption": "Full-page Macworld magazine ad for The Omni Group, using a fake internal chat log to highlight the humor and personality behind the software.",
+    "description": [
+      "This full-page advertisement for The Omni Group ran in Macworld magazine and played on the personalities of the people who worked at Omni. Under the headline “We take application development seriously” is a fictional internal chat that gradually devolves into poetry, jokes, and unrelated conversations.",
+      "The humor comes from the disconnect between the headline and the conversation. Rather than advertising a particular application, the ad was about the people behind the software and the somewhat irreverent culture of the company."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-other-ads.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-ad-2",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-ad-2",
+    "legacyAnchors": [
+      "we-take-application-development-seriously--macworld-ad",
+      "omni-ad-2"
+    ]
+  },
+  {
+    "id": "graphic-design-omnigraffle-manual-cover",
+    "title": "OmniGraffle Manual Cover",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-general/optimized/omnigraffle-manual-cover-preview.webp",
+    "full": "src/assets/content/visual/omni-general/optimized/omnigraffle-manual-cover-large.webp",
+    "alt": "Getting Started with OmniGraffle manual cover, featuring colorful connected nodes on a green background and The Omni Group logo.",
+    "caption": "Cover design for The Omni Group’s Getting Started with OmniGraffle manual.",
+    "description": [
+      "I designed the cover for the Getting Started with OmniGraffle manual. Using the basic building blocks of diagramming, shapes, nodes, and connectors, I created a colorful illustration that introduced the visual possibilities of the application. The design was deliberately playful, giving what might otherwise have been a fairly dry piece of technical documentation some personality."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-handouts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omnigraffle-manual-cover",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omnigraffle-manual-cover",
+    "featured": false,
+    "legacyAnchors": [
+      "omnigraffle-manual-cover"
+    ]
+  },
+  {
+    "id": "graphic-design-macworld-marketing-handout",
+    "title": "Macworld Marketing Handout",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-general/optimized/macworld-marketing-handout-preview.webp",
+    "full": "src/assets/content/visual/omni-general/optimized/macworld-marketing-handout-large.webp",
+    "alt": "Two panels from The Omni Group’s Macworld marketing handout: an OmniWeb 5 feature overview and laboratory-themed artwork titled The Elements of Great Software.",
+    "caption": "Part of a marketing handout for The Omni Group at a Macworld convention, pairing an OmniWeb feature overview with laboratory-themed illustrations.",
+    "description": [
+      "I designed this marketing handout for The Omni Group to distribute at Macworld. I wanted the piece to have some of the personality of the company while introducing people to the different applications we made."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-handouts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "macworld-marketing-handout",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/macworld-marketing-handout",
+    "featured": false,
+    "legacyAnchors": [
+      "macworld-marketing-handout"
+    ]
+  },
+  {
+    "id": "graphic-design-macworld-omnifocus-promotion",
+    "title": "OmniFocus for iPhone Macworld Handouts",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-general/optimized/macworld-omnifocus-promotion-preview.webp",
+    "full": "src/assets/content/visual/omni-general/optimized/macworld-omnifocus-promotion-large.webp",
+    "alt": "OmniFocus for iPhone promotional handout with illustrated iPhones, circular interface details, a blue patterned background, and an invitation to visit booth 612.",
+    "caption": "Macworld promotional handout highlighting task capture, location-based lists, and syncing in OmniFocus for iPhone.",
+    "description": [
+      "I designed these handouts to introduce Macworld attendees to OmniFocus for iPhone. One of the interesting things about bringing OmniFocus to the iPhone was that task management could now extend beyond the desktop and become more relevant to where you were and what you were doing throughout the day.",
+      "I used illustrated iPhones, enlarged interface elements, geometric patterns, and typography to communicate some of those possibilities. I wanted the handouts to be visually interesting in their own right while giving people a sense of what they could actually do with the application."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-handouts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "macworld-omnifocus-promotion",
+    "supporting": [
+      {
+        "id": "graphic-design-macworld-omnifocus-features-support",
+        "thumbnail": "src/assets/content/visual/omni-general/optimized/macworld-omnifocus-features-preview.webp",
+        "full": "src/assets/content/visual/omni-general/optimized/macworld-omnifocus-features-large.webp",
+        "alt": "OmniFocus for iPhone feature handout with four iPhone screenshots, the purple checkmark app icon, feature descriptions, and press quotes on a pale blue background.",
+        "caption": "Companion handout detailing OmniFocus for iPhone’s mobile task management features, illustrated with application screenshots and press quotes."
+      }
+    ],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/macworld-omnifocus-promotion",
+    "featured": false,
+    "legacyAnchors": [
+      "omnifocus-for-iphone-macworld-handouts",
+      "macworld-omnifocus-promotion"
+    ]
+  },
+  {
+    "id": "graphic-design-macworld-omnifocus-features",
+    "title": "OmniFocus for iPhone Macworld Handouts",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-general/optimized/macworld-omnifocus-features-preview.webp",
+    "full": "src/assets/content/visual/omni-general/optimized/macworld-omnifocus-features-large.webp",
+    "alt": "OmniFocus for iPhone feature handout with four iPhone screenshots, the purple checkmark app icon, feature descriptions, and press quotes on a pale blue background.",
+    "caption": "Companion handout detailing OmniFocus for iPhone’s mobile task management features, illustrated with application screenshots and press quotes.",
+    "description": [],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-handouts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "macworld-omnifocus-features",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": false,
+    "destination": "/creative/work/macworld-omnifocus-features",
+    "groupedInto": "graphic-design-macworld-omnifocus-promotion",
+    "featured": false,
+    "redirect": "/creative/work/macworld-omnifocus-promotion",
+    "legacyAnchors": [
+      "omnifocus-for-iphone-macworld-handouts",
+      "macworld-omnifocus-features"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-letterhead",
+    "title": "The Omni Group Letterhead & Business Card System",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-general/optimized/omni-letterhead-preview.webp",
+    "full": "src/assets/content/visual/omni-general/optimized/omni-letterhead-large.webp",
+    "alt": "Letterhead and business card designs for The Omni Group featuring a clean layout, blue accent bars, the Omni logo, and contact information set on a light background.",
+    "caption": "Letterhead and business card system for The Omni Group, designed for day-to-day use across internal and external communication.",
+    "description": [
+      "The letterhead and business cards for The Omni Group were considerably more restrained than much of the marketing work I was producing at the time. I carried through some of the same graphic sensibilities, particularly the use of typography, strong horizontal lines, and color, but with a greater emphasis on simplicity and negative space. The result was a cohesive stationery system that was still recognizably Omni."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-stationery.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-letterhead",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-letterhead",
+    "legacyAnchors": [
+      "the-omni-group-letterhead--business-card-system",
+      "omni-letterhead"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-stock-certificate",
+    "title": "Omni Stock Certificate",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-general/optimized/omni-stock-certificate-preview.webp",
+    "full": "src/assets/content/visual/omni-general/optimized/omni-stock-certificate-large.webp",
+    "alt": "Decorative stock certificate for Omni Development, Inc., featuring ornate borders, geometric patterns, formal typography, and seal elements. The design uses a muted green palette and references traditional engraved financial documents with subtle modern and technical details.",
+    "caption": "Common Stock — a contemporary take on a classic financial artifact, created for The Omni Group.",
+    "description": [
+      "I designed this stock certificate for The Omni Group to reflect the company’s care for its work and its independence. I drew on traditional financial certificates, engraved illustrations, and early computing ephemera, with a few references to software culture worked into the typography and ornamentation. I wanted it to feel formal enough to mark ownership in the company, but still have some personality."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-extras.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-stock-certificate",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-stock-certificate",
+    "legacyAnchors": [
+      "omni-stock-certificate"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-macworld-booth",
+    "title": "Omni Convention Booth Designs",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/booth-art/optimized/omni-macworld-booth-preview.webp",
+    "full": "src/assets/content/visual/booth-art/optimized/omni-macworld-booth-large.webp",
+    "alt": "Large vertical booth graphic for The Omni Group featuring bold blue typography reading “The Omni Group” and “We’re Passionate About Productivity,” with circular icons representing Omni products connected in a flowing diagram over a blue, circuit-like background.",
+    "caption": "Primary Macworld booth panel for The Omni Group, introducing the broader product ecosystem through a clear, systems-oriented visual language.",
+    "description": [
+      "I designed these modular booth panels for The Omni Group to use across several Macworld conventions. Each focused on a product, including OmniGraffle and OmniWeb, or represented the company as a whole. I drew on scientific diagrams, interface elements, and early computing graphics to give the panels a shared style. They needed to be recognizable across a crowded convention floor, with enough detail to reward a closer look."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-extras.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-macworld-booth",
+    "supporting": [
+      {
+        "id": "graphic-design-omnigraffle-booth-support",
+        "thumbnail": "src/assets/content/visual/booth-art/optimized/omnigraffle-booth-preview.webp",
+        "full": "src/assets/content/visual/booth-art/optimized/omnigraffle-booth-large.webp",
+        "alt": "Vertical Macworld booth graphic for OmniGraffle 3.0 with a green background, hexagonal molecular-style shapes, grid overlays, and technical diagrams. The word “omnigraffle” appears prominently at the top.",
+        "caption": "Macworld booth graphic for OmniGraffle, using diagrammatic forms and scientific references to reflect the product’s focus on structure, systems, and visual thinking."
+      },
+      {
+        "id": "graphic-design-omniweb-booth-support",
+        "thumbnail": "src/assets/content/visual/booth-art/optimized/omniweb-booth-preview.webp",
+        "full": "src/assets/content/visual/booth-art/optimized/omniweb-booth-large.webp",
+        "alt": "Vertical Macworld booth graphic for OmniWeb 5.0 featuring a red background with hexagonal chains, waveform graphs, and chemical-style diagrams. The word “omniweb” appears at the top in white type.",
+        "caption": "Macworld booth graphic for OmniWeb, translating web technology and performance concepts into bold, abstract visual forms within the larger Omni booth system."
+      }
+    ],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-macworld-booth",
+    "legacyAnchors": [
+      "omni-convention-booth-designs",
+      "omni-macworld-booth"
+    ]
+  },
+  {
+    "id": "graphic-design-omnigraffle-booth",
+    "title": "Omni Convention Booth Designs",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/booth-art/optimized/omnigraffle-booth-preview.webp",
+    "full": "src/assets/content/visual/booth-art/optimized/omnigraffle-booth-large.webp",
+    "alt": "Vertical Macworld booth graphic for OmniGraffle 3.0 with a green background, hexagonal molecular-style shapes, grid overlays, and technical diagrams. The word “omnigraffle” appears prominently at the top.",
+    "caption": "Macworld booth graphic for OmniGraffle, using diagrammatic forms and scientific references to reflect the product’s focus on structure, systems, and visual thinking.",
+    "description": [
+      "I designed these modular booth panels for The Omni Group to use across several Macworld conventions. Each focused on a product, including OmniGraffle and OmniWeb, or represented the company as a whole. I drew on scientific diagrams, interface elements, and early computing graphics to give the panels a shared style. They needed to be recognizable across a crowded convention floor, with enough detail to reward a closer look."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-extras.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omnigraffle-booth",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": false,
+    "destination": "/creative/work/omnigraffle-booth",
+    "groupedInto": "graphic-design-omni-macworld-booth",
+    "featured": false,
+    "redirect": "/creative/work/omni-macworld-booth",
+    "legacyAnchors": [
+      "omni-convention-booth-designs",
+      "omnigraffle-booth"
+    ]
+  },
+  {
+    "id": "graphic-design-omniweb-booth",
+    "title": "Omni Convention Booth Designs",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/booth-art/optimized/omniweb-booth-preview.webp",
+    "full": "src/assets/content/visual/booth-art/optimized/omniweb-booth-large.webp",
+    "alt": "Vertical Macworld booth graphic for OmniWeb 5.0 featuring a red background with hexagonal chains, waveform graphs, and chemical-style diagrams. The word “omniweb” appears at the top in white type.",
+    "caption": "Macworld booth graphic for OmniWeb, translating web technology and performance concepts into bold, abstract visual forms within the larger Omni booth system.",
+    "description": [
+      "I designed these modular booth panels for The Omni Group to use across several Macworld conventions. Each focused on a product, including OmniGraffle and OmniWeb, or represented the company as a whole. I drew on scientific diagrams, interface elements, and early computing graphics to give the panels a shared style. They needed to be recognizable across a crowded convention floor, with enough detail to reward a closer look."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-extras.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omniweb-booth",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": false,
+    "destination": "/creative/work/omniweb-booth",
+    "groupedInto": "graphic-design-omni-macworld-booth",
+    "featured": false,
+    "redirect": "/creative/work/omni-macworld-booth",
+    "legacyAnchors": [
+      "omni-convention-booth-designs",
+      "omniweb-booth"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-nail-gun-1",
+    "title": "Omni Nail Gun",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/wallpaper/optimized/omni-nail-gun-1-preview.webp",
+    "full": "src/assets/content/visual/wallpaper/optimized/omni-nail-gun-1-large.webp",
+    "alt": "Abstract illustration featuring flowing, distorted text and hand-drawn lines forming a loose narrative across a yellow and gray background. The composition feels kinetic and chaotic, suggesting motion, sound, and playful disruption.",
+    "caption": "The Omni Nail Gun — a deliberately over-the-top metaphor for OmniWeb’s power, created as a free, playful marketing experiment.",
+    "description": [
+      "The Omni Nail Gun was a tongue-in-cheek marketing illustration created as part of a series of internal and community-facing experiments for The Omni Group. The piece plays on the idea that OmniWeb was powerful enough to “drive nails”—a deliberately exaggerated metaphor that leans into absurdity rather than feature lists. Designed as a free, shareable artifact for users, the work reflects a broader approach to marketing rooted in humor, confidence, and respect for an audience that appreciates cleverness over hype."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-extras.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-nail-gun-1",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-nail-gun-1",
+    "legacyAnchors": [
+      "omni-nail-gun",
+      "omni-nail-gun-1"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-nail-gun-2",
+    "title": "Le Pistolet d’Ongle d’Omni",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/wallpaper/optimized/omni-nail-gun-2-preview.webp",
+    "full": "src/assets/content/visual/wallpaper/optimized/omni-nail-gun-2-large.webp",
+    "alt": "Blue poster with large white French text reading “Enchaînement 5.0 d’Omni” and “Le Pistolet d’Ongle d’Omni.” A stylized mechanical nail gun illustration appears centered beneath the headline, framed like a product advertisement.",
+    "caption": "A poster-format extension of the Omni Nail Gun concept—industrial, absurd, and intentionally unserious.",
+    "description": [
+      "The Omni Nail Gun originated from an internal joke about OmniWeb, our web browser, being as powerful as a nail gun. I had a lot of fun taking that joke and turning it into a series of designs. For this poster, I borrowed from the graphic design of mid-century industrial advertising. I wanted to treat an inherently ridiculous idea with the same seriousness as an advertisement for an actual industrial tool. The more convincing the design, the funnier the joke.",
+      "We made these designs freely available to our customers. I liked creating things that people could enjoy without necessarily asking them to buy something from us."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-extras.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-nail-gun-2",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-nail-gun-2",
+    "legacyAnchors": [
+      "le-pistolet-dongle-domni",
+      "omni-nail-gun-2"
+    ]
+  },
+  {
+    "id": "graphic-design-omnigraffle-wallpaper",
+    "title": "OmniGraffle Diagram Wallpaper",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/wallpaper/optimized/omnigraffle-wallpaper-preview.webp",
+    "full": "src/assets/content/visual/wallpaper/optimized/omnigraffle-wallpaper-large.webp",
+    "alt": "Dark, technical wallpaper composed of geometric diagrams, grids, and construction lines. The OmniGraffle interface and icon appear layered over abstract diagrammatic shapes, evoking precision and visual logic.",
+    "caption": "A free wallpaper for OmniGraffle users, built from the same visual language as the tool itself.",
+    "description": [
+      "I designed this desktop wallpaper as something we could give away to OmniGraffle users. Using the visual language of technical diagrams, I combined fine lines, geometric shapes, grids, and typography into an abstract graphic composition. The diagrams themselves serve an illustrative rather than a functional purpose."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-extras.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omnigraffle-wallpaper",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omnigraffle-wallpaper",
+    "legacyAnchors": [
+      "omnigraffle-diagram-wallpaper",
+      "omnigraffle-wallpaper"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-buttons",
+    "title": "Macworld Button Series",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-buttons/optimized/omni-buttons-preview.webp",
+    "full": "src/assets/content/visual/omni-buttons/optimized/omni-buttons-large.webp",
+    "alt": "Collection of circular pin-back buttons displayed together, each featuring a different graphic or typographic design related to The Omni Group. Designs include abstract logos, playful text, symbolic illustrations, and software-themed imagery in a variety of color palettes.",
+    "caption": "A series of collectible buttons created as free Macworld giveaways for The Omni Group—playful, referential, and intentionally non-promotional.",
+    "description": [
+      "I designed this series of buttons to give away at Macworld conventions. Rather than simply putting our company and product logos on buttons, I wanted to make things that people would actually enjoy wearing and collecting.",
+      "The designs played with software metaphors, typography, and some of the humor that was part of Omni's culture. It was a fun way to share a bit of the company's personality with our customers without explicitly marketing our software to them."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-extras.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-buttons",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-buttons",
+    "legacyAnchors": [
+      "macworld-button-series",
+      "omni-buttons"
+    ]
+  },
+  {
+    "id": "graphic-design-og-box-front-back",
+    "title": "OmniGraffle 5 Software Box",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-boxes/optimized/og-box-front-back-preview.webp",
+    "full": "src/assets/content/visual/omni-boxes/optimized/og-box-front-back-large.webp",
+    "alt": "Front and back of the OmniGraffle 5 Professional software box, featuring diagram layouts and interface illustrations.",
+    "caption": "OmniGraffle 5 Professional retail box design, used for the boxed software release.",
+    "description": [
+      "I designed the retail packaging and accompanying folding insert for OmniGraffle 5 Professional. I drew heavily on the visual language of technical illustration, using geometric forms, fine lines, grids, and typography to create something that reflected the nature of the application itself.",
+      "I wanted the packaging to showcase the versatility of OmniGraffle as a creative tool. Rather than simply describing its features, I used the artwork itself to demonstrate the kinds of illustrations, diagrams, and complex visual compositions people could create with the application."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/packaging.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omnigraffle-5-software-box",
+    "supporting": [
+      {
+        "id": "graphic-design-og-box-insert-support",
+        "thumbnail": "src/assets/content/visual/omni-boxes/optimized/og-box-insert-preview.webp",
+        "full": "src/assets/content/visual/omni-boxes/optimized/og-box-insert-large.webp",
+        "alt": "Folding insert from the OmniGraffle 5 Professional box, showing detailed interface diagrams and geometric layouts.",
+        "caption": "Folding insert included inside the OmniGraffle 5 Professional retail box.",
+        "presentation": "full"
+      }
+    ],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omnigraffle-5-software-box",
+    "legacyAnchors": [
+      "omnigraffle-5-software-box",
+      "front-and-back"
+    ]
+  },
+  {
+    "id": "graphic-design-og-box-insert",
+    "title": "Box Insert (Folding Insert)",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-boxes/optimized/og-box-insert-preview.webp",
+    "full": "src/assets/content/visual/omni-boxes/optimized/og-box-insert-large.webp",
+    "alt": "Folding insert from the OmniGraffle 5 Professional box, showing detailed interface diagrams and geometric layouts.",
+    "caption": "Folding insert included inside the OmniGraffle 5 Professional retail box.",
+    "description": [
+      "Folding box insert for OmniGraffle 5 Professional, designed to sit inside the retail package. The insert extends the visual language of the box with detailed interface imagery, geometric diagrams, and technical precision, reinforcing OmniGraffle’s role as a serious diagramming tool."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/packaging.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "og-box-insert",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": false,
+    "destination": "/creative/work/og-box-insert",
+    "groupedInto": "graphic-design-og-box-front-back",
+    "featured": false,
+    "redirect": "/creative/work/omnigraffle-5-software-box",
+    "legacyAnchors": [
+      "box-insert-folding-insert",
+      "og-box-insert",
+      "box-insert-folding-insert"
+    ]
+  },
+  {
+    "id": "graphic-design-of-box-front",
+    "title": "OmniFocus Software Box (Front)",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-boxes/optimized/of-box-front-preview.webp",
+    "full": "src/assets/content/visual/omni-boxes/optimized/of-box-front-large.webp",
+    "alt": "Front of the OmniFocus software box showing stacked handwritten to-do cards and the headline “Brilliant Personal Task Management.”",
+    "caption": "Front cover of the OmniFocus retail software box, used for the boxed Mac release.",
+    "description": [
+      "I designed the retail packaging for OmniFocus at a time when buying software still meant picking up a physical box. For the cover, I drew on the familiar experience of writing things down on index cards and the little satisfaction that comes from checking something off a list.",
+      "I wanted the packaging to communicate something about the experience of using OmniFocus without relying on screenshots or illustrations of the software itself. The handwritten cards gave the design a more personal quality, which seemed appropriate for an application concerned with how people organize their lives."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/packaging.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "of-box-front",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/of-box-front",
+    "legacyAnchors": [
+      "omnifocus-software-box-front",
+      "of-box-front"
+    ]
+  },
+  {
+    "id": "graphic-design-oo-box-dyeline",
+    "title": "OmniOutliner Software Box Dieline",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-boxes/optimized/oo-box-dyeline-preview.webp",
+    "full": "src/assets/content/visual/omni-boxes/optimized/oo-box-dyeline-large.webp",
+    "alt": "OmniOutliner software box dyeline showing the full outside print layout with dimensions, panels, and fold guides.",
+    "caption": "Production dyeline for the OmniOutliner retail software box, used for print and manufacturing of the boxed Mac release.",
+    "description": [
+      "This is the production dieline for the OmniOutliner retail software box, showing the complete packaging design before printing, cutting, and assembly. Alongside the graphic design and typography are the technical specifications for manufacturing, including panel dimensions, fold lines, and bleeds."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/packaging.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "oo-box-dyeline",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/oo-box-dyeline",
+    "legacyAnchors": [
+      "omnioutliner-software-box-dyeline",
+      "oo-box-dyeline"
+    ]
+  },
+  {
+    "id": "graphic-design-ow-box-front",
+    "title": "OmniWeb Software Box (Front)",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-boxes/optimized/ow-box-front-preview.webp",
+    "full": "src/assets/content/visual/omni-boxes/optimized/ow-box-front-large.webp",
+    "alt": "Front of the OmniWeb software box featuring an orange world map graphic and productivity-focused messaging.",
+    "caption": "Front cover of the OmniWeb retail software box, used for the boxed Mac release.",
+    "description": [
+      "There was a time when you could walk into a store and buy a web browser in a box. This was the cover artwork for the retail release of OmniWeb, The Omni Group's web browser for the Mac.",
+      "The illustration draws on the visual language of cartography and navigation, combining a world map with strong graphic lines and bold orange. It plays on the idea of the web as a place to explore and the browser as the tool with which you navigate it."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/packaging.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "ow-box-front",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/ow-box-front",
+    "legacyAnchors": [
+      "omniweb-software-box-front",
+      "ow-box-front"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-badge-shirt",
+    "title": "Omni Badge Shirt",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-tshirts/optimized/omni-badge-shirt-preview.webp",
+    "full": "src/assets/content/visual/omni-tshirts/optimized/omni-badge-shirt-large.webp",
+    "alt": "Black t-shirt featuring a centered red-and-white badge-style emblem inspired by vintage propaganda and heraldic graphics. The design includes a star, geometric patterns, and decorative elements arranged in a symmetrical, crest-like layout with “The Omni Group” text.",
+    "caption": "Internal t-shirt design for The Omni Group, using propaganda-inspired graphic language to explore identity, craft, and shared culture.",
+    "description": [
+      "I've always enjoyed the graphic design of early propaganda posters, particularly the use of symmetry, bold iconography, and limited color palettes. I thought it would be funny to borrow that visual language for a software company and create something that looked like an official emblem for the people at Omni.",
+      "The shirt was originally designed for employees but was later made available to our customers through the Omni Store."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/t-shirts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-badge-shirt",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-badge-shirt",
+    "legacyAnchors": [
+      "omni-badge-shirt"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-robot-shirt",
+    "title": "Deus Ex Machina",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-tshirts/optimized/omni-robot-shirt-preview.webp",
+    "full": "src/assets/content/visual/omni-tshirts/optimized/omni-robot-shirt-large.webp",
+    "alt": "Light-colored t-shirt featuring a central black line illustration of a winged robot standing upright within an arched frame. The words “Deus Ex Machina” appear beneath the figure, referencing classical and religious imagery blended with robotics.",
+    "caption": "An internal Omni Group t-shirt celebrating a shared love of robots, tools, and the quietly nerdy joy of well-made software.",
+    "description": [
+      "One of the things I enjoyed about designing t-shirts for Omni was being able to indulge in some of the nerdier aspects of the company's personality. For this design, I combined my interest in classical engravings and religious iconography with Omni's love of technology. I liked the absurdity of depicting a robot as a divine figure and treating the subject with the same seriousness as a traditional religious illustration.",
+      "Originally designed for the people at Omni, the shirt was eventually made available to customers through the Omni Store."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/t-shirts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-robot-shirt",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-robot-shirt",
+    "legacyAnchors": [
+      "deus-ex-machina",
+      "omni-robot-shirt"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-dazzle-shirt",
+    "title": "OmniDazzle",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-tshirts/optimized/omni-dazzle-shirt-preview.webp",
+    "full": "src/assets/content/visual/omni-tshirts/optimized/omni-dazzle-shirt-large.webp",
+    "alt": "Black t-shirt featuring a bright pink and white graphic composed of sparkles, targets, footprints, and comic-style elements. The design forms a loose, swirling path across the shirt, evoking motion, playfulness, and visual noise.",
+    "caption": "An internal Omni Group shirt celebrating OmniDazzle—software as spectacle, distraction, and fun.",
+    "description": [
+      "OmniDazzle was a bit of an oddball in Omni’s lineup of productivity applications. It allowed you to add playful visual effects to your screen, and I wanted the t-shirt to have some of that same personality. I brought together sparkles, targets, footprints, and comic book imagery into a deliberately chaotic illustration."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/t-shirts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-dazzle-shirt",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-dazzle-shirt",
+    "legacyAnchors": [
+      "omnidazzle",
+      "omni-dazzle-shirt"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-focus-shirt",
+    "title": "OmniFocus Timeline Map",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-tshirts/optimized/omni-focus-shirt-preview.webp",
+    "full": "src/assets/content/visual/omni-tshirts/optimized/omni-focus-shirt-large.webp",
+    "alt": "Dark t-shirt featuring a colorful diagram inspired by a Tokyo subway map. Multiple colored lines intersect and branch, each labeled with OmniFocus versions and platforms such as Mac, iPhone, and iPad, visually mapping the product’s history over time.",
+    "caption": "An OmniFocus t-shirt mapping the product’s history using the visual language of the Tokyo subway system—complex, connected, and carefully structured.",
+    "description": [
+      "I used the Tokyo subway map as the inspiration for this OmniFocus t-shirt. I liked the idea of mapping the history of a piece of software in much the same way you would map a city's transportation system.",
+      "The different colored lines trace the evolution of OmniFocus across the Mac, iPhone, and iPad, with stops representing releases and significant milestones in the product's history. It was a fun way to turn years of software development into a piece of graphic design that people familiar with OmniFocus could spend some time exploring."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/t-shirts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-focus-shirt",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-focus-shirt",
+    "legacyAnchors": [
+      "omnifocus-timeline-map",
+      "omni-focus-shirt"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-graffle-shirt",
+    "title": "OmniGraffle Swiss Army Knife",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-tshirts/optimized/omni-graffle-shirt-preview.webp",
+    "full": "src/assets/content/visual/omni-tshirts/optimized/omni-graffle-shirt-large.webp",
+    "alt": "Yellow t-shirt featuring a central illustration inspired by a Swiss Army knife. Multiple drafting and design tools radiate outward from a compact central form labeled with the OmniGraffle icon, suggesting versatility and multi-purpose functionality.",
+    "caption": "An OmniGraffle t-shirt using the Swiss Army knife as a metaphor for the app’s versatility and problem-solving range.",
+    "description": [
+      "OmniGraffle was something of a Swiss Army knife for visual thinkers. People used it for everything from software interface design and technical diagrams to floor plans and illustrations.",
+      "I took that metaphor quite literally for this t-shirt design, replacing the traditional implements of a Swiss Army knife with drawing instruments and diagramming elements. It was a playful way of communicating the versatility of the application through a single illustration."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/t-shirts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-graffle-shirt",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-graffle-shirt",
+    "legacyAnchors": [
+      "omnigraffle-swiss-army-knife",
+      "omni-graffle-shirt"
+    ]
+  },
+  {
+    "id": "graphic-design-omni-giraffe-shirt",
+    "title": "OmniGiraffe",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/omni-tshirts/optimized/omni-giraffe-shirt-preview.webp",
+    "full": "src/assets/content/visual/omni-tshirts/optimized/omni-giraffe-shirt-large.webp",
+    "alt": "Dark green t-shirt featuring a central crest-style illustration with two mirrored giraffes flanking a geometric shield. The word “OmniGraffle” appears above the illustration, with grid patterns and decorative elements reinforcing a playful, emblematic design.",
+    "caption": "An OmniGraffle t-shirt embracing the long-running “OmniGiraffe” inside joke—shared language, shared culture.",
+    "description": [
+      "OmniGiraffe came out of a running joke at Omni about people misreading OmniGraffle as OmniGiraffe. I took the joke and turned it into a t-shirt design, drawing on traditional heraldic illustrations and replacing the usual lions with a pair of giraffes. I incorporated geometric grids and diagramming elements from OmniGraffle into the crest.",
+      "A lot of the t-shirts I designed at Omni came out of the humor and personalities of the people who worked there. This was one of those."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/visual/t-shirts.mdx",
+    "legacyProject": "/creative/projects/the-omni-group",
+    "slug": "omni-giraffe-shirt",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omni-giraffe-shirt",
+    "legacyAnchors": [
+      "omnigiraffe",
+      "omni-giraffe-shirt"
+    ]
+  },
+  {
+    "id": "graphic-design-callings-booth-1",
+    "title": "callings.ai Booth Design",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/callings/optimized/callings-booth-1-preview.webp",
+    "full": "src/assets/content/visual/callings/optimized/callings-booth-1-large.webp",
+    "alt": "Orange callings.ai booth wall graphic with large blue Outplacement 2.0 lettering and a smiling woman carrying a box of office belongings.",
+    "caption": "Booth wall graphic introducing callings.ai’s Outplacement 2.0 offering with the message We Turn Exits Into Alumni.",
+    "description": [
+      "I designed this trade show booth for callings.ai, a startup focused on outplacement services. Outplacement is a service companies provide to employees who have been laid off, helping them navigate the job market, explore new career paths, and find their next job.",
+      "Given the nature of the business, I wanted the design to feel optimistic and approachable. I wanted to communicate the human side of what callings.ai does rather than make the booth feel like an advertisement for another piece of HR technology."
+    ],
+    "collection": "Brand Identities",
+    "source": "src/content/creative/brand-identities.mdx",
+    "legacyProject": "/the-work/visual/logos-graphics",
+    "slug": "callings-booth-1",
+    "supporting": [
+      {
+        "id": "graphic-design-callings-booth-2-support",
+        "thumbnail": "src/assets/content/visual/callings/optimized/callings-booth-2-preview.webp",
+        "full": "src/assets/content/visual/callings/optimized/callings-booth-2-large.webp",
+        "alt": "Orange callings.ai booth wall graphic featuring a woman with a shoulder bag beside the words Total Career Transition Support and For every exit.",
+        "caption": "Companion wall graphic highlighting total career transition support for every exit."
+      },
+      {
+        "id": "graphic-design-callings-booth-3-support",
+        "thumbnail": "src/assets/content/visual/callings/optimized/callings-booth-3-preview.webp",
+        "full": "src/assets/content/visual/callings/optimized/callings-booth-3-large.webp",
+        "alt": "Tall black callings.ai banner with orange branding, white Outplacement lettering, a large blue 2.0, and the yellow message Better outcomes. Every exit.",
+        "caption": "Convention banner carrying the Outplacement 2.0 message in a narrow vertical format."
+      }
+    ],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/callings-booth-1",
+    "legacyAnchors": [
+      "callingsai-booth-design",
+      "callings-booth-1"
+    ]
+  },
+  {
+    "id": "graphic-design-callings-booth-2",
+    "title": "callings.ai Booth Design",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/callings/optimized/callings-booth-2-preview.webp",
+    "full": "src/assets/content/visual/callings/optimized/callings-booth-2-large.webp",
+    "alt": "Orange callings.ai booth wall graphic featuring a woman with a shoulder bag beside the words Total Career Transition Support and For every exit.",
+    "caption": "Companion wall graphic highlighting total career transition support for every exit.",
+    "description": [
+      "I designed two wall graphics and a banner for callings.ai’s booth at a recruiting convention."
+    ],
+    "collection": "Brand Identities",
+    "source": "src/content/creative/brand-identities.mdx",
+    "legacyProject": "/the-work/visual/logos-graphics",
+    "slug": "callings-booth-2",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": false,
+    "destination": "/creative/work/callings-booth-2",
+    "groupedInto": "graphic-design-callings-booth-1",
+    "featured": false,
+    "redirect": "/creative/work/callings-booth-1",
+    "legacyAnchors": [
+      "callingsai-booth-design",
+      "callings-booth-2"
+    ]
+  },
+  {
+    "id": "graphic-design-callings-booth-3",
+    "title": "callings.ai Booth Design",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/callings/optimized/callings-booth-3-preview.webp",
+    "full": "src/assets/content/visual/callings/optimized/callings-booth-3-large.webp",
+    "alt": "Tall black callings.ai banner with orange branding, white Outplacement lettering, a large blue 2.0, and the yellow message Better outcomes. Every exit.",
+    "caption": "Convention banner carrying the Outplacement 2.0 message in a narrow vertical format.",
+    "description": [
+      "I designed two wall graphics and a banner for callings.ai’s booth at a recruiting convention."
+    ],
+    "collection": "Brand Identities",
+    "source": "src/content/creative/brand-identities.mdx",
+    "legacyProject": "/the-work/visual/logos-graphics",
+    "slug": "callings-booth-3",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": false,
+    "destination": "/creative/work/callings-booth-3",
+    "groupedInto": "graphic-design-callings-booth-1",
+    "featured": false,
+    "redirect": "/creative/work/callings-booth-1",
+    "legacyAnchors": [
+      "callingsai-booth-design",
+      "callings-booth-3"
+    ]
+  },
+  {
+    "id": "graphic-design-discoastal-logo",
+    "title": "Discoastal Culture Collective Logo",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/discoastal/optimized/discoastal-logo-preview.webp",
+    "full": "src/assets/content/visual/discoastal/optimized/discoastal-logo-large.webp",
+    "alt": "Black-and-white logo for Discoastal Culture Collective featuring an abstract circular form. A waveform runs horizontally through the center, intersecting layered lines and textured shapes that resemble sound waves, terrain, or a horizon. The word “Discoastal” appears below the graphic in clean, uppercase lettering.",
+    "caption": "Discoastal Culture Collective — a home for sound, image, and process-driven creative work.",
+    "description": [
+      "Discoastal Culture Collective is a home for much of my personal creative work, bringing together my interests in ambient music, generative art, photography, and graphic design. I enjoy working across those mediums and seeing how an idea in one can inform what I create in another.",
+      "When designing the identity, I wanted to incorporate elements of sound, geometry, and the natural world without having the logo be representative of any one creative medium."
+    ],
+    "collection": "Brand Identities",
+    "source": "src/content/creative/brand-identities.mdx",
+    "featured": true,
+    "legacyProject": "/the-work/visual/logos-graphics",
+    "slug": "discoastal-logo",
+    "supporting": [
+      {
+        "id": "graphic-design-discoastal-logo-alternate-support",
+        "thumbnail": "src/assets/content/visual/discoastal/optimized/discoastal-logo-alternate-preview.webp",
+        "full": "src/assets/content/visual/discoastal/optimized/discoastal-logo-alternate-large.webp",
+        "alt": "Alternate black-and-white Discoastal logo with a hexagonal mark containing connected points, radial lines, and concentric arcs above the words Discoastal and Sound / Culture / Exploration.",
+        "caption": "Alternate Discoastal logo exploration, pairing a geometric mark with the tagline Sound / Culture / Exploration."
+      }
+    ],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/discoastal-logo",
+    "legacyAnchors": [
+      "discoastal-culture-collective-logo",
+      "discoastal-logo"
+    ]
+  },
+  {
+    "id": "graphic-design-discoastal-logo-alternate",
+    "title": "Discoastal Culture Collective Logo",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/discoastal/optimized/discoastal-logo-alternate-preview.webp",
+    "full": "src/assets/content/visual/discoastal/optimized/discoastal-logo-alternate-large.webp",
+    "alt": "Alternate black-and-white Discoastal logo with a hexagonal mark containing connected points, radial lines, and concentric arcs above the words Discoastal and Sound / Culture / Exploration.",
+    "caption": "Alternate Discoastal logo exploration, pairing a geometric mark with the tagline Sound / Culture / Exploration.",
+    "description": [
+      "Discoastal Culture Collective is where I bring together ambient music, generative visuals, photography, and design. I use it to experiment across those interests, letting sound influence images and following unexpected results. Some projects are collaborations; others give me room to work slowly and try things without a fixed outcome in mind."
+    ],
+    "collection": "Brand Identities",
+    "source": "src/content/creative/brand-identities.mdx",
+    "legacyProject": "/the-work/visual/logos-graphics",
+    "slug": "discoastal-logo-alternate",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": false,
+    "destination": "/creative/work/discoastal-logo-alternate",
+    "groupedInto": "graphic-design-discoastal-logo",
+    "featured": false,
+    "redirect": "/creative/work/discoastal-logo",
+    "legacyAnchors": [
+      "discoastal-culture-collective-logo",
+      "discoastal-logo-alternate"
+    ]
+  },
+  {
+    "id": "graphic-design-limber-unity",
+    "title": "Limber Unity Logo",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/discoastal/optimized/limber-unity-preview.webp",
+    "full": "src/assets/content/visual/discoastal/optimized/limber-unity-large.webp",
+    "alt": "Illustrated logo featuring a seated, meditating figure in a lotus position. A small raised fist appears at the center of the chest over a lotus symbol. The figure sits atop layered, wave-like lines. The words “Limber Unity” appear below in bold lettering.",
+    "caption": "Limber Unity — strength rooted in flexibility and collective calm. Created for the Discoastal Culture Collective.",
+    "description": [
+      "Limber Unity was Terry's idea, inspired by Daoist philosophy and the idea of knowing when to move with the current and when to push back. When designing the logo for him, I brought two seemingly contradictory ideas together in a single image, combining the calm of a seated meditation pose with the defiance of a raised fist.",
+      "I think there's something powerful about the idea that we can be flexible and thoughtful in our approach to the world without being passive."
+    ],
+    "collection": "Brand Identities",
+    "source": "src/content/creative/brand-identities.mdx",
+    "featured": true,
+    "legacyProject": "/the-work/visual/logos-graphics",
+    "slug": "limber-unity",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/limber-unity",
+    "legacyAnchors": [
+      "limber-unity-logo",
+      "limber-unity"
+    ]
+  },
+  {
+    "id": "graphic-design-empathy",
+    "title": "Empathy",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/discoastal/optimized/empathy-preview.webp",
+    "full": "src/assets/content/visual/discoastal/optimized/empathy-large.webp",
+    "alt": "Black-and-white illustrated poster featuring an open human hand rising from an open book. Each finger is labeled with qualities associated with empathy, such as curiosity, care, sensitivity, and compassion. The word “Empathy” appears at the top, with Discoastal Culture Collective branding at the bottom.",
+    "caption": "Empathy — a reminder that empathy isn’t a single trait, but something built from attention, care, and practice. Created for the Discoastal Culture Collective.",
+    "description": [
+      "I think of empathy less as a personality trait and more as something we develop through practice. It requires us to be curious about other people, to pay attention, and to have the patience to understand experiences that are different from our own.",
+      "I wanted this poster to feel like an illustration from an old anatomy textbook, as though empathy were something we could dissect and study. It's meant to be a reminder of the qualities that make us more empathetic people."
+    ],
+    "collection": "Posters",
+    "source": "src/content/portfolio/visual/posters.mdx",
+    "featured": true,
+    "legacyProject": "/the-work/visual/posters",
+    "slug": "empathy",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/empathy",
+    "legacyAnchors": [
+      "empathy"
+    ]
+  },
+  {
+    "id": "graphic-design-man-poster",
+    "title": "Calibration",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/discoastal/optimized/man-poster-preview.webp",
+    "full": "src/assets/content/visual/discoastal/optimized/man-poster-large.webp",
+    "alt": "Illustrated poster of a red, anatomical human figure reaching upward inside an abstract head-shaped form. White geometric lines, nodes, and arcs overlay the figure, suggesting measurement, alignment, and motion. The background features a repeating geometric pattern in muted tones.",
+    "caption": "Calibration — a study of the body in motion, caught between instinct and measurement. Created for the Discoastal Culture Collective.",
+    "description": [
+      "I'm interested in the relationship between our physical selves and the systems we use to measure and understand our bodies. There is something interesting about the contrast between the instinctive nature of human movement and the mathematical precision with which we try to quantify it.",
+      "I wanted to explore that contrast through illustration and graphic design in this poster for the Discoastal Culture Collective."
+    ],
+    "collection": "Posters",
+    "source": "src/content/portfolio/visual/posters.mdx",
+    "legacyProject": "/the-work/visual/posters",
+    "slug": "man-poster",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/man-poster",
+    "legacyAnchors": [
+      "calibration",
+      "man-poster"
+    ]
+  },
+  {
+    "id": "graphic-design-discoastal-lotus-fist",
+    "title": "Rooted Resistance",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/discoastal/optimized/discoastal-lotus-fist-preview.webp",
+    "full": "src/assets/content/visual/discoastal/optimized/discoastal-lotus-fist-large.webp",
+    "alt": "Black-and-white poster featuring a raised clenched fist emerging from a stylized lotus flower. The imagery is graphic and symbolic, with distressed textures and a bold rectangular border. The word “Discoastal” appears beneath the illustration.",
+    "caption": "Rooted Resistance — strength doesn’t only rise upward; it grows from what’s sustained beneath it. Created for the Discoastal Culture Collective.",
+    "description": [
+      "Rooted Resistance combines two opposing gestures into a single form: a raised fist and a lotus in bloom. The fist represents collective strength, refusal, and solidarity; the lotus grounds that resistance in patience, growth, and inner discipline. Rather than framing resistance as purely forceful, the piece treats it as something sustained—fed by reflection, care, and long-term commitment. Created for the Discoastal Culture Collective, the work reflects an interest in balancing defiance with grounding, and action with intention."
+    ],
+    "collection": "Posters",
+    "source": "src/content/portfolio/visual/posters.mdx",
+    "legacyProject": "/the-work/visual/posters",
+    "slug": "discoastal-lotus-fist",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": false,
+    "destination": "/creative/work/discoastal-lotus-fist",
+    "legacyAnchors": [
+      "rooted-resistance",
+      "discoastal-lotus-fist"
+    ],
+    "featured": false,
+    "redirect": "/creative?category=graphic-design"
+  },
+  {
+    "id": "graphic-design-album-1",
+    "title": "Organic Forms & Sonic Shapes Vol. 1",
+    "category": "sound",
+    "secondary": [
+      "graphic-design"
+    ],
+    "kind": "music",
+    "thumbnail": "src/assets/creative-landing/particle-bunni-preview.webp",
+    "full": "src/assets/creative-landing/particle-bunni.webp",
+    "alt": "Album cover featuring translucent, dome-like structures at dusk beneath a blue sky, softly lit by streetlights. The text “Particle Bunni — Organic Forms & Sonic Shapes Vol. 1” appears in minimal typography.",
+    "caption": "Organic Forms & Sonic Shapes — Vol. 1 — the beginning of a series focused on texture, atmosphere, and quiet transformation.",
+    "description": [
+      "Organic Forms & Sonic Shapes Vol. 1 was the first release from Particle Bunni, an ambient electronic music collaboration between Terrance Stearns and me. Much of the music is built around texture and atmosphere, with sounds that gradually evolve over the course of a piece. Rather than relying on conventional song structures, we explore how sounds interact with one another and how subtle changes can alter the emotional character of a piece."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "embed": "https://bandcamp.com/EmbeddedPlayer/album=3854196186/size=large/bgcol=333333/linkcol=0f91ff/transparent=true/",
+    "featured": true,
+    "mediaLink": "https://particlebunni.bandcamp.com/album/organic-forms-sonic-shapes-vol-1",
+    "legacyProject": "/the-work/sound/of--ss-1",
+    "slug": "organic-forms-sonic-shapes-vol-1",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/organic-forms-sonic-shapes-vol-1",
+    "legacyAnchors": [
+      "organic-forms--sonic-shapes-vol-1",
+      "organic-forms-sonic-shapes-vol-1"
+    ]
+  },
+  {
+    "id": "graphic-design-album-2",
+    "title": "Organic Forms & Sonic Shapes Vol. 2",
+    "category": "sound",
+    "secondary": [
+      "graphic-design"
+    ],
+    "kind": "music",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/album-2-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/album-2-large.webp",
+    "alt": "Album cover showing a symmetrical wall of industrial gas meters and piping in muted tones. The text “Particle Bunni — Organic Forms & Sonic Shapes Vol. 2” appears at the top in understated typography.",
+    "caption": "Organic Forms & Sonic Shapes — Vol. 2 — ambient sound shaped by systems, repetition, and infrastructure.",
+    "description": [
+      "There is a greater sense of space and atmosphere to the music on this album. We were still interested in many of the same ideas we explored on the first album, but having more time and mental space to experiment allowed us to venture into new sonic territory. I think the music is richer, deeper, and more expansive as a result."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "embed": "https://bandcamp.com/EmbeddedPlayer/album=2051205436/size=large/bgcol=333333/linkcol=0f91ff/transparent=true/",
+    "featured": true,
+    "mediaLink": "https://particlebunni.bandcamp.com/album/organic-forms-sonic-shapes-vol-2",
+    "legacyProject": "/the-work/sound/of--ss-2",
+    "slug": "organic-forms-sonic-shapes-vol-2",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/organic-forms-sonic-shapes-vol-2",
+    "legacyAnchors": [
+      "organic-forms--sonic-shapes-vol-2",
+      "organic-forms-sonic-shapes-vol-2"
+    ]
+  },
+  {
+    "id": "graphic-design-album-3",
+    "title": "Organic Forms & Sonic Shapes — Vol. 3",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/album-3-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/album-3-large.webp",
+    "alt": "Album cover featuring concrete freeway overpasses and a control tower against a pale sky, tinted with soft pastel hues. The text “Particle Bunni — Organic Forms & Sonic Shapes Vol. 3” appears near the top left.",
+    "caption": "Organic Forms & Sonic Shapes — Vol. 3 — space, structure, and slow motion",
+    "description": [
+      "The artwork for the third volume of Organic Forms & Sonic Shapes by Particle Bunni explores the relationship between architecture, scale, and atmosphere. The heavy concrete forms of the freeway overpasses contrast with the pale sky, soft colors, and expanses of negative space.",
+      "There is an unexpected softness to these otherwise imposing structures. That contrast between the industrial and the atmospheric carries through to the music itself."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "organic-forms-sonic-shapes-vol-3",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/organic-forms-sonic-shapes-vol-3",
+    "legacyAnchors": [
+      "organic-forms--sonic-shapes--vol-3",
+      "organic-forms-sonic-shapes-vol-3"
+    ]
+  },
+  {
+    "id": "graphic-design-badakini",
+    "title": "Particle Bunni — Badakini",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/badakini-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/badakini-large.webp",
+    "alt": "Badakini single cover. Textured collage of a raised hand and a head with red blocks and fine white geometric lines.",
+    "caption": "Particle Bunni — Badakini",
+    "description": [
+      "Cover artwork for Particle Bunni's single Badakini. The piece combines figurative imagery, collage, and geometric illustration. The fine white lines and blocks of red introduce a graphic structure to the composition, contrasting with the more organic and heavily textured imagery underneath. The result sits somewhere between graphic design and mixed-media illustration."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "badakini",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/badakini",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--badakini",
+      "badakini"
+    ]
+  },
+  {
+    "id": "graphic-design-dark-reward",
+    "title": "Particle Bunni — Dark Reward",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/dark-reward-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/dark-reward-large.webp",
+    "alt": "Dark Reward single cover. Hooded figure holding two staffs against an orange star field and geometric overlays.",
+    "caption": "Particle Bunni — Dark Reward",
+    "description": [
+      "Cover artwork for Particle Bunni's single Dark Reward. The imagery has a distinctly mythological quality, with a hooded figure holding two staffs against a field of stars. The saturated orange and geometric overlays give the composition an almost science-fiction quality, bringing together elements of ancient symbolism and futurism."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "dark-reward",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/dark-reward",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--dark-reward",
+      "dark-reward"
+    ]
+  },
+  {
+    "id": "graphic-design-davors-rift",
+    "title": "Particle Bunni — Davor’s Rift",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/davors-rift-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/davors-rift-large.webp",
+    "alt": "Davor’s Rift single cover. Layered close-up portrait in cyan, red, and purple with distressed texture.",
+    "caption": "Particle Bunni — Davor’s Rift",
+    "description": [
+      "Cover artwork for Particle Bunni's single Davor’s Rift. The layering of photographic imagery, saturated colors, and distressed textures gives the portrait a fragmented, almost disorienting quality. The human face is still recognizable, but the manipulation of the image pushes it into something more abstract and surreal."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "davors-rift",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/davors-rift",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--davors-rift",
+      "davors-rift"
+    ]
+  },
+  {
+    "id": "graphic-design-fermentation",
+    "title": "Particle Bunni — Fermentation",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/fermentation-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/fermentation-large.webp",
+    "alt": "Fermentation single cover. Soft close-up of white seed filaments in pale blue and green.",
+    "caption": "Particle Bunni — Fermentation",
+    "description": [
+      "Cover artwork for Particle Bunni's single Fermentation. Unlike some of the more graphically complex artwork in this series, this piece relies almost entirely on the abstract qualities of photography. The delicate organic forms, soft focus, and muted palette of blues and greens create a quiet, ethereal atmosphere."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "fermentation",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/fermentation",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--fermentation",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "graphic-design-the-more-more-more",
+    "title": "Particle Bunni — The More More More",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/the-more-more-more-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/the-more-more-more-large.webp",
+    "alt": "The More More More single cover. Vintage reel-to-reel recorder and audio equipment beneath yellow, green, and magenta overlays.",
+    "caption": "Particle Bunni — The More More More",
+    "description": [
+      "Cover artwork for Particle Bunni's single The More More More. The imagery draws on the visual aesthetics of analog audio equipment, with its mechanical components, knobs, and reels. Layers of yellow, green, and magenta give the vintage imagery a more contemporary graphic treatment while retaining some of the character of the original equipment."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "the-more-more-more",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/the-more-more-more",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--the-more-more-more",
+      "the-more-more-more"
+    ]
+  },
+  {
+    "id": "graphic-design-the-quiet-room",
+    "title": "Particle Bunni — The Quiet Room",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/the-quiet-room-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/the-quiet-room-large.webp",
+    "alt": "The Quiet Room single cover. Reel-to-reel recorder on a table inside a dark acoustic chamber.",
+    "caption": "Particle Bunni — The Quiet Room",
+    "description": [
+      "The Quiet Room is an album of ambient music by Particle Bunni. For the cover, I played with the relationship between sound and silence, placing a reel-to-reel tape recorder in an anechoic chamber, a room designed to eliminate acoustic reflections. The isolation of the recorder and the symmetry of the room create a sense of stillness that complements the music.",
+      "The muted colors, film grain, and typography give the artwork the appearance of an archival photograph from an old acoustic research facility."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "the-quiet-room",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/the-quiet-room",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--the-quiet-room",
+      "the-quiet-room"
+    ]
+  },
+  {
+    "id": "graphic-design-held-briefly",
+    "title": "Particle Bunni — Held Briefly",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/held-briefly-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/held-briefly-large.webp",
+    "alt": "Held Briefly single cover. Red and purple nebula-like clouds scattered with bright stars.",
+    "caption": "Particle Bunni — Held Briefly",
+    "description": [
+      "Cover artwork for Particle Bunni's single Held Briefly. The composition is almost entirely atmospheric, with deep reds and purples forming an abstract, celestial landscape. The scattered points of light give the image a sense of depth and immense scale, while the diffuse clouds lend it a softer, more intimate quality."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "held-briefly",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/held-briefly",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--held-briefly",
+      "held-briefly"
+    ]
+  },
+  {
+    "id": "graphic-design-nexxt",
+    "title": "Particle Bunni — Nexxt",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/nexxt-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/nexxt-large.webp",
+    "alt": "Nexxt single cover. White clouds against a deep red sky.",
+    "caption": "Particle Bunni — Nexxt",
+    "description": [
+      "Cover artwork for Particle Bunni's single Nexxt. The familiar imagery of clouds takes on an almost otherworldly quality through the use of saturated reds and deep shadows. I kept the typography understated and the composition relatively simple, allowing the color and atmospheric qualities of the photograph to dominate the design."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "nexxt",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/nexxt",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--nexxt",
+      "nexxt"
+    ]
+  },
+  {
+    "id": "graphic-design-a-fucking-beauty",
+    "title": "Particle Bunni — A Fucking Beauty",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/a-fucking-beauty-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/a-fucking-beauty-large.webp",
+    "alt": "A Fucking Beauty single cover. Sepia portrait against red and pink geometric panels.",
+    "caption": "Particle Bunni — A Fucking Beauty",
+    "description": [
+      "Cover artwork for Particle Bunni's single A Fucking Beauty. The composition combines the warmth and texture of a sepia-toned portrait with bold geometric forms in red and pink. There is a nice tension between the softness of the photographic imagery and the hard graphic lines, much like the juxtaposition of the two sentiments in the title itself."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "a-fucking-beauty",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/a-fucking-beauty",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--a-fucking-beauty",
+      "a-fucking-beauty"
+    ]
+  },
+  {
+    "id": "graphic-design-vingt-huit",
+    "title": "Particle Bunni & Serge Gubelmann — XXVIII",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/vingt-huit-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/vingt-huit-large.webp",
+    "alt": "XXVIII single cover. Monochrome trees and seated figures overlaid with a red circle.",
+    "caption": "Particle Bunni & Serge Gubelmann — XXVIII",
+    "description": [
+      "Cover artwork for XXVIII, a collaborative single by Particle Bunni and Serge Gubelmann. The composition juxtaposes monochromatic imagery of trees and seated figures with a single red geometric form. The simplicity of the circle creates a visual tension with the organic forms and textures of the underlying imagery."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "vingt-huit",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/vingt-huit",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--serge-gubelmann--xxviii",
+      "vingt-huit"
+    ]
+  },
+  {
+    "id": "graphic-design-kind-of-blur",
+    "title": "Particle Bunni — Kind of Blur",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/kind-of-blur-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/kind-of-blur-large.webp",
+    "alt": "Kind of Blur single cover. Vintage comet diagram and diving figures arranged in a black and cream collage.",
+    "caption": "Particle Bunni — Kind of Blur",
+    "description": [
+      "Cover artwork for Particle Bunni's single Kind of Blur. The collage brings together two seemingly unrelated subjects: a vintage astronomical diagram of a comet and illustrations of people diving. Both depict bodies moving through space, albeit on vastly different scales. The limited color palette and historical illustrations give the otherwise surreal composition the appearance of an old scientific publication."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "kind-of-blur",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/kind-of-blur",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--kind-of-blur",
+      "kind-of-blur"
+    ]
+  },
+  {
+    "id": "graphic-design-marching-into-darkness",
+    "title": "Particle Bunni — Marching into Darkness",
+    "category": "graphic-design",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/visual/album-covers/optimized/marching-into-darkness-preview.webp",
+    "full": "src/assets/content/visual/album-covers/optimized/marching-into-darkness-large.webp",
+    "alt": "Marching into Darkness single cover. Green and burgundy illustration of figures moving through a landscape.",
+    "caption": "Particle Bunni — Marching into Darkness",
+    "description": [
+      "Cover artwork for Particle Bunni's single Marching into Darkness. There is something ominous about the imagery of a group of figures moving through a landscape without any indication of what awaits them. The unusual combination of green and deep burgundy gives the illustration an unsettling atmosphere, complementing the ambiguity of the title."
+    ],
+    "collection": "Album Artwork",
+    "source": "src/content/portfolio/visual/album-art.mdx",
+    "legacyProject": "/the-work/visual/album-art",
+    "slug": "marching-into-darkness",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/marching-into-darkness",
+    "featured": false,
+    "legacyAnchors": [
+      "particle-bunni--marching-into-darkness",
+      "marching-into-darkness"
+    ]
+  },
+  {
+    "id": "photography-hk1",
+    "title": "A young boy pauses beneath apartment buildings after dark.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk1-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk1-large.webp",
+    "alt": "Child looking upward at night in an urban courtyard, Hong Kong",
+    "caption": "A young boy pauses beneath apartment buildings after dark.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk1",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk1",
+    "featured": false,
+    "legacyAnchors": [
+      "a-young-boy-pauses-beneath-apartment-buildings-after-dark",
+      "photography-hk1"
+    ]
+  },
+  {
+    "id": "photography-hk2",
+    "title": "Men sit back-to-back beneath a temporary structure as a crowd gathers behind them.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk2-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk2-large.webp",
+    "alt": "Two men resting beneath a festival structure on a crowded street at night",
+    "caption": "Men sit back-to-back beneath a temporary structure as a crowd gathers behind them.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk2",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk2",
+    "featured": false,
+    "legacyAnchors": [
+      "men-sit-back-to-back-beneath-a-temporary-structure-as-a-crowd-gathers-behind-them",
+      "photography-hk2"
+    ]
+  },
+  {
+    "id": "photography-hk3",
+    "title": "A man stands quietly with a birdcage along a patterned exterior wall.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk3-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk3-large.webp",
+    "alt": "Man standing against a textured wall holding a birdcage",
+    "caption": "A man stands quietly with a birdcage along a patterned exterior wall.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk3",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk3",
+    "featured": false,
+    "legacyAnchors": [
+      "a-man-stands-quietly-with-a-birdcage-along-a-patterned-exterior-wall",
+      "photography-hk3"
+    ]
+  },
+  {
+    "id": "photography-hk4",
+    "title": "Traffic streaks by as a woman waits to cross the street.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk4-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk4-large.webp",
+    "alt": "Woman waiting at a crosswalk as traffic blurs past at night",
+    "caption": "Traffic streaks by as a woman waits to cross the street.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk4",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk4",
+    "featured": false,
+    "legacyAnchors": [
+      "traffic-streaks-by-as-a-woman-waits-to-cross-the-street",
+      "photography-hk4"
+    ]
+  },
+  {
+    "id": "photography-hk5",
+    "title": "A graffiti-covered wall partially obscured by carts and shipping crates.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk5-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk5-large.webp",
+    "alt": "Street corner with graffiti mural, carts, and crates",
+    "caption": "A graffiti-covered wall partially obscured by carts and shipping crates.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk5",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk5",
+    "featured": false,
+    "legacyAnchors": [
+      "a-graffiti-covered-wall-partially-obscured-by-carts-and-shipping-crates",
+      "photography-hk5"
+    ]
+  },
+  {
+    "id": "photography-hk6",
+    "title": "A vendor moves supplies through a flower market late at night.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk6-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk6-large.webp",
+    "alt": "Man pushing a cart of flowers and supplies in a market at night",
+    "caption": "A vendor moves supplies through a flower market late at night.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk6",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk6",
+    "featured": false,
+    "legacyAnchors": [
+      "a-vendor-moves-supplies-through-a-flower-market-late-at-night",
+      "photography-hk6"
+    ]
+  },
+  {
+    "id": "photography-hk7",
+    "title": "Rows of fish hang to dry in an open-air work area.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk7-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk7-large.webp",
+    "alt": "Fish hanging to dry on metal racks in an outdoor workspace",
+    "caption": "Rows of fish hang to dry in an open-air work area.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk7",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk7",
+    "featured": false,
+    "legacyAnchors": [
+      "rows-of-fish-hang-to-dry-in-an-open-air-work-area",
+      "photography-hk7"
+    ]
+  },
+  {
+    "id": "photography-hk9",
+    "title": "Vendors prepare and package seafood behind a market stall.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk9-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk9-large.webp",
+    "alt": "Two women working behind a wet market counter with seafood",
+    "caption": "Vendors prepare and package seafood behind a market stall.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk9",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk9",
+    "featured": false,
+    "legacyAnchors": [
+      "vendors-prepare-and-package-seafood-behind-a-market-stall",
+      "photography-hk9"
+    ]
+  },
+  {
+    "id": "photography-hk8",
+    "title": "Light filters through fabric panels above a temple altar.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk8-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk8-large.webp",
+    "alt": "Temple interior with draped fabric ceiling and statue at the altar",
+    "caption": "Light filters through fabric panels above a temple altar.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk8",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk8",
+    "featured": false,
+    "legacyAnchors": [
+      "light-filters-through-fabric-panels-above-a-temple-altar",
+      "photography-hk8"
+    ]
+  },
+  {
+    "id": "photography-hk12",
+    "title": "Market cat, perfectly at ease among jars and stalls.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk12-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk12-large.webp",
+    "alt": "A white cat with a black patch over one eye lounging on a tiled counter beside jars of preserved vegetables.",
+    "caption": "Market cat, perfectly at ease among jars and stalls.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk12",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk12",
+    "featured": false,
+    "legacyAnchors": [
+      "market-cat-perfectly-at-ease-among-jars-and-stalls",
+      "photography-hk12"
+    ]
+  },
+  {
+    "id": "photography-hk14",
+    "title": "Fish vendor mid-task, surrounded by hoses, tanks, and the constant motion of the market.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk14-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk14-large.webp",
+    "alt": "A fish vendor in a wet market, standing over water-filled tanks while holding a plastic bag and reaching into the basin.",
+    "caption": "Fish vendor mid-task, surrounded by hoses, tanks, and the constant motion of the market.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk14",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk14",
+    "featured": false,
+    "legacyAnchors": [
+      "fish-vendor-mid-task-surrounded-by-hoses-tanks-and-the-constant-motion-of-the-market",
+      "photography-hk14"
+    ]
+  },
+  {
+    "id": "photography-hk15",
+    "title": "A moment of focus at the fish counter, lit by heat lamps and surrounded by the daily rhythm of the market.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk15-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk15-large.webp",
+    "alt": "A fish vendor at a wet market reaches across a counter of fresh seafood under red heat lamps, selecting a fish while other vendors work in the background.",
+    "caption": "A moment of focus at the fish counter, lit by heat lamps and surrounded by the daily rhythm of the market.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk15",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk15",
+    "featured": false,
+    "legacyAnchors": [
+      "a-moment-of-focus-at-the-fish-counter-lit-by-heat-lamps-and-surrounded-by-the-daily-rhythm-of-the-market",
+      "photography-hk15"
+    ]
+  },
+  {
+    "id": "photography-hk16",
+    "title": "A quiet pause beneath the overpass, where personal time briefly interrupts the movement of the city.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk16-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk16-large.webp",
+    "alt": "A woman sits on the ground beneath a covered stairway, leaning against a tiled wall while looking at her phone, with city buildings and a bus stop in the background.",
+    "caption": "A quiet pause beneath the overpass, where personal time briefly interrupts the movement of the city.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk16",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk16",
+    "featured": false,
+    "legacyAnchors": [
+      "a-quiet-pause-beneath-the-overpass-where-personal-time-briefly-interrupts-the-movement-of-the-city",
+      "photography-hk16"
+    ]
+  },
+  {
+    "id": "photography-hk17",
+    "title": "A nighttime street ceremony, dense with smoke, sparks, and collective attention.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk17-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk17-large.webp",
+    "alt": "Crowd gathered at night as performers swing bundles of burning incense sticks, sending sparks into the air during a street ritual.",
+    "caption": "A nighttime street ceremony, dense with smoke, sparks, and collective attention.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk17",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk17",
+    "featured": false,
+    "legacyAnchors": [
+      "a-nighttime-street-ceremony-dense-with-smoke-sparks-and-collective-attention",
+      "photography-hk17"
+    ]
+  },
+  {
+    "id": "photography-hk18",
+    "title": "Midday work on the water, quiet and methodical amid tools, nets, and tide.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk18-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk18-large.webp",
+    "alt": "Two fishermen seated in a small boat, sorting nets and buckets under a stretched canopy beside green harbor water.",
+    "caption": "Midday work on the water, quiet and methodical amid tools, nets, and tide.",
+    "description": [],
+    "collection": "Hong Kong",
+    "source": "src/content/portfolio/photo/hong-kong.mdx",
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "photography-hk18",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-hk18",
+    "featured": false,
+    "legacyAnchors": [
+      "midday-work-on-the-water-quiet-and-methodical-amid-tools-nets-and-tide",
+      "photography-hk18"
+    ]
+  },
+  {
+    "id": "photography-abstract-2",
+    "title": "Ground markings at the edge of the runway—geometry, wear, and direction frozen in place.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/abstract/optimized/abstract-2-preview.webp",
+    "full": "src/assets/content/photos/abstract/optimized/abstract-2-large.webp",
+    "alt": "Painted directional arrow and the number 16 marked on an airport tarmac, with intersecting lines and worn concrete.",
+    "caption": "Ground markings at the edge of the runway—geometry, wear, and direction frozen in place.",
+    "description": [],
+    "collection": "Abstract",
+    "source": "src/content/portfolio/photo/abstract.mdx",
+    "legacyProject": "/the-work/photo/abstract",
+    "slug": "photography-abstract-2",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-abstract-2",
+    "featured": false,
+    "legacyAnchors": [
+      "ground-markings-at-the-edge-of-the-runwaygeometry-wear-and-direction-frozen-in-place",
+      "photography-abstract-2"
+    ]
+  },
+  {
+    "id": "photography-abstract-5",
+    "title": "Wind and time shaping the surface—small movements leaving quiet, temporary patterns.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/abstract/optimized/abstract-5-preview.webp",
+    "full": "src/assets/content/photos/abstract/optimized/abstract-5-large.webp",
+    "alt": "Black and white photograph of wind-shaped sand, forming soft ridges and shadows across the surface.",
+    "caption": "Wind and time shaping the surface—small movements leaving quiet, temporary patterns.",
+    "description": [],
+    "collection": "Abstract",
+    "source": "src/content/portfolio/photo/abstract.mdx",
+    "legacyProject": "/the-work/photo/abstract",
+    "slug": "photography-abstract-5",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-abstract-5",
+    "featured": false,
+    "legacyAnchors": [
+      "wind-and-time-shaping-the-surfacesmall-movements-leaving-quiet-temporary-patterns",
+      "photography-abstract-5"
+    ]
+  },
+  {
+    "id": "photography-abstract-6",
+    "title": "Built forms repeating into themselves—structure, rhythm, and negative space.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/abstract/optimized/abstract-6-preview.webp",
+    "full": "src/assets/content/photos/abstract/optimized/abstract-6-large.webp",
+    "alt": "Black and white image of a long wooden bench set into a patterned deck, emphasizing repeating lines and angles.",
+    "caption": "Built forms repeating into themselves—structure, rhythm, and negative space.",
+    "description": [],
+    "collection": "Abstract",
+    "source": "src/content/portfolio/photo/abstract.mdx",
+    "legacyProject": "/the-work/photo/abstract",
+    "slug": "photography-abstract-6",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-abstract-6",
+    "featured": false,
+    "legacyAnchors": [
+      "built-forms-repeating-into-themselvesstructure-rhythm-and-negative-space",
+      "photography-abstract-6"
+    ]
+  },
+  {
+    "id": "photography-abstract-7",
+    "title": "An experiment in shape and light—edges overlapping, surfaces drifting out of focus.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/abstract/optimized/abstract-7-preview.webp",
+    "full": "src/assets/content/photos/abstract/optimized/abstract-7-large.webp",
+    "alt": "Abstract black and white image of translucent triangular forms layered against light and shadow.",
+    "caption": "An experiment in shape and light—edges overlapping, surfaces drifting out of focus.",
+    "description": [],
+    "collection": "Abstract",
+    "source": "src/content/portfolio/photo/abstract.mdx",
+    "legacyProject": "/the-work/photo/abstract",
+    "slug": "photography-abstract-7",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-abstract-7",
+    "featured": false,
+    "legacyAnchors": [
+      "an-experiment-in-shape-and-lightedges-overlapping-surfaces-drifting-out-of-focus",
+      "photography-abstract-7"
+    ]
+  },
+  {
+    "id": "photography-street-1",
+    "title": "A straight line into open space—infrastructure dissolving into landscape, scale defined by distance and sky.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/street/optimized/street-1-preview.webp",
+    "full": "src/assets/content/photos/street/optimized/street-1-large.webp",
+    "alt": "Black and white photograph of an empty roadway or runway stretching toward distant mountains beneath dramatic, layered clouds.",
+    "caption": "A straight line into open space—infrastructure dissolving into landscape, scale defined by distance and sky.",
+    "description": [],
+    "collection": "Street",
+    "source": "src/content/portfolio/photo/street.mdx",
+    "legacyProject": "/the-work/photo/street",
+    "slug": "photography-street-1",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-street-1",
+    "featured": false,
+    "legacyAnchors": [
+      "a-straight-line-into-open-spaceinfrastructure-dissolving-into-landscape-scale-defined-by-distance-and-sky",
+      "photography-street-1"
+    ]
+  },
+  {
+    "id": "photography-street-2",
+    "title": "An abandoned utility structure reclaimed by paint, weather, and the quiet persistence of the forest.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/street/optimized/street-2-preview.webp",
+    "full": "src/assets/content/photos/street/optimized/street-2-large.webp",
+    "alt": "A small concrete structure in the woods covered in layered graffiti, surrounded by fallen leaves and bare trees.",
+    "caption": "An abandoned utility structure reclaimed by paint, weather, and the quiet persistence of the forest.",
+    "description": [],
+    "collection": "Street",
+    "source": "src/content/portfolio/photo/street.mdx",
+    "legacyProject": "/the-work/photo/street",
+    "slug": "photography-street-2",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-street-2",
+    "featured": false,
+    "legacyAnchors": [
+      "an-abandoned-utility-structure-reclaimed-by-paint-weather-and-the-quiet-persistence-of-the-forest",
+      "photography-street-2"
+    ]
+  },
+  {
+    "id": "photography-street-3",
+    "title": "Reflections folding architecture and water together—stillness blurring what’s built and what’s floating.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/street/optimized/street-3-preview.webp",
+    "full": "src/assets/content/photos/street/optimized/street-3-large.webp",
+    "alt": "Black and white photograph of a small boat moored beside a wooden dock, reflected in still water alongside nearby buildings.",
+    "caption": "Reflections folding architecture and water together—stillness blurring what’s built and what’s floating.",
+    "description": [],
+    "collection": "Street",
+    "source": "src/content/portfolio/photo/street.mdx",
+    "legacyProject": "/the-work/photo/street",
+    "slug": "photography-street-3",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-street-3",
+    "featured": false,
+    "legacyAnchors": [
+      "reflections-folding-architecture-and-water-togetherstillness-blurring-whats-built-and-whats-floating",
+      "photography-street-3"
+    ]
+  },
+  {
+    "id": "photography-street-4",
+    "title": "Transit without motion—designed curves, waiting light, and the quiet geometry of pause.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/street/optimized/street-4-preview.webp",
+    "full": "src/assets/content/photos/street/optimized/street-4-large.webp",
+    "alt": "Empty underground subway platform with curved concrete ceilings, columns, and train tracks receding into the distance.",
+    "caption": "Transit without motion—designed curves, waiting light, and the quiet geometry of pause.",
+    "description": [],
+    "collection": "Street",
+    "source": "src/content/portfolio/photo/street.mdx",
+    "legacyProject": "/the-work/photo/street",
+    "slug": "photography-street-4",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-street-4",
+    "featured": false,
+    "legacyAnchors": [
+      "transit-without-motiondesigned-curves-waiting-light-and-the-quiet-geometry-of-pause",
+      "photography-street-4"
+    ]
+  },
+  {
+    "id": "photography-street-5",
+    "title": "A face embedded in the street—color and expression interrupting the everyday flow of the city.",
+    "category": "photography",
+    "secondary": [],
+    "kind": "image",
+    "thumbnail": "src/assets/content/photos/street/optimized/street-5-preview.webp",
+    "full": "src/assets/content/photos/street/optimized/street-5-large.webp",
+    "alt": "Street mural depicting a stylized blue face painted across a building wall, with surrounding urban textures and storefronts.",
+    "caption": "A face embedded in the street—color and expression interrupting the everyday flow of the city.",
+    "description": [],
+    "collection": "Street",
+    "source": "src/content/portfolio/photo/street.mdx",
+    "legacyProject": "/the-work/photo/street",
+    "slug": "photography-street-5",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/photography-street-5",
+    "featured": false,
+    "legacyAnchors": [
+      "a-face-embedded-in-the-streetcolor-and-expression-interrupting-the-everyday-flow-of-the-city",
+      "photography-street-5"
+    ]
+  },
+  {
+    "id": "video-1159729840",
+    "title": "24 Brix",
+    "category": "motion",
+    "secondary": [],
+    "kind": "video",
+    "thumbnail": "src/assets/creative-landing/motion-still.webp",
+    "alt": "24 °Bx",
+    "embed": "https://player.vimeo.com/video/1159729840?badge=0&autopause=0&player_id=0&app_id=58479",
+    "description": [
+      "24 Brix is a short film about Michael Werk and his use of OmniFocus in the day-to-day operation of Camp 1 Vineyard in Sonoma, California.",
+      "Rather than making a video about the features of OmniFocus, we told the story of someone using our software in a setting quite removed from the typical office environment. The vineyard and the work that goes into running it became the subject of the film.",
+      "I was responsible for the creative direction, storytelling, cinematography, and editing, taking the film from its initial concept through the final cut."
+    ],
+    "aspect": 1.7777777777777777,
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-video.mdx",
+    "featured": true,
+    "legacyProject": "/creative/projects/the-omni-group#omni-video-production",
+    "slug": "24-brix",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/24-brix",
+    "legacyAnchors": [
+      "24-brix"
+    ]
+  },
+  {
+    "id": "video-272856282",
+    "title": "Product Onboarding Videos",
+    "category": "motion",
+    "secondary": [],
+    "kind": "video",
+    "thumbnail": null,
+    "alt": "What is OmniFocus?",
+    "embed": "https://player.vimeo.com/video/272856282?badge=0&autopause=0&player_id=0&app_id=58479",
+    "description": [
+      "We created a series of introductory videos for all four of Omni's productivity applications, using a consistent visual style across the product line.",
+      "This particular video was part of the OmniFocus first-run experience. We wanted to give people a sense of what they could accomplish with OmniFocus before getting into the mechanics of using the application. The video was designed to help new users understand the value of the software and encourage them to start their free 14-day trial."
+    ],
+    "aspect": 1,
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-video.mdx",
+    "remoteThumbnail": "https://i.vimeocdn.com/video/704515693-03aa7e16e3971a70aff63c2051c017298f7287642a9864369d885b91430d875c-d_295x166?region=us",
+    "thumbnailWidth": 295,
+    "thumbnailHeight": 166,
+    "legacyProject": "/creative/projects/the-omni-group#omni-video-production",
+    "slug": "product-onboarding-videos",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/product-onboarding-videos",
+    "legacyAnchors": [
+      "product-onboarding-videos"
+    ]
+  },
+  {
+    "id": "video-271738353",
+    "title": "OmniPlan Videos",
+    "category": "motion",
+    "secondary": [],
+    "kind": "video",
+    "thumbnail": null,
+    "alt": "Ep. 1 — The Network Chart",
+    "embed": "https://player.vimeo.com/video/271738353?badge=0&autopause=0&player_id=0&app_id=58479",
+    "description": [
+      "Project management can be a fairly dry subject, so we took a slightly different approach with this animated video series for OmniPlan. We used the premise of running a secret lair to explain the fundamentals of project planning, including how to manage your henchmen, allocate resources, and coordinate tasks.",
+      "The idea was to make some of the more intimidating concepts of project management approachable while having a little fun with the subject matter.",
+      "I provided creative direction for the series."
+    ],
+    "aspect": 2.4,
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-video.mdx",
+    "remoteThumbnail": "https://i.vimeocdn.com/video/703110712-bb6a1e7f53c889120320d36d4394963308639d5aeec35cad291d05f8dd1cdcab-d_640?region=us",
+    "thumbnailWidth": 640,
+    "thumbnailHeight": 267,
+    "legacyProject": "/creative/projects/the-omni-group#omni-video-production",
+    "slug": "omniplan-videos",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omniplan-videos",
+    "legacyAnchors": [
+      "omniplan-videos"
+    ]
+  },
+  {
+    "id": "video-271728651",
+    "title": "Facebook Live Videos",
+    "category": "motion",
+    "secondary": [],
+    "kind": "video",
+    "thumbnail": null,
+    "alt": "Live Session: Artboards in OmniGraffle 7",
+    "embed": "https://player.vimeo.com/video/271728651?badge=0&autopause=0&player_id=0&app_id=58479",
+    "description": [
+      "For the launch of OmniGraffle 7, we experimented with Facebook Live as a way to introduce people to the new features in the application. We brought together a product manager and a UX designer to walk through the software and demonstrate some of the things people could do with the new release.",
+      "It was a departure from the scripted and edited videos we typically produced at Omni, taking a more conversational approach to introducing the software."
+    ],
+    "aspect": 1.7777777777777777,
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-video.mdx",
+    "remoteThumbnail": "https://i.vimeocdn.com/video/703098981-13de24b96636a73d920ca3681964c00e5323f371a3d3d3c5e28a5f453a5aefc1-d_640?region=us",
+    "thumbnailWidth": 640,
+    "thumbnailHeight": 360,
+    "legacyProject": "/creative/projects/the-omni-group#omni-video-production",
+    "slug": "facebook-live-videos",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/facebook-live-videos",
+    "legacyAnchors": [
+      "facebook-live-videos"
+    ]
+  },
+  {
+    "id": "video-106351103",
+    "title": "OmniFocus + Getting Things Done (GTD)",
+    "category": "motion",
+    "secondary": [],
+    "kind": "video",
+    "thumbnail": null,
+    "alt": "OmniFocus + Getting Things Done (GTD)",
+    "embed": "https://player.vimeo.com/video/106351103?badge=0&autopause=0&player_id=0&app_id=58479",
+    "description": [
+      "Getting Things Done (GTD) is a productivity methodology developed by David Allen and one of the systems around which many OmniFocus users organize their lives.",
+      "The purpose of this video was to help people understand how to put the methodology into practice using OmniFocus. Rather than simply explaining individual features, the video demonstrates how they work together within an established approach to personal productivity.",
+      "I provided creative direction for the video."
+    ],
+    "aspect": 1.7777777777777777,
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-video.mdx",
+    "remoteThumbnail": "https://i.vimeocdn.com/video/489435318-a441b94bdc88ce16deb1411f8f995667958894e03e3fdce1c1c2874c7c331a50-d_295x166?region=us",
+    "thumbnailWidth": 295,
+    "thumbnailHeight": 166,
+    "legacyProject": "/creative/projects/the-omni-group#omni-video-production",
+    "slug": "omnifocus-getting-things-done",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/omnifocus-getting-things-done",
+    "legacyAnchors": [
+      "omnifocus--getting-things-done-gtd",
+      "omnifocus-getting-things-done"
+    ]
+  },
+  {
+    "id": "video-271734738",
+    "title": "Product Tutorial Videos",
+    "category": "motion",
+    "secondary": [],
+    "kind": "video",
+    "thumbnail": null,
+    "alt": "Tool Palette",
+    "embed": "https://player.vimeo.com/video/271734738?badge=0&autopause=0&player_id=0&app_id=58479",
+    "description": [
+      "Tutorials made up the majority of the videos we produced at Omni. Our applications were capable of some fairly sophisticated things, and a big part of our job was helping people discover those capabilities and understand how to use them in their own work.",
+      "We produced everything from short walkthroughs of individual features to more comprehensive tutorials covering workflows within the applications.",
+      "I provided creative direction for these videos as part of my role overseeing the video production department."
+    ],
+    "aspect": 1.3333333333333333,
+    "collection": "The Omni Group",
+    "source": "src/content/creative/omni-video.mdx",
+    "remoteThumbnail": "https://i.vimeocdn.com/video/703109658-a680cb00df04c48741815da6dd75c9cdb3e10779b11c971fbfe6ecf5799c43a4-d_295x166?region=us",
+    "thumbnailWidth": 295,
+    "thumbnailHeight": 166,
+    "legacyProject": "/creative/projects/the-omni-group#omni-video-production",
+    "slug": "random-tutorial-videos",
+    "supporting": [],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/random-tutorial-videos",
+    "legacyAnchors": [
+      "random-tutorial-videos"
+    ]
+  },
+  {
+    "id": "video-1161140529",
+    "title": "Caves and Terraces — Motion Graphic",
+    "category": "motion",
+    "secondary": [],
+    "kind": "video",
+    "thumbnail": null,
+    "alt": "Caves and Terraces",
+    "embed": "https://player.vimeo.com/video/1161140529?badge=0&autopause=0&player_id=0&app_id=58479",
+    "description": [
+      "Caves and Terraces is a motion graphic created for Lake Tahoe in Depth (2025), a 20-minute immersive film produced for the UC Davis Tahoe Environmental Research Center and shown at the UC Davis Tahoe Science Center.",
+      "The challenge was to visually explain how caves and terraces on opposite sides of Lake Tahoe provide evidence of fault movement over time. Geologic features of the same age sit at different elevations on either side of the lake, revealing how the basin has shifted.",
+      "I was responsible for the visual concept, graphic design, and animation. The piece was part of a larger effort to update the original 2011 film."
+    ],
+    "aspect": 1.7777777777777777,
+    "collection": "Motion & Video",
+    "source": "src/content/creative/non-omni-motion.mdx",
+    "remoteThumbnail": "https://i.vimeocdn.com/video/2116388633-8ee6074ce7dbd7aa3295c2687944dc15b2e014f7292b75bbefaa41bdc8669819-d_295x166?region=us",
+    "thumbnailWidth": 295,
+    "thumbnailHeight": 166,
+    "legacyProject": "/the-work/visual/video-motion",
+    "slug": "caves-and-terraces",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/caves-and-terraces",
+    "legacyAnchors": [
+      "caves-and-terraces--motion-graphic",
+      "caves-and-terraces"
+    ]
+  },
+  {
+    "id": "video-1161254700",
+    "title": "Beloved Music Video for Particle Bunni",
+    "category": "motion",
+    "secondary": [],
+    "kind": "video",
+    "thumbnail": null,
+    "alt": "Beloved music video for Particle Bunni",
+    "embed": "https://player.vimeo.com/video/1161254700?h=4cade58619",
+    "description": [
+      "Music video for Particle Bunni's Beloved. I pieced together a collection of found footage to create an abstract narrative. Part of the fun of working with found footage is discovering unexpected relationships between seemingly unrelated imagery and how, through editing and music, those images can take on an entirely different meaning."
+    ],
+    "aspect": 1.7777777777777777,
+    "collection": "Motion & Video",
+    "source": "src/content/creative/non-omni-motion.mdx",
+    "remoteThumbnail": "https://i.vimeocdn.com/video/2116550465-58ae8277ddb0d5b4ec71226486f8fa5378951b3c2c84d8874319977ede2c011c-d_295x166?region=us",
+    "thumbnailWidth": 295,
+    "thumbnailHeight": 166,
+    "legacyProject": "/the-work/visual/video-motion",
+    "slug": "beloved-music-video",
+    "supporting": [],
+    "collectionId": null,
+    "gallery": true,
+    "destination": "/creative/work/beloved-music-video",
+    "featured": false,
+    "legacyAnchors": [
+      "beloved-music-video-for-particle-bunni",
+      "beloved-music-video"
+    ]
+  },
+  {
+    "id": "the-omni-show",
+    "title": "The Omni Show",
+    "category": "sound",
+    "secondary": [
+      "graphic-design"
+    ],
+    "kind": "project",
+    "thumbnail": "src/assets/content/sound/optimized/omni-show-1-preview.webp",
+    "full": "src/assets/content/sound/optimized/omni-show-1-large.webp",
+    "alt": "The Omni Show podcast homepage featuring the title, tagline, and links to podcast platforms.",
+    "description": [
+      "The Omni Show is a podcast I co-created at The Omni Group. We produced over 160 episodes featuring conversations with the people who made our software and the people who used it.",
+      "We wanted to give people a better sense of who we were at Omni. There were a lot of interesting people behind the software we made, and a podcast gave us the opportunity to share their stories in a way that traditional marketing couldn't.",
+      "Over time, the show evolved to include conversations with our customers. It was an opportunity to hear about their lives, the work they were doing, and the sometimes unexpected ways they were using our software."
+    ],
+    "collection": "The Omni Group",
+    "source": "src/content/portfolio/sound/the-omni-show.mdx",
+    "legacyProject": "/the-work/sound/the-omni-show",
+    "slug": "the-omni-show",
+    "supporting": [
+      {
+        "id": "omni-show-episode",
+        "thumbnail": "src/assets/content/sound/optimized/omni-show-2-preview.webp",
+        "full": "src/assets/content/sound/optimized/omni-show-2-large.webp",
+        "alt": "An episode detail page from The Omni Show, showing the audio player and show notes layout.",
+        "caption": "An episode detail page from The Omni Show, showing the audio player and show notes layout."
+      }
+    ],
+    "collectionId": "omni-brand-collection",
+    "gallery": true,
+    "destination": "/creative/work/the-omni-show",
+    "narrative": "omni-show",
+    "legacyAnchors": [
+      "the-omni-show"
+    ]
+  },
+  {
+    "id": "hong-kong-collection",
+    "title": "Hong Kong",
+    "category": "photography",
+    "secondary": [],
+    "kind": "project",
+    "thumbnail": "src/assets/content/photos/hong-kong/optimized/hk4-preview.webp",
+    "full": "src/assets/content/photos/hong-kong/optimized/hk4-large.webp",
+    "alt": "Woman waiting at a crosswalk as traffic blurs past at night",
+    "description": [],
+    "collection": "Hong Kong",
+    "featured": false,
+    "gallery": false,
+    "legacyProject": "/the-work/photo/hong-kong",
+    "slug": "hong-kong-collection",
+    "supporting": [],
+    "collectionId": null,
+    "redirect": "/creative?category=photography",
+    "legacyAnchors": [
+      "hong-kong",
+      "hong-kong-collection"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+---
+import { workById } from '../../../lib/creative/catalogue';
+import CreativeWorkPage from '../../../components/creative/CreativeWorkPage.astro';
+import OmniBrandNarrative from '../../../components/creative/OmniBrandNarrative.astro';
+const work = workById('omni-brand-collection')!;
+---
+<CreativeWorkPage work={work} showSupporting={false}><OmniBrandNarrative /></CreativeWorkPage>

@@ -29,43 +29,58 @@ disciplines:
 order: 5
 ---
 
+import ApprovedDiagram from '../../../components/portfolio/ApprovedDiagram.astro';
 import LightboxImage from '../../../components/LightboxImage.astro';
-import enterprise1 from '../../../assets/content/ux/enterprise/optimized/enterprise-1-preview.webp';
-import enterprise1Full from '../../../assets/content/ux/enterprise/optimized/enterprise-1-large.webp';
-import enterprise2 from '../../../assets/content/ux/enterprise/optimized/enterprise-2-preview.webp';
-import enterprise2Full from '../../../assets/content/ux/enterprise/optimized/enterprise-2-large.webp';
-import researchToDesign from '../../../assets/content/ux/enterprise/research-to-design-draft.svg';
-import reportWorkflow from '../../../assets/content/ux/enterprise/report-workflow-draft.svg';
+import researchToDesign from '../../../assets/redesign/enterprise-compliance/enterprise-research-to-design-refined.svg';
+import complianceReviews from '../../../assets/redesign/enterprise-compliance/enterprise-workspace-explorations.svg';
+import familiarInbox from '../../../assets/redesign/enterprise-compliance/enterprise-familiar-inbox.svg';
+import reportContext from '../../../assets/redesign/enterprise-compliance/enterprise-report-context.svg';
+import enterprisefragmentedworkflow from '../../../assets/redesign/enterprise-compliance/enterprise-fragmented-workflow-detail.svg?raw';
+import enterprisefragmentedworkflowPng from '../../../assets/redesign/enterprise-compliance/enterprise-fragmented-workflow-detail.svg';
+import enterprisesharedfocusedqueuesv from '../../../assets/redesign/enterprise-compliance/enterprise-shared-focused-queues-detail.svg?raw';
+import enterprisesharedfocusedqueuesvPng from '../../../assets/redesign/enterprise-compliance/enterprise-shared-focused-queues-detail.svg';
+import EditorialSection from '../../../components/portfolio/EditorialSection.astro';
+import ContextMetadata from '../../../components/portfolio/ContextMetadata.astro';
+import CaseStudyResults from '../../../components/portfolio/CaseStudyResults.astro';
+import { caseDetails } from '../../../lib/projects';
+import ResultsHighlights from '../../../components/portfolio/ResultsHighlights.astro';
 
-> _This case study reflects work completed in a consultancy environment. Client names, internal terminology, and visual artifacts have been removed or generalized due to confidentiality agreements. Because this platform was internal to the organization, original UI screens and workflow diagrams are not included. The structural challenges, leadership decisions, and measurable outcomes are accurately represented._
+<EditorialSection number="01" label="Context" id="context">
 
-## Overview
+> This work was completed in a consultancy environment. Client names, internal terminology, and original visual artifacts have been removed or generalized due to confidentiality agreements. The illustrations in this case study explain design concepts rather than reproduce the original application.
 
 A transportation company managed compliance reports through separate email queues, existing portals, and several internal systems. Processing a report meant gathering information, checking records, communicating with the submitter, and updating its status across different tools.
 
 We designed a web application that brought this work into a shared workspace. The goal was to help compliance staff receive, review, and manage reports without repeatedly switching applications.
 
-## My role
+<ContextMetadata groups={caseDetails['enterprise-systems'].metadataGroups || []} />
 
 I led product design and design strategy, working with the product manager, client stakeholders, and the design team to define the experience.
 
 My responsibilities included guiding research, developing the interaction concept, and coordinating the design work. I also worked with engineering to understand how the application could connect to existing systems while preserving email as a submission and communication channel.
 
-## The challenge
+</EditorialSection>
+
+<EditorialSection number="02" label="Challenge" id="challenge">
+
+### The person was the connection
 
 Compliance staff regularly moved between four or five applications to process reports. In one observed workflow, a single report required more than twenty separate actions.
+
+<div class="editorial-evidence editorial-evidence-reading-width">
+<ApprovedDiagram showCaption={false} svg={enterprisefragmentedworkflow} preview={enterprisefragmentedworkflowPng} alt="Separate intake channels, systems and email fragment the report-processing workflow." caption="The original workflow required staff to move among separate compliance portals, systems, and email. Conceptual illustration." />
+</div>
 
 Different report types were handled by specialized teams through separate queues. Staff had to understand each system, find the relevant information, and keep track of the report as they moved between tools.
 
 Leadership wanted a shared view of compliance work and better coordination across teams. Staff needed that broader visibility without losing the familiar ways they organized their day.
 
-<LightboxImage
-src={enterprise1} fullSrc={enterprise1Full}
-alt="Diagram illustrating fragmented regulatory intake channels converging into a centralized triage system."
-caption="Abstracted systems diagram showing the transition from siloed intake channels to a unified triage model."
-/>
 
-## Approach
+
+
+
+
+### Approach
 
 We conducted onsite research with the people processing reports and spoke with leadership about the business goals behind the new platform.
 
@@ -73,13 +88,19 @@ We examined how reports arrived, what information staff needed to review them, a
 
 One finding became central to the design: people were comfortable working from an inbox. The difficulty came from everything they had to do outside it.
 
-<LightboxImage
-  src={researchToDesign}
-  alt="Three research findings paired with design responses: familiar email workflows informed an inbox-style workspace, work across multiple tools informed information beside the report, and shared visibility with individual focus informed one queue with focused views."
-  caption="Research findings shaped the inbox-style workspace, information shown alongside reports, and focused views within a shared queue."
-/>
 
-## The work
+
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={researchToDesign} fullSrc={researchToDesign} alt="From research to design: familiar email workflows led to an inbox-style workspace; work across multiple tools led to information alongside the report; shared visibility and individual focus led to one queue with focused views." />
+</div>
+
+</EditorialSection>
+
+<EditorialSection number="03" label="The work" id="work">
+
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={complianceReviews} fullSrc={complianceReviews} alt="Three compliance review layouts: a review list, a status board, and a detailed retention-policy workspace with navigation and an inspector." />
+</div>
 
 ### Building around a familiar inbox
 
@@ -87,33 +108,38 @@ I proposed an inbox-style workspace where incoming reports could be reviewed and
 
 This gave staff a familiar starting point: see what had arrived, identify what needed attention, and open a report to begin working on it.
 
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={familiarInbox} fullSrc={familiarInbox} alt="An inbox-style compliance workspace for reviewing incoming reports and opening a selected report." />
+</div>
+
 The concept retained a recognizable interaction model while bringing more of the work into the application.
 
-<LightboxImage
-src={enterprise2} fullSrc={enterprise2Full}
-alt="Conceptual interface diagram representing a centralized compliance intake and triage platform."
-caption="Simplified representation of a unified intake interface, designed to reduce cross-system switching and cognitive load for processors."
-/>
+
 
 ### Bringing information into the report
 
 Processing a report required information held in several existing systems.
 
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={reportContext} fullSrc={reportContext} alt="A compliance report workspace displaying report information alongside context from existing systems." />
+</div>
+
 We designed the workspace to surface relevant records alongside the report, rather than requiring staff to retrieve them separately. Attachments, submission details, and communication could be accessed in the same working context.
 
 The aim was to reduce the amount of information people had to carry between applications.
 
-<LightboxImage
-  src={reportWorkflow}
-  alt="Conceptual workflow comparison: staff switch between an intake channel, other systems, and email before returning to update a report. The proposed workspace keeps relevant records, attachments, submission details, and communication alongside the report."
-  caption="The proposed workspace brings supporting information and communication alongside the report, reducing the need to carry context between applications."
-/>
+
 
 ### Supporting shared and focused views
 
 A central queue gave teams a common view of incoming work, but people still needed ways to focus on particular report types and responsibilities.
 
 We included filtering and configurable queues so staff could organize their work within the shared system. This supported the goal of broader visibility while preserving useful distinctions between compliance activities.
+
+
+<div class="editorial-evidence editorial-evidence-reading-width">
+<ApprovedDiagram showCaption={false} svg={enterprisesharedfocusedqueuesv} preview={enterprisesharedfocusedqueuesvPng} alt="A shared queue and filtered views support shared visibility and individual focus." caption="A shared queue provides broader visibility with focused views for individual responsibilities. Conceptual illustration." />
+</div>
 
 ### Keeping communication with the work
 
@@ -123,10 +149,16 @@ We worked through how email submissions and related communication could connect 
 
 The proposed experience also supported collaboration when another team member’s input was needed.
 
-## Results
+</EditorialSection>
+
+<CaseStudyResults>
 
 The application entered beta with positive initial feedback.
+
+<ResultsHighlights groups={caseDetails['enterprise-systems'].resultGroups || []} note={caseDetails['enterprise-systems'].impactNote} />
 
 Early testing showed an **18% reduction in compliance ticket completion time**. The shared workspace brought report information and communication together, reducing the need to move between separate tools.
 
 These were early results rather than a long-term measure of performance. They provided an encouraging indication that the inbox-based approach could make the workflow easier to manage.
+
+</CaseStudyResults>

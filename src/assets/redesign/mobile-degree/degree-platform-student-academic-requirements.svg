@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 535" font-family="Geist, Arial, sans-serif" fill="#242424">
+<text x="24" y="24" font-size="11" fill="#C74330" font-weight="700">STUDENT EXPERIENCE</text>
+<rect x="63" y="102" width="3" height="24" rx="1" fill="#242424"/>
+<rect x="215" y="115" width="3" height="32" rx="1" fill="#242424"/>
+<rect x="65" y="44" width="150" height="310" rx="23" fill="#242424"/>
+<rect x="70" y="49" width="140" height="300" rx="19" fill="#F3F2ED"/>
+<rect x="117" y="56" width="46" height="11" rx="5" fill="#242424"/>
+<text x="81" y="65" font-size="8" fill="#242424" font-weight="600">9:41</text>
+<rect x="191" y="59" width="10" height="6" rx="1" fill="#242424"/>
+<text x="80" y="89" font-size="9" fill="#C74330" font-weight="400">‹ Program</text>
+<text x="80" y="116" font-size="16" fill="#242424" font-weight="700">Coursework</text>
+<text x="80" y="131" font-size="9" fill="#242424" font-weight="400">Current course</text>
+<rect x="80" y="143" width="120" height="66" rx="0" fill="#D5D4CE"/>
+<circle cx="140" cy="176" r="13" fill="#242424"/><path d="M137 169 l10 7 -10 7 Z" fill="#F3F2ED"/>
+<rect x="80" y="205" width="48" height="3" rx="0" fill="#C74330"/>
+<path d="M80 221 L200 221" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<text x="87" y="238" font-size="12" fill="#C74330" font-weight="400">•</text>
+<text x="99" y="238" font-size="10" fill="#242424" font-weight="400">Lesson 01</text>
+<text x="193" y="238" font-size="12" fill="#242424" font-weight="400">›</text>
+<path d="M80 249 L200 249" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<text x="87" y="266" font-size="12" fill="#A5A49E" font-weight="400">•</text>
+<text x="99" y="266" font-size="10" fill="#242424" font-weight="400">Lesson 02</text>
+<text x="193" y="266" font-size="12" fill="#242424" font-weight="400">›</text>
+<path d="M80 277 L200 277" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<text x="87" y="294" font-size="12" fill="#A5A49E" font-weight="400">•</text>
+<text x="99" y="294" font-size="10" fill="#242424" font-weight="400">Lesson 03</text>
+<text x="193" y="294" font-size="12" fill="#242424" font-weight="400">›</text>
+<path d="M75 322 L205 322" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<rect x="93" y="329" width="9" height="8" rx="1" fill="none" stroke="#C74330"/>
+<rect x="136" y="329" width="9" height="8" rx="1" fill="none" stroke="#656560"/>
+<rect x="179" y="329" width="9" height="8" rx="1" fill="none" stroke="#656560"/>
+<rect x="114" y="343" width="52" height="3" rx="1.5" fill="#242424"/>
+<path d="M140 354 L140 410" stroke="#C74330" stroke-dasharray="4 4" fill="none"/>
+<rect x="303" y="102" width="3" height="24" rx="1" fill="#242424"/>
+<rect x="455" y="115" width="3" height="32" rx="1" fill="#242424"/>
+<rect x="305" y="44" width="150" height="310" rx="23" fill="#242424"/>
+<rect x="310" y="49" width="140" height="300" rx="19" fill="#F3F2ED"/>
+<rect x="357" y="56" width="46" height="11" rx="5" fill="#242424"/>
+<text x="321" y="65" font-size="8" fill="#242424" font-weight="600">9:41</text>
+<rect x="431" y="59" width="10" height="6" rx="1" fill="#242424"/>
+<text x="320" y="89" font-size="9" fill="#C74330" font-weight="400">‹ Program</text>
+<text x="320" y="116" font-size="16" fill="#242424" font-weight="700">Assessment</text>
+<text x="320" y="132" font-size="9" fill="#242424" font-weight="400">Question 01</text>
+<rect x="320" y="142" width="120" height="4" rx="0" fill="#D5D4CE"/>
+<rect x="320" y="142" width="30" height="4" rx="0" fill="#C74330"/>
+<rect x="320" y="160" width="110" height="4" rx="0" fill="#A5A49E"/>
+<rect x="320" y="169" width="100" height="4" rx="0" fill="#A5A49E"/>
+<rect x="320" y="178" width="76" height="4" rx="0" fill="#A5A49E"/>
+<rect x="320" y="194" width="120" height="23" rx="3" fill="#E4E3DE"/>
+<circle cx="332" cy="205" r="4" fill="none" stroke="#656560"/>
+<rect x="344" y="203" width="65" height="4" rx="0" fill="#A5A49E"/>
+<rect x="320" y="223" width="120" height="23" rx="3" fill="#EBD6CF"/>
+<circle cx="332" cy="234" r="4" fill="#C74330" stroke="#656560"/>
+<rect x="344" y="232" width="70" height="4" rx="0" fill="#A5A49E"/>
+<rect x="320" y="252" width="120" height="23" rx="3" fill="#E4E3DE"/>
+<circle cx="332" cy="263" r="4" fill="none" stroke="#656560"/>
+<rect x="344" y="261" width="75" height="4" rx="0" fill="#A5A49E"/>
+<rect x="320" y="288" width="120" height="24" rx="4" fill="#C74330"/>
+<text x="362" y="303" font-size="10" fill="white" font-weight="600">Submit</text>
+<path d="M315 322 L445 322" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<rect x="333" y="329" width="9" height="8" rx="1" fill="none" stroke="#656560"/>
+<rect x="376" y="329" width="9" height="8" rx="1" fill="none" stroke="#C74330"/>
+<rect x="419" y="329" width="9" height="8" rx="1" fill="none" stroke="#656560"/>
+<rect x="354" y="343" width="52" height="3" rx="1.5" fill="#242424"/>
+<path d="M380 354 L380 410" stroke="#C74330" stroke-dasharray="4 4" fill="none"/>
+<rect x="543" y="102" width="3" height="24" rx="1" fill="#242424"/>
+<rect x="695" y="115" width="3" height="32" rx="1" fill="#242424"/>
+<rect x="545" y="44" width="150" height="310" rx="23" fill="#242424"/>
+<rect x="550" y="49" width="140" height="300" rx="19" fill="#F3F2ED"/>
+<rect x="597" y="56" width="46" height="11" rx="5" fill="#242424"/>
+<text x="561" y="65" font-size="8" fill="#242424" font-weight="600">9:41</text>
+<rect x="671" y="59" width="10" height="6" rx="1" fill="#242424"/>
+<text x="560" y="89" font-size="9" fill="#C74330" font-weight="400">‹ Program</text>
+<text x="560" y="116" font-size="16" fill="#242424" font-weight="700">Progress</text>
+<text x="560" y="132" font-size="9" fill="#242424" font-weight="400">Degree program</text>
+<circle cx="620" cy="182" r="34" fill="none" stroke="#D5D4CE" stroke-width="7"/><circle cx="620" cy="182" r="34" fill="none" stroke="#C74330" stroke-width="7" stroke-dasharray="132 214" transform="rotate(-90 620 182)"/>
+<text x="601" y="180" font-size="11" fill="#242424" font-weight="700">Course</text>
+<text x="600" y="193" font-size="9" fill="#242424" font-weight="400">progress</text>
+<path d="M560 230 L680 230" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<text x="560" y="247" font-size="10" fill="#242424" font-weight="400">Completed</text>
+<text x="670" y="247" font-size="12" fill="#C74330" font-weight="400">•</text>
+<path d="M560 258 L680 258" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<text x="560" y="275" font-size="10" fill="#242424" font-weight="400">In progress</text>
+<text x="670" y="275" font-size="12" fill="#A5A49E" font-weight="400">•</text>
+<path d="M560 286 L680 286" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<text x="560" y="303" font-size="10" fill="#242424" font-weight="400">Up next</text>
+<text x="670" y="303" font-size="12" fill="#A5A49E" font-weight="400">•</text>
+<path d="M555 322 L685 322" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<rect x="573" y="329" width="9" height="8" rx="1" fill="none" stroke="#656560"/>
+<rect x="616" y="329" width="9" height="8" rx="1" fill="none" stroke="#656560"/>
+<rect x="659" y="329" width="9" height="8" rx="1" fill="none" stroke="#C74330"/>
+<rect x="594" y="343" width="52" height="3" rx="1.5" fill="#242424"/>
+<path d="M620 354 L620 410" stroke="#C74330" stroke-dasharray="4 4" fill="none"/>
+<path d="M215 199 L305 199" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<circle cx="260" cy="199" r="4" fill="#C74330"/>
+<path d="M455 199 L545 199" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<circle cx="500" cy="199" r="4" fill="#C74330"/>
+<path d="M24 382 L736 382" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<rect x="24" y="410" width="712" height="108" rx="0" fill="#E4E3DE"/>
+<text x="40" y="431" font-size="10" fill="#242424" font-weight="700">ACADEMIC REQUIREMENTS</text>
+<text x="40" y="460" font-size="19" fill="#242424" font-weight="700">Curriculum</text>
+<text x="40" y="481" font-size="12" fill="#242424" font-weight="400">Content production</text>
+<text x="40" y="498" font-size="12" fill="#242424" font-weight="400">Program scope</text>
+<text x="280" y="460" font-size="19" fill="#242424" font-weight="700">Evaluation</text>
+<text x="280" y="481" font-size="12" fill="#242424" font-weight="400">Assessment types</text>
+<text x="280" y="498" font-size="12" fill="#242424" font-weight="400">Grading rules</text>
+<text x="520" y="460" font-size="19" fill="#242424" font-weight="700">Progression</text>
+<text x="520" y="481" font-size="12" fill="#242424" font-weight="400">Academic progress</text>
+<text x="520" y="498" font-size="12" fill="#242424" font-weight="400">Content availability</text>
+<path d="M264 444 L264 502" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+<path d="M504 444 L504 502" stroke="#B9B8B1" stroke-dasharray="" fill="none"/>
+</svg>

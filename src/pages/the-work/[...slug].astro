@@ -1,7 +1,13 @@
 ---
 import { getEntry } from 'astro:content';
-import Layout from '../../layouts/Layout.astro';
-import PostPageLayout from '../../layouts/PostPageLayout.astro';
+import CaseStudyLayout from '../../layouts/CaseStudyLayout.astro';
+import OmniFocus3Hero from '../../components/portfolio/OmniFocus3Hero.astro';
+import ThreePaneHero from '../../components/portfolio/heroes/omnifocus-ipad-three-pane.astro';
+import GraffleHero from '../../components/portfolio/heroes/omnigraffle-7.astro';
+import NavigationHero from '../../components/portfolio/heroes/indoor-nav.astro';
+import EnterpriseHero from '../../components/portfolio/heroes/enterprise-systems.astro';
+import DegreeHero from '../../components/portfolio/heroes/mobile-degree.astro';
+import { projects, caseDetails } from '../../lib/projects';
 
 const { slug } = Astro.params;
 
@@ -9,28 +15,47 @@ if (!slug) {
   throw new Error('Slug is required');
 }
 
+// Creative collection URLs no longer add an intermediary level before individual works.
+const creativeRedirects: Record<string, string> = {
+  'sound/of-&-ss-1': '/creative/work/organic-forms-sonic-shapes-vol-1',
+  'sound/of--ss-1': '/creative/work/organic-forms-sonic-shapes-vol-1',
+  'sound/of-&-ss-2': '/creative/work/organic-forms-sonic-shapes-vol-2',
+  'sound/of--ss-2': '/creative/work/organic-forms-sonic-shapes-vol-2',
+  'sound/the-omni-show': '/creative/work/the-omni-show',
+  'photo/hong-kong': '/creative?category=photography',
+  'photo/abstract': '/creative?category=photography',
+  'photo/street': '/creative?category=photography',
+  'visual/advertising': '/creative?category=graphic-design',
+  'visual/letterhead': '/creative/work/omni-letterhead',
+  'visual/logos-graphics': '/creative?category=graphic-design',
+  'visual/packaging': '/creative?category=graphic-design',
+  'visual/t-shirts': '/creative?category=graphic-design',
+  'visual/posters': '/creative?category=graphic-design',
+  'visual/album-art': '/creative?category=graphic-design',
+  'visual/video-motion': '/creative?category=motion',
+};
+if (Object.prototype.hasOwnProperty.call(creativeRedirects, slug)) return Astro.redirect(creativeRedirects[slug], 301);
+
+const project = projects.find(item => `ux/${item.slug}` === slug);
+const details = project && caseDetails[project.slug];
+if (!project || !details) return Astro.rewrite('/404');
+
 const entry = await getEntry('portfolio', slug);
-
-if (!entry) {
-  return Astro.redirect('/404');
-}
-
+if (!entry) return Astro.rewrite('/404');
 const { Content } = await entry.render();
+const heroes: Record<string, typeof OmniFocus3Hero> = {
+  'omnifocus-3': OmniFocus3Hero,
+  'omnifocus-ipad-three-pane': ThreePaneHero,
+  'omnigraffle-7': GraffleHero,
+  'indoor-nav': NavigationHero,
+  'enterprise-systems': EnterpriseHero,
+  'mobile-degree': DegreeHero,
+};
+const Hero = project && heroes[project.slug];
 
-const currentDiscipline =
-  entry.data.disciplines?.includes('ux')
-    ? 'ux'
-    : entry.data.disciplines?.includes('visual')
-    ? 'visual'
-    : entry.data.disciplines?.includes('photo')
-    ? 'photo'
-    : entry.data.disciplines?.includes('sound')
-    ? 'sound'
-    : undefined;
 ---
 
-<Layout title={entry.data.title} description={entry.data.summary} currentDiscipline={currentDiscipline}>
-  <PostPageLayout title={entry.data.title}>
-    <Content slot="content" />
-  </PostPageLayout>
-</Layout>
+<CaseStudyLayout project={project} {...details}>
+  {Hero && <Hero slot="hero" />}
+  <Content />
+</CaseStudyLayout>

@@ -1,10 +1,7 @@
 ---
 title: "About Me"
+intro: I’m a multidisciplinary designer and creative practitioner with over 15 years of experience in UX, product design, and visual storytelling.
 ---
-# Hello!
-
-I’m a multidisciplinary designer and creative practitioner with over 15 years of experience in UX, product design, and visual storytelling.
-
 My work sits at the intersection of product, systems, and creative exploration. This site brings together UX case studies alongside visual, motion, photographic, and sound-based work—showing how these practices continuously inform one another rather than existing in isolation.
 
 ## Product & UX Practice

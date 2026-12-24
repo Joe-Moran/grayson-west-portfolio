@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Keeping editing connected to the map</title>
+  <desc id="desc">Before: start on the map, leave the mapping workspace to make an edit, then return to the map. Proposed: select an element on the map and edit in an adjacent inspector while the map remains visible.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="m1 1 7 4-7 4" fill="none" stroke="#f7c163" stroke-width="2"/></marker></defs>
+  <rect width="1440" height="960" rx="24" fill="#281f2c"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="100" fill="#f7c163" font-size="42" font-weight="700">Keeping editing connected to the map</text>
+    <text x="72" y="148" fill="#d6d9e0" font-size="25">An illustrative comparison of the editing approach</text>
+    <rect x="72" y="202" width="1296" height="298" rx="20" fill="#302631" stroke="#a95248" stroke-width="2"/>
+    <text x="108" y="251" fill="#e8b3aa" font-size="22" font-weight="700" letter-spacing="2">BEFORE / SOME EDITING TASKS</text>
+    <g fill="#4d444e" stroke="#887b8a" stroke-width="1.5">
+      <rect x="108" y="286" width="360" height="116" rx="14"/>
+      <rect x="540" y="286" width="360" height="116" rx="14"/>
+      <rect x="972" y="286" width="360" height="116" rx="14"/>
+    </g>
+    <g fill="none" stroke="#f7c163" stroke-width="2.5" marker-end="url(#arrow)"><path d="M480 344h48"/><path d="M912 344h48"/></g>
+    <g fill="#fff" font-size="28" font-weight="700" text-anchor="middle">
+      <text x="288" y="354">Start on the map</text>
+      <text x="720" y="334">Leave the workspace</text>
+      <text x="720" y="372">to make an edit</text>
+      <text x="1152" y="354">Return to the map</text>
+    </g>
+    <text x="108" y="454" fill="#d6d9e0" font-size="24">Editing and viewing the surrounding map happened in separate places.</text>
+    <rect x="72" y="548" width="1296" height="340" rx="20" fill="#352c3a" stroke="#746778" stroke-width="2"/>
+    <text x="108" y="597" fill="#f7c163" font-size="22" font-weight="700" letter-spacing="2">PROPOSED / EDIT ALONGSIDE THE MAP</text>
+    <rect x="108" y="632" width="560" height="150" rx="14" fill="#4d444e" stroke="#f7c163" stroke-width="2"/>
+    <rect x="740" y="632" width="592" height="150" rx="14" fill="#4d444e" stroke="#f7c163" stroke-width="2"/>
+    <path d="M680 707h48" fill="none" stroke="#f7c163" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <g text-anchor="middle">
+      <text x="388" y="688" fill="#fff" font-size="29" font-weight="700">Select on the map</text>
+      <text x="388" y="735" fill="#d6d9e0" font-size="24">Keep the surrounding layout visible</text>
+      <text x="1036" y="688" fill="#fff" font-size="29" font-weight="700">Edit in an adjacent inspector</text>
+      <text x="1036" y="735" fill="#d6d9e0" font-size="24">Show controls for the selected element</text>
+    </g>
+    <text x="108" y="842" fill="#d6d9e0" font-size="24">Design intent: bring the map and relevant editing information into one workspace.</text>
+  </g>
+</svg>

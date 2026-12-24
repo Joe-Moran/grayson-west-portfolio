@@ -29,31 +29,37 @@ disciplines:
 order: 3
 ---
 
+import ApprovedDiagram from '../../../components/portfolio/ApprovedDiagram.astro';
+import MobileDegreeResults from '../../../components/portfolio/MobileDegreeResults.astro';
 import LightboxImage from '../../../components/LightboxImage.astro';
-import firstReleaseScope from '../../../assets/content/ux/mobile-app/first-release-scope.svg';
-import studentLearningJourney from '../../../assets/content/ux/mobile-app/student-learning-journey.svg';
+import studentAcademicRequirements from '../../../assets/redesign/mobile-degree/degree-platform-student-academic-requirements.svg';
+import degreeacademicarchitecture from '../../../assets/redesign/mobile-degree/degree-academic-architecture-detail.svg?raw';
+import degreeacademicarchitecturePng from '../../../assets/redesign/mobile-degree/degree-academic-architecture-detail.svg';
+import degreeassessmentlogicv from '../../../assets/redesign/mobile-degree/degree-assessment-logic-detail.svg?raw';
+import degreeassessmentlogicvPng from '../../../assets/redesign/mobile-degree/degree-assessment-logic-detail.svg';
+import degreefirstreleasescope from '../../../assets/redesign/mobile-degree/degree-first-release-scope-detail.svg?raw';
+import degreefirstreleasescopePng from '../../../assets/redesign/mobile-degree/degree-first-release-scope-detail.svg';
+import EditorialSection from '../../../components/portfolio/EditorialSection.astro';
+import ContextMetadata from '../../../components/portfolio/ContextMetadata.astro';
+import { caseDetails } from '../../../lib/projects';
 
-import mobileApp1 from '../../../assets/content/ux/mobile-app/optimized/mobileapp1-preview.webp';
-import mobileApp1Full from '../../../assets/content/ux/mobile-app/optimized/mobileapp1-large.webp';
-import mobileApp2 from '../../../assets/content/ux/mobile-app/optimized/mobileapp2-preview.webp';
-import mobileApp2Full from '../../../assets/content/ux/mobile-app/optimized/mobileapp2-large.webp';
+<EditorialSection number="01" label="Context" id="context">
 
-
-> _This case study reflects work completed in a consultancy environment. Client names, internal terminology, and visual artifacts have been removed or generalized due to confidentiality agreements. Because this platform was internal to the organization, original UI screens and workflow diagrams are not included. The structural challenges, leadership decisions, and measurable outcomes are accurately represented._
-
-## Overview
+> This work was completed in a consultancy environment. Client names, internal terminology, and original visual artifacts have been removed or generalized due to confidentiality agreements. The illustrations in this case study explain design concepts rather than reproduce the original application.
 
 This mobile-first education platform was designed for working adults pursuing an accredited bachelor’s degree. It brought course content, assessments, grades, and progress tracking into an experience students could use primarily on their phones.
 
 The challenge was making that experience approachable while supporting the academic requirements behind it. Students needed clear paths through their coursework, and faculty needed assessment and grading behavior that reflected the program’s standards.
 
-## My role
+<ContextMetadata groups={caseDetails['mobile-degree'].metadataGroups || []} />
 
 I led product design, defining the interaction model and developing the mobile learning and assessment flows.
 
 My work moved from an early proof of concept into more detailed interaction design as academic requirements became clearer. I mapped assessment behavior, worked through grading and progression rules, and refined the interface using established mobile conventions.
 
-## The challenge
+</EditorialSection>
+
+<EditorialSection number="02" label="Challenge" id="challenge">
 
 The institution’s president supported the mobile-first vision. Faculty and operational stakeholders had questions about whether the format could preserve academic rigor and meet accreditation requirements.
 
@@ -61,7 +67,11 @@ Those questions affected the product’s behavior. Different assessment types re
 
 The first release also had to fit a limited timeline. Producing enough content for multiple degree programs was a substantial operational task, so decisions about product scope and program breadth needed to account for that workload.
 
-## Approach
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage src={studentAcademicRequirements} fullSrc={studentAcademicRequirements} alt="The relationship between the student learning experience and the academic requirements of a degree platform." />
+</div>
+
+### Approach
 
 We began with a streamlined path from the home screen into program content. This proof of concept helped demonstrate how the learning experience could work on mobile.
 
@@ -69,25 +79,22 @@ As the project progressed, assessment and grading requirements revealed complexi
 
 I focused on mapping the interactions before refining their appearance. This gave us a way to examine how academic rules would affect the student experience and identify questions early.
 
-<LightboxImage
-  src={studentLearningJourney}
-  alt="Illustrative student journey: access course content, complete an assessment, review results, understand progress, and continue to the next activity."
-  caption="Illustrative student journey connecting course content, assessment, results, and progress to the next activity."
-/>
+</EditorialSection>
 
-## The work
+<EditorialSection number="03" label="The work" id="work">
 
-### Connecting content, assessments, and progress
+### Structure behind the experience.
 
 The experience needed to support a sequence of related activities: accessing course material, completing assessments, reviewing results, and understanding progress.
 
 I worked through these as connected flows. The goal was to make each step understandable and help students recognize what they had completed and what came next.
 
-<LightboxImage
-src={mobileApp1} fullSrc={mobileApp1Full}
-alt="Structured academic hierarchy diagram showing Degree, Series (Core Questions), Season (Course), Episode (Week), Parts, and linked assessment and progress tracking components aligned to accredited progression."
-caption="Program Architecture Model: High-level academic structure aligning degree requirements, course sequencing, and mobile interaction flows."
-/>
+
+
+
+<div class="editorial-evidence editorial-evidence-reading-width">
+<ApprovedDiagram showCaption={false} svg={degreeacademicarchitecture} preview={degreeacademicarchitecturePng} alt="Academic structure connects degree requirements with learning content, assessments and progression." caption="Simplified academic structure connecting program requirements, learning content, assessment and progress. Conceptual illustration." />
+</div>
 
 ### Designing around different assessment rules
 
@@ -97,11 +104,12 @@ I developed rough interaction models for each type before moving into visual ref
 
 Working through the behavior first kept the design grounded in the academic requirements.
 
-<LightboxImage
-src={mobileApp2} fullSrc={mobileApp2Full}
-alt="Assessment flow diagram illustrating video content, practice quizzes, graded assessments, competency mapping, progress tracking, and versioning logic designed to satisfy accreditation requirements on mobile."
-caption="Assessment Flow Model: Structural interaction map showing how grading logic, competency mapping, and progress tracking connect within a mobile-first academic experience."
-/>
+
+
+
+<div class="editorial-evidence editorial-evidence-reading-width">
+<ApprovedDiagram showCaption={false} svg={degreeassessmentlogicv} preview={degreeassessmentlogicvPng} alt="Illustrative assessment flows with different evaluation and progression rules." caption="Illustrative assessment flows demonstrate how different evaluation rules influence grading and progression. Examples explain a concept, not confidential client requirements." />
+</div>
 
 ### Using familiar mobile interactions
 
@@ -115,16 +123,13 @@ An in-app community feature was considered during development. Delivering it wel
 
 We deferred it and focused the release on content delivery, assessments, and progress tracking. This kept attention on the core experience students needed to participate in the program.
 
-<LightboxImage
-  src={firstReleaseScope}
-  alt="First-release scope: one degree program on iOS with content, assessments, and progress tracking. Additional degree programs, Android, and in-app community were deferred."
-  caption="Illustrative scope summary: one degree program and an iOS-first release, with broader program coverage, Android, and community deferred."
-/>
 
-## Results
 
-The platform entered private beta shortly after my involvement concluded.
 
-Early student feedback highlighted navigation clarity and ease of use across different levels of technical comfort. Feedback also identified opportunities to improve font sizing, video progress indicators, offline access, and explanations of locked content.
+<div class="editorial-evidence editorial-evidence-reading-width">
+<ApprovedDiagram showCaption={false} svg={degreefirstreleasescope} preview={degreefirstreleasescopePng} alt="First-release scope groups core learning features and deferred programs, platforms and community." caption="One degree program on iOS, with course content, assessment, grading and progress tracking; other programs, Android and in-app community deferred." />
+</div>
 
-These findings provided direction for further refinement. My involvement ended before broader launch outcomes were available.
+</EditorialSection>
+
+<MobileDegreeResults />
