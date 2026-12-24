@@ -34,42 +34,35 @@ import ScreenshotImage from '../../../components/ScreenshotImage.astro';
 import CaseStudyVideo from '../../../components/CaseStudyVideo.astro';
 import omniGraffleIpad from '../../../assets/content/ux/omnigraffle/optimized/omnigraffle-ipad-preview.webp';
 import omniGraffleIpadFull from '../../../assets/content/ux/omnigraffle/optimized/omnigraffle-ipad-large.webp';
-import keyboardShortcuts from '../../../assets/content/ux/omnigraffle/optimized/keyboard-shortcuts-preview.webp';
-import keyboardShortcutsFull from '../../../assets/content/ux/omnigraffle/optimized/keyboard-shortcuts-large.webp';
+import keyboardShortcuts from '../../../assets/content/ux/omnigraffle/optimized/editorial/keyboard-shortcuts-window-preview.webp';
+import keyboardShortcutsFull from '../../../assets/content/ux/omnigraffle/optimized/editorial/keyboard-shortcuts-window-large.webp';
 import fontOutlines from '../../../assets/content/ux/omnigraffle/optimized/font-outlines-preview.webp';
 import fontOutlinesFull from '../../../assets/content/ux/omnigraffle/optimized/font-outlines-large.webp';
-import bezierEditing from '../../../assets/content/ux/omnigraffle/optimized/bezier-editing-preview.webp';
-import bezierEditingFull from '../../../assets/content/ux/omnigraffle/optimized/bezier-editing-large.webp';
-import artboardLayerInterface from '../../../assets/content/ux/omnigraffle/optimized/artboard-layer-interface-preview.webp';
-import artboardLayerInterfaceFull from '../../../assets/content/ux/omnigraffle/optimized/artboard-layer-interface-large.webp';
+import bezierEditing from '../../../assets/content/ux/omnigraffle/optimized/editorial/bezier-editing-window-preview.webp';
+import bezierEditingFull from '../../../assets/content/ux/omnigraffle/optimized/editorial/bezier-editing-window-large.webp';
+import artboardLayerInterface from '../../../assets/content/ux/omnigraffle/omnigraffle-artboard-layer.svg';
+import omniGraffle2 from '../../../assets/content/ux/omnigraffle/optimized/editorial/omnigraffle-2-window-preview.webp';
+import omniGraffle2Full from '../../../assets/content/ux/omnigraffle/optimized/editorial/omnigraffle-2-window-large.webp';
+import omniGraffleOnboard from '../../../assets/content/ux/omnigraffle/optimized/editorial/omnigraffle-onboard-window-preview.webp';
+import omniGraffleOnboardFull from '../../../assets/content/ux/omnigraffle/optimized/editorial/omnigraffle-onboard-window-large.webp';
+import artBoardLayers from '../../../assets/content/ux/omnigraffle/omnigraffle-artboard-behavior.svg';
+import EditorialSection from '../../../components/portfolio/EditorialSection.astro';
+import ContextMetadata from '../../../components/portfolio/ContextMetadata.astro';
+import CaseStudyResults from '../../../components/portfolio/CaseStudyResults.astro';
+import { caseDetails } from '../../../lib/projects';
+import ResultsHighlights from '../../../components/portfolio/ResultsHighlights.astro';
 
-import omniGraffle1 from '../../../assets/content/ux/omnigraffle/optimized/omnigraffle-1-preview.webp';
-import omniGraffle1Full from '../../../assets/content/ux/omnigraffle/optimized/omnigraffle-1-large.webp';
-import omniGraffle2 from '../../../assets/content/ux/omnigraffle/optimized/omnigraffle-2-preview.webp';
-import omniGraffle2Full from '../../../assets/content/ux/omnigraffle/optimized/omnigraffle-2-large.webp';
-import omniGraffleOnboard from '../../../assets/content/ux/omnigraffle/optimized/omnigraffle-onboard-preview.webp';
-import omniGraffleOnboardFull from '../../../assets/content/ux/omnigraffle/optimized/omnigraffle-onboard-large.webp';
-import artBoardLayers from '../../../assets/content/ux/omnigraffle/optimized/artboard-layers-preview.webp';
-import artBoardLayersFull from '../../../assets/content/ux/omnigraffle/optimized/artboard-layers-large.webp';
-
-
-
-<LightboxImage
-    src={omniGraffle1} fullSrc={omniGraffle1Full}
-    alt="OmniGraffle interface displayed on a MacBook Pro showing a multi-level diagram with sidebar outline and inspector panels visible."
-    caption="OmniGraffle 7 canvas demonstrating complex hierarchical diagram construction with integrated outline navigation and live inspector controls."
-  />
-
-## Overview
+<EditorialSection number="01" label="Context" id="context">
 
 OmniGraffle is a diagramming and vector illustration application for macOS and iOS. Version 7 focused on making everyday work more efficient, with artboards, better editing tools, customizable shortcuts, and a new onboarding experience.
 
-<ScreenshotImage
+<div class="editorial-evidence editorial-evidence-reading-width">
+<LightboxImage
   src={omniGraffleIpad} fullSrc={omniGraffleIpadFull}
   caption="OmniGraffle on iPad, showing a connected topic diagram alongside the layer sidebar and object inspector."
-  background="gold"
   alt="OmniGraffle on iPad displaying a connected topic diagram, layer sidebar, and object inspector."
 />
+</div>
 
 It was a substantial update to The Omni Group’s best-selling application. We needed to give professional users more flexibility while preserving the familiarity of a tool they relied on.
 
@@ -77,6 +70,7 @@ It was a substantial update to The Omni Group’s best-selling application. We n
 
 
 
+<div class="editorial-evidence editorial-evidence-reading-width">
 <CaseStudyVideo
   src="/media/omnigraffle/workflow-demo.mp4"
   poster="/media/omnigraffle/workflow-demo-poster.jpg"
@@ -85,14 +79,17 @@ It was a substantial update to The Omni Group’s best-selling application. We n
   width={1920}
   height={1360}
 />
+</div>
 
-## My role
+<ContextMetadata groups={caseDetails['omnigraffle-7'].metadataGroups || []} />
 
 I led research and design for the release, managing a team of UX designers, UI designers, and researchers.
 
 I worked closely with the product manager, engineering, and QA to develop and refine the experience. I also partnered with marketing and support to prepare for the release, and with the CEO and product manager to finalize priorities.
 
-## The challenge
+</EditorialSection>
+
+<EditorialSection number="02" label="Challenge" id="challenge">
 
 Professional users were running into limitations in common workflows. Organizing and exporting multiple layouts was cumbersome without artboards. Editing vector points required unnecessary tool changes, and people wanted quicker access to frequently used commands.
 
@@ -100,7 +97,7 @@ Artboards presented the largest challenge. They needed to fit OmniGraffle’s ex
 
 We also needed to help new users get started. Download-to-trial conversion on the Mac App Store was lower than for direct downloads from Omni’s website, prompting us to revisit how we introduced the application.
 
-## Approach
+### Approach
 
 Our UX team interviewed users, tested existing workflows, and reviewed customer requests.
 
@@ -110,8 +107,9 @@ These findings helped us focus the release on document organization and editing 
 
 We explored solutions with engineering early, then shared proposed designs with QA, marketing, and support. Those discussions helped us identify technical constraints, testing needs, and potential points of confusion before implementation.
 
-## The work
+</EditorialSection>
 
+<EditorialSection number="03" label="The work" id="work">
 
 ### Making artboards work within OmniGraffle
 
@@ -119,12 +117,13 @@ Artboards would let people organize multiple layouts, define export areas, and m
 
 Some engineers questioned the need for them. They also had valid concerns about the changes required in OmniGraffle’s drawing model. I needed to explain the workflow more clearly and better understand the architecture myself.
 
-<ScreenshotImage
-  src={artboardLayerInterface} fullSrc={artboardLayerInterfaceFull}
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
+<LightboxImage
+  src={artboardLayerInterface} fullSrc={artboardLayerInterface}
   caption="OmniGraffle’s layer sidebar, showing an artboard as a layer type within the existing canvas and layer hierarchy."
-  background="gold"
   alt="OmniGraffle canvas and layer sidebar, with an Artboard Layer callout pointing to the artboard layer containing a rectangle below two circle shapes."
 />
+</div>
 
 I used poster board, sketches, and a large table to demonstrate how designers use artboards to contain and arrange their work. That gave us something concrete to discuss: what belonged together, what moved, and what an export should include.
 
@@ -132,19 +131,23 @@ Working with engineering, we developed an approach based on the application’s 
 
 This approach gave users more control over export areas within a layered document. They could create assets at multiple resolutions or organize layouts such as application screens without rebuilding their document around a separate system.
 
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-illustration">
 <LightboxImage
-    src={artBoardLayers} fullSrc={artBoardLayersFull}
+    src={artBoardLayers} fullSrc={artBoardLayers}
     alt="Diagram explaining how an artboard layer in OmniGraffle contains masks and controls the movement of layers above it, while layers below remain unaffected."
     caption="Conceptual model illustrating how artboards function as structural containers—isolating and controlling grouped layers without impacting the broader canvas hierarchy."
   />
+</div>
 
 The important design decision was to make artboards work through OmniGraffle’s existing structure. That required more explanation than a conventional artboard model, but it supported the flexibility of the application’s layered documents.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
 <LightboxImage
     src={omniGraffle2} fullSrc={omniGraffle2Full}
     alt="OmniGraffle workspace showing a production workflow diagram split between development and production phases, with color-coded process steps."
     caption="Large-scale process mapping in OmniGraffle, illustrating support for detailed, multi-phase workflows across structured development and production timelines."
   />
+</div>
 
 ### Removing interruptions from editing
 
@@ -158,12 +161,13 @@ Adding or removing vector points previously required switching tools. We introdu
 
 
 
-<ScreenshotImage
+<div class="editorial-evidence editorial-evidence-reading-width">
+<LightboxImage
   src={bezierEditing} fullSrc={bezierEditingFull}
   caption="OmniGraffle’s Bézier point editor, showing a selected vector shape with editable points and control handles for refining curves."
-  background="plum"
   alt="OmniGraffle showing a selected Bézier shape with editable vector points and a red control handle on the canvas, alongside the layer sidebar and object inspector."
 />
+</div>
 
 We also worked with developers to refine control-handle behavior. The existing click targets made it too easy to drag a point without revealing its handles. Improving that response made detailed editing more predictable.
 
@@ -173,12 +177,14 @@ We also worked with developers to refine control-handle behavior. The existing c
 
 These were two of the most requested capabilities from customers. People wanted to modify strokes and letterforms directly, without recreating them as vector shapes.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
 <ScreenshotImage
   src={fontOutlines} fullSrc={fontOutlinesFull}
   caption="OmniGraffle’s Convert Text to Shapes command, showing a letter transformed into an editable vector outline."
   background="rust"
   alt="OmniGraffle’s Edit menu with Convert Text to Shapes selected, showing a letter A converted from text into an editable vector outline."
 />
+</div>
 
 We added conversion commands to the Edit menu. The focus was on preserving the original appearance while producing a manageable set of editable vector points.
 
@@ -188,13 +194,13 @@ We added conversion commands to the Edit menu. The focus was on preserving the o
 
 We brought shortcut customization into OmniGraffle, where people could find and adjust shortcuts for both tools and menu commands.
 
-<ScreenshotImage
+<div class="editorial-evidence editorial-evidence-reading-width editorial-evidence-focus">
+<LightboxImage
   src={keyboardShortcuts} fullSrc={keyboardShortcutsFull}
   caption="OmniGraffle’s custom keyboard shortcut panel, showing shortcut presets and editable key assignments for tools and menu commands."
-  imageWidth={50}
-  background="gold"
   alt="OmniGraffle Keyboard Shortcuts window showing Default, Adobe, and Sketch presets and customizable single-key assignments for tools and menu commands."
 />
+</div>
 
 Single-key shortcuts made frequently used tools easier to reach. Conflict warnings helped users see when an assignment overlapped with another command.
 
@@ -204,6 +210,7 @@ The onboarding work addressed three questions: What can I do with OmniGraffle? W
 
 I worked with our video producer to create platform-specific videos that played when users first launched OmniGraffle, highlighting what was new on each platform. These introductions helped users discover the latest features and understand how to use them in their work.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
 <figure>
 <div style="position: relative; aspect-ratio: 100 / 52.73;">
   <iframe
@@ -216,21 +223,30 @@ I worked with our video producer to create platform-specific videos that played 
     allowfullscreen
   ></iframe>
 </div>
-  <figcaption style="padding-top: 20px;">What’s New in OmniGraffle 3 for iPad—a platform-specific first-run video introducing new features and workflows.</figcaption>
+  <figcaption>What’s New in OmniGraffle 3 for iPad—a platform-specific first-run video introducing new features and workflows.</figcaption>
 </figure>
+</div>
 
 We added a What’s New section for returning users and walkthroughs introducing the interface and essential features. Each served a different need, so people could get relevant guidance without working through a single introduction to everything.
 
+<div class="editorial-evidence editorial-evidence-reading-width">
 <LightboxImage
     src={omniGraffleOnboard} fullSrc={omniGraffleOnboardFull}
     alt="OmniGraffle 7 welcome screen featuring links to What’s New, Manual, Slack Channel, Forums, and Support resources."
     caption="Onboarding experience for OmniGraffle 7, designed to orient users quickly and connect them to documentation, community, and support resources."
   />
+</div>
 
-## Results
+</EditorialSection>
+
+<CaseStudyResults>
 
 Following the onboarding improvements, download-to-trial conversion increased by 23% on the Mac App Store and 16% for direct downloads from Omni’s website.
+
+<ResultsHighlights groups={caseDetails['omnigraffle-7'].resultGroups || []} note={caseDetails['omnigraffle-7'].impactNote} />
 
 For the release overall, sales exceeded OmniGraffle 6 during the comparable three-month period. OmniGraffle 7 also remained among the top 10 grossing apps on the Mac App Store for seven weeks.
 
 Feedback on artboards was particularly positive among the creative professionals we had targeted. Together with the editing improvements, they addressed workflows that had previously required extra steps or workarounds.
+
+</CaseStudyResults>

@@ -1,0 +1,19 @@
+---
+import PortfolioLayout from '../layouts/PortfolioLayout.astro';
+
+Astro.response.status = 404;
+---
+
+<PortfolioLayout title="Page not found" description="The requested page could not be found.">
+  <div class="page-width">
+    <header class="creative-intro">
+      <h1>Page not found</h1>
+      <p>The page may have moved or the address may be incorrect.</p>
+      <nav class="text-links" aria-label="Find your way back">
+        <a href="/">Product Design ↗</a>
+        <a href="/creative">Creative Work ↗</a>
+        <a href="/how-i-think">Writing ↗</a>
+      </nav>
+    </header>
+  </div>
+</PortfolioLayout>

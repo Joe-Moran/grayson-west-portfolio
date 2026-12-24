@@ -1,0 +1,8 @@
+---
+interface Props { number: string; label: string; id: string; }
+const { number, label, id } = Astro.props;
+---
+<section id={id} class="editorial-section" aria-labelledby={`${id}-marker`}>
+  <h2 id={`${id}-marker`} class="editorial-marker"><span>{number} /</span> {label}</h2>
+  <div class="editorial-narrative"><slot /></div>
+</section>

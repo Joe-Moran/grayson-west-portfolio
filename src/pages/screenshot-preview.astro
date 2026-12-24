@@ -1,12 +1,12 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from '../layouts/PortfolioLayout.astro';
 import ScreenshotImage from '../components/ScreenshotImage.astro';
 import screenshot from '../assets/content/ux/omnigraffle/artboard-layers.png';
 
-if (!import.meta.env.DEV) return Astro.redirect('/404');
+if (!import.meta.env.DEV) return Astro.rewrite('/404');
 ---
 
-<Layout title="Screenshot frame preview">
+<Layout title="Screenshot frame preview" description="Preview of screenshot framing treatments.">
   <div class="screenshot-preview">
     <h1>Screenshot frames</h1>
     <p>One screenshot, three backgrounds. Click a frame to enlarge the original.</p>

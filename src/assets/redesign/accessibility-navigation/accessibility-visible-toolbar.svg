@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Geist,Arial,sans-serif" fill="#242424">
+<g transform="translate(20 0)">
+<text x="0" y="22" font-size="10" fill="#656560" font-weight="600">EXISTING APPROACH</text>
+<text x="0" y="46" font-size="19" fill="#242424" font-weight="700">Tools behind a menu</text>
+<rect x="0" y="62" width="344" height="236" fill="#E4E3DE" stroke="#656560"/>
+<rect x="0" y="62" width="344" height="28" fill="#242424" stroke="none"/>
+<text x="12" y="80" font-size="10" fill="#F3F2ED" font-weight="600">Building map</text>
+<g transform="translate(15 132)">
+<rect x="0" y="0" width="314" height="150" fill="#F3F2ED" stroke="#656560"/>
+<rect x="8" y="8" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="8" y="93" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="109" y="8" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="109" y="93" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="210" y="8" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="210" y="93" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<path d="M56 118 V75 H258 V32" stroke="#656560" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<circle cx="56" cy="32" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="56" cy="75" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="56" cy="118" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="157" cy="32" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="157" cy="75" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="157" cy="118" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="258" cy="32" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="258" cy="75" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="258" cy="118" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+</g>
+<rect x="177" y="153" width="144" height="87" fill="#F3F2ED" stroke="#242424"/>
+<g transform="translate(187 169)">
+<circle cx="5" cy="-3" r="4" fill="none" stroke="#242424" stroke-width="1"/>
+<text x="18" y="0" font-size="10" fill="#242424" font-weight="400">Add location</text>
+</g>
+<path d="M177 180 H321" stroke="#B9B8B1" stroke-width="1" fill="none" />
+<g transform="translate(187 196)">
+<path d="M1 1 L10 -7" stroke="#242424" stroke-width="1" fill="none" />
+<text x="18" y="0" font-size="10" fill="#242424" font-weight="400">Add connection</text>
+</g>
+<path d="M177 207 H321" stroke="#B9B8B1" stroke-width="1" fill="none" />
+<g transform="translate(187 223)">
+<rect x="0" y="-8" width="10" height="10" fill="none" stroke="#242424"/>
+<text x="18" y="0" font-size="10" fill="#242424" font-weight="400">Upload floor plan</text>
+</g>
+<circle cx="304" cy="263" r="17" fill="#242424" stroke="none" stroke-width="1"/>
+<path d="M296 263 H312 M304 255 V271" stroke="#F3F2ED" stroke-width="2" fill="none" />
+<circle cx="304" cy="263" r="23" fill="none" stroke="#C74330" stroke-width="1.5"/>
+<path d="M304 240 V232" stroke="#C74330" stroke-width="1.5" fill="none" />
+<path d="M0 314 H344" stroke="#B9B8B1" stroke-width="1" fill="none" />
+<text x="0" y="331" font-size="11" fill="#656560" font-weight="400">Open a menu before selecting a tool.</text>
+</g>
+<g transform="translate(396 0)">
+<text x="0" y="22" font-size="10" fill="#C74330" font-weight="600">PROPOSED APPROACH</text>
+<text x="0" y="46" font-size="19" fill="#242424" font-weight="700">Tools in the workspace</text>
+<rect x="0" y="62" width="344" height="236" fill="#E4E3DE" stroke="#656560"/>
+<rect x="0" y="62" width="344" height="28" fill="#242424" stroke="none"/>
+<text x="12" y="80" font-size="10" fill="#F3F2ED" font-weight="600">Building map</text>
+<g transform="translate(15 132)">
+<rect x="0" y="0" width="314" height="150" fill="#F3F2ED" stroke="#656560"/>
+<rect x="8" y="8" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="8" y="93" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="109" y="8" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="109" y="93" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="210" y="8" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<rect x="210" y="93" width="96" height="49" fill="#D5D4CE" stroke="#656560"/>
+<path d="M56 118 V75 H258 V32" stroke="#656560" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<circle cx="56" cy="32" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="56" cy="75" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="56" cy="118" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="157" cy="32" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="157" cy="75" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="157" cy="118" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="258" cy="32" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="258" cy="75" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+<circle cx="258" cy="118" r="3.5" fill="#F3F2ED" stroke="#656560" stroke-width="1"/>
+</g>
+<rect x="0" y="90" width="344" height="30" fill="#F3F2ED" stroke="#B9B8B1"/>
+<path d="M12 98 L12 111 L16 107 L20 113 L23 111 L19 105 L24 104 Z" stroke="#242424" stroke-width="1" fill="#242424" />
+<circle cx="50" cy="105" r="5" fill="none" stroke="#242424" stroke-width="1.2"/>
+<path d="M137 109 L147 101 M134 109 H137 V112 H134 Z M147 98 H150 V101 H147 Z" stroke="#242424" stroke-width="1.2" fill="none" />
+<rect x="222" y="99" width="13" height="12" fill="none" stroke="#242424"/>
+<path d="M228.5 108 V101 M225 104 L228.5 101 L232 104" stroke="#242424" stroke-width="1.2" fill="none" />
+<text x="62" y="108" font-size="10" fill="#242424" font-weight="400">Location</text>
+<text x="158" y="108" font-size="10" fill="#242424" font-weight="400">Link</text>
+<text x="243" y="108" font-size="10" fill="#242424" font-weight="400">Floor plan</text>
+<path d="M33 97 V113 M121 97 V113 M209 97 V113" stroke="#B9B8B1" stroke-width="0.8" fill="none" />
+<rect x="38" y="94" width="281" height="22" stroke="#C74330" stroke-width="1.5" fill="none"/>
+<path d="M0 314 H344" stroke="#B9B8B1" stroke-width="1" fill="none" />
+<text x="0" y="331" font-size="11" fill="#656560" font-weight="400">Select a tool directly above the map.</text>
+</g>
+</svg>

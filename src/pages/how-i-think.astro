@@ -1,19 +1,6 @@
 ---
+import PortfolioLayout from '../layouts/PortfolioLayout.astro';
 import { getCollection } from 'astro:content';
-import Layout from '../layouts/Layout.astro';
-import ContentPreviewMasonry from '../components/ContentPreviewMasonry.astro';
-const writingCollection = await getCollection('writing');
-const pages = writingCollection.map((item) => ({
-  title: item.data.title,
-  path: `how-i-think/${item.slug}`,
-}));
+const essays = (await getCollection('writing')).filter(entry => entry.data.title.toLowerCase() !== 'template');
 ---
-
-<Layout title='How I Think' subPages={pages}>
-  <ContentPreviewMasonry
-    basePath={new URL(Astro.request.url).pathname}
-    collection={writingCollection}
-    previewLocation='page-preview'
-    columns={4}
-  />
-</Layout>
+<PortfolioLayout title="How I think" description="Writing on design, leadership, collaboration and creative practice by Grayson West."><div class="page-width"><header class="creative-intro"><h1>How I think</h1></header><div class="writing-list">{essays.map(entry => <article><h2><a href={`/how-i-think/${entry.slug}`}>{entry.data.title} ↗</a></h2><p>{entry.data.summary}</p></article>)}</div></div></PortfolioLayout>

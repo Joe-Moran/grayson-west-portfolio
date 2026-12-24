@@ -1,0 +1,50 @@
+---
+import PortfolioLayout from './PortfolioLayout.astro';
+import '../styles/case-editorial.css';
+import OutcomeIndex from '../components/portfolio/OutcomeIndex.astro';
+import { projects, projectHref } from '../lib/projects';
+interface Props {
+  project: typeof projects[number];
+  subtitle: string;
+  metadata: { label: string; value: string }[];
+  impacts: { value: string; label: string }[];
+  impactNote?: string;
+  impactAttribution?: string;
+  composition?: 'editorial';
+  metadataGroups?: { label: string; items: { label: string; value: string }[] }[];
+}
+const { project, subtitle, metadata, impacts, impactNote, impactAttribution, composition, metadataGroups } = Astro.props;
+const next = projects[projects.findIndex(item => item.slug === project.slug) + 1];
+---
+<PortfolioLayout title={project.title} description={project.description} pageClass={composition === 'editorial' ? 'case-editorial-page' : undefined}>
+  <article class:list={['page-width', { 'case-editorial': composition === 'editorial' }]}>
+    {composition === 'editorial' ? <>
+      <header class="case-opening">
+        <div class="case-opening-grid">
+          <div class="case-title-block">
+            <p class="case-project-context">{project.context}</p>
+            <h1>{project.title}</h1>
+            <p class="case-subtitle">{subtitle}</p>
+          </div>
+          <div class="case-role"><span>Role</span><p>{metadataGroups?.flatMap(group => group.items).find(item => item.label === 'Role')?.value || metadata.find(item => item.label === 'Role')?.value}</p></div>
+        </div>
+      </header>
+      <div class="editorial-hero"><slot name="hero" /></div>
+      <div class="opening-outcomes-grid"><section class="opening-outcomes" aria-label="Key release outcomes">
+        <OutcomeIndex items={impacts} attribution={[impactAttribution ?? `${project.title} release performance.`, impactNote].filter(Boolean).join(' ')} />
+      </section></div>
+      <div class="case-prose"><slot /></div>
+    </> : <>
+      <header class="case-opening">
+        <a href="/" class="eyebrow">Product Design</a>
+        <h1>{project.title}</h1>
+        <p class="case-subtitle">{subtitle}</p>
+        <dl class="case-meta">{metadata.map(item => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl>
+        <div class:list={['case-impact', { 'case-impact-qualitative': impacts.every(item => !/[0-9]/.test(item.value)) }]} aria-label="Release impact">{impacts.map(item => <p><strong>{item.value}</strong>{item.label}</p>)}</div>
+        {impactNote && <p class="impact-note">{impactNote}</p>}
+      </header>
+      <div class="case-prose"><slot /></div>
+    </>}
+    <nav class="case-next" aria-label="Project navigation"><a href="/">← Back to Product Design</a>{next && <div><p class="eyebrow">Next project</p><h2><a href={projectHref(next.slug)}>{next.title} ↗</a></h2></div>}</nav>
+  </article>
+</PortfolioLayout>

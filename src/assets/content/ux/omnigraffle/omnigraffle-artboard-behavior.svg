@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Artboard layer behavior</title><desc id="desc">An artboard masks and controls movement of layers above it. Layers below are unaffected.</desc>
+<rect width="1200" height="720" fill="#F3F2ED"/>
+<g font-family="Geist, Arial, sans-serif" fill="#242424">
+<text x="64" y="112" font-size="17" font-weight="600" fill="#C74330" letter-spacing="2">01 / AFFECTED LAYERS</text>
+<text x="64" y="163" font-size="32" font-weight="600">Layers above</text>
+<text x="64" y="203" font-size="24"><tspan x="64">The artboard masks content</tspan><tspan x="64" dy="32">and controls the movement</tspan><tspan x="64" dy="32">of layers above it.</tspan></text>
+<path d="M490 190 H570" stroke="#C74330" stroke-width="2" fill="none"/>
+<path d="M600 302 V82 H1136 V302" fill="none" stroke="#C74330" stroke-width="2"/>
+<rect x="632" y="110" width="472" height="72" fill="#E4E3DE" stroke="#C74330"/>
+<rect x="632" y="198" width="472" height="72" fill="#E4E3DE" stroke="#C74330"/>
+<text x="656" y="155" font-size="26">Layer</text><text x="656" y="243" font-size="26">Layer</text>
+<rect x="600" y="302" width="536" height="82" fill="#C74330"/>
+<text x="632" y="353" font-size="30" font-weight="700" fill="#FFFFFF">Artboard layer</text>
+<path d="M64 414 H1136" stroke="#656560" stroke-width="1"/>
+<text x="64" y="469" font-size="17" font-weight="600" fill="#656560" letter-spacing="2">02 / UNAFFECTED LAYERS</text>
+<text x="64" y="520" font-size="32" font-weight="600">Layers below</text>
+<text x="64" y="560" font-size="24">Layers below are not affected.</text>
+<path d="M490 530 H570" stroke="#656560" stroke-width="1"/>
+<rect x="632" y="450" width="472" height="72" fill="#E4E3DE" stroke="#656560"/>
+<rect x="632" y="538" width="472" height="72" fill="#E4E3DE" stroke="#656560"/>
+<text x="656" y="495" font-size="26">Layer</text><text x="656" y="583" font-size="26">Layer</text>
+</g></svg>

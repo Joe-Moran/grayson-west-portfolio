@@ -1,83 +1,24 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import { getEntry } from 'astro:content';
-import Hero from '../components/Hero.astro';
-import Values from '../components/Values.astro';
-import Intro from '../components/Intro.astro';
-import WorkCard from '../components/WorkCard.astro';
-
-// Card images
-import uxCard from '../assets/home-cards/home-card-ux.webp';
-import visualCard from '../assets/home-cards/home-card-visual.webp';
-import photoCard from '../assets/home-cards/home-card-photo.webp';
-import soundCard from '../assets/home-cards/home-card-sound.webp';
-
-const introEntry = await getEntry('intro', 'paragraph');
-const { Content } = await introEntry.render();
-const title = 'Grayson Gail West';
+import PortfolioLayout from '../layouts/PortfolioLayout.astro';
+import ProjectCard from '../components/portfolio/ProjectCard.astro';
+import { projects } from '../lib/projects';
 ---
-
-<Layout title={title}>
-  <Hero title={title} />
-
-  <div class="intro-container">
-    <Intro title={introEntry.data.title} greeting={introEntry.data.greeting}>
-      <div class="intro-content">
-        <Content />
-      </div>
-    </Intro>
+<PortfolioLayout title="Product Design" description="Grayson West is a product designer making complex software easier to use. Selected work across productivity applications, enterprise systems and mobile experiences.">
+  <div class="page-width">
+    <section class="home-intro" aria-labelledby="home-title">
+      <p class="eyebrow">Product design</p>
+      <h1 id="home-title">Making complex software easier to use.</h1>
+      <p class="home-lead">I'm a product designer with over 15 years of experience designing software, from productivity applications to enterprise systems. Much of my work involves untangling complicated workflows and finding simpler ways for people to get things done.</p>
+    </section>
+    <section class="selected-work" aria-labelledby="selected-title">
+      <h2 id="selected-title" class="section-label">Selected work</h2>
+      <ProjectCard project={projects[0]} feature="first" />
+      <ProjectCard project={projects[1]} feature="second" />
+      <div class="project-grid">{projects.slice(2).map(project => <ProjectCard project={project} />)}</div>
+    </section>
+    <section class="about-teaser" aria-labelledby="beyond-title">
+      <h2 id="beyond-title">Beyond product design.</h2>
+      <div><p>My background extends beyond software to graphic design, art direction, photography, video, and music. Each gives me a different way to explore how people experience the things we create.</p><div class="text-links"><a href="/about">About me ↗</a><a href="/creative">Creative Work ↗</a></div></div>
+    </section>
   </div>
-
-  <Values />
-
-<section class="home-section" aria-label="Work areas">
-    <div class="home-grid">
-      <WorkCard
-        title="UX"
-        href="/ux"
-        background={uxCard.src}
-        label="User experience, product design, and strategy case studies."
-      />
-  
-      <WorkCard
-        title="Visual"
-        href="/visual"
-        background={visualCard.src}
-        label="Graphic design, motion graphics, and video experiments."
-      />
-  
-      <WorkCard
-        title="Photo"
-        href="/photo"
-        background={photoCard.src}
-        label="Photography that sharpens composition, light, and timing."
-      />
-  
-      <WorkCard
-        title="Sound"
-        href="/sound"
-        background={soundCard.src}
-        label="Sound design, field recordings, and ambient music practice."
-      />
-    </div>
-  </section>
-</Layout>
-
-<style>
-  .home-section {
-    padding-inline: clamp(12px, 4vw, 25px);
-    padding-bottom: 42px;
-  }
-
-  .home-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px;
-  }
-
-  @media (width <= 720px) {
-    .home-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>
+</PortfolioLayout>

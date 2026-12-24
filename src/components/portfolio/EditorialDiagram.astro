@@ -1,0 +1,15 @@
+---
+import type { ImageMetadata } from 'astro';
+interface Props { id: string; svg: string; preview: ImageMetadata; alt: string; caption: string; notes?: string[]; showEnlarge?: boolean; singleParagraph?: boolean; showCaption?: boolean; }
+const { id, svg, preview, alt, caption, notes = [], showEnlarge = true, singleParagraph = false, showCaption = true } = Astro.props;
+const prefix = `web-${id}`;
+let rendered = svg;
+for (const match of svg.matchAll(/\bid="([^"]+)"/g)) {
+  rendered = rendered.replaceAll(`id="${match[1]}"`, `id="${prefix}-${match[1]}"`).replaceAll(`url(#${match[1]})`, `url(#${prefix}-${match[1]})`).replaceAll(`href="#${match[1]}"`, `href="#${prefix}-${match[1]}"`);
+}
+rendered = rendered.replace('aria-labelledby="title desc"', `aria-labelledby="${prefix}-title ${prefix}-desc"`);
+---
+<figure id={id} class="editorial-diagram">
+  <div class="editorial-diagram-art" set:html={rendered} />
+  {showCaption && <figcaption>{singleParagraph ? <p>{[caption, ...notes].join(' ')}</p> : <><p>{caption}</p>{notes.map(note => <p class="diagram-note">{note}</p>)}</>}{showEnlarge && <button type="button" class="diagram-enlarge" data-lightbox-src={preview.src} data-lightbox-alt={alt} data-lightbox-caption={caption} aria-label={`Enlarge: ${alt}`}>Enlarge diagram ↗</button>}</figcaption>}
+</figure>

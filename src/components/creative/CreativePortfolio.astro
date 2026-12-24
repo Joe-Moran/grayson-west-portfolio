@@ -1,0 +1,257 @@
+---
+import { creativeWorks, categories, introductions } from '../../lib/creative/catalogue';
+const payload = JSON.stringify({ works: creativeWorks, categories, introductions }).replaceAll('<', '\\u003c');
+---
+<div class="creative-portfolio" data-creative-portfolio>
+  <section class="creative-featured" aria-labelledby="creative-feature-title">
+    <h2 class="creative-label">Featured work</h2>
+    <div class="creative-feature-slot" data-feature-slot></div>
+  </section>
+  <section class="creative-selected" aria-labelledby="creative-selected-title">
+    <header class="creative-gallery-heading"><h2 id="creative-selected-title">Selected work.</h2>
+      <nav class="creative-categories" aria-label="Filter creative work">
+        {categories.map(category => <a href={category.id === 'all' ? '/creative' : `/creative?category=${category.id}`} data-category={category.id} aria-current={category.id === 'all' ? 'true' : undefined}>{category.label}</a>)}
+      </nav>
+    </header>
+    <p class="creative-category-intro" data-category-intro hidden></p>
+    <p class="creative-gallery-status" role="status" aria-live="polite" data-gallery-status></p>
+    <div class="creative-gallery" data-gallery></div>
+    <button class="creative-show-more" type="button" data-show-more hidden>Show more work</button>
+  </section>
+  <noscript>
+    <p>Explore the work below, or open a collection for more.</p>
+    <div class="creative-no-script">{creativeWorks.filter(work => work.gallery !== false).map(work => <a href={work.destination}><img src={work.thumbnail} width={work.width} height={work.height} alt={work.alt} loading="lazy" /><span>{work.title}</span></a>)}</div>
+  </noscript>
+  <script is:inline type="application/json" data-creative-data set:html={payload} />
+</div>
+<script>
+  import { mountCreativePortfolio } from '../../lib/creative/controller';
+  document.querySelectorAll<HTMLElement>('[data-creative-portfolio]').forEach(mountCreativePortfolio);
+</script>
+
+<style is:global>
+  .creative-portfolio {
+    padding-bottom: 64px;
+  }
+
+  .creative-portfolio .creative-label {
+    margin: 0;
+    font: 600 13px/1.4 Geist, sans-serif;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  .creative-portfolio .creative-featured {
+    padding-block: 24px 32px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .creative-portfolio .creative-feature-slot {
+    min-height: 280px;
+    margin-top: 16px;
+  }
+
+  .creative-portfolio .creative-feature-link {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 48px;
+    align-items: start;
+    min-height: 280px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .creative-portfolio .creative-feature-art {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .creative-portfolio .creative-feature-art img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 720px;
+    object-fit: contain;
+    object-position: left top;
+  }
+
+  .creative-portfolio .creative-feature-link h3 {
+    margin: 8px 0 12px;
+    font: 700 clamp(28px, 3vw, 44px) / 1.08 Geist, sans-serif;
+    letter-spacing: -0.04em;
+  }
+
+  .creative-portfolio .creative-feature-link p {
+    max-width: 55ch;
+    margin-block: 12px;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
+  .creative-portfolio .creative-feature-link:hover h3 {
+    color: var(--accent);
+  }
+
+  .creative-portfolio .creative-feature-navigation {
+    display: inline-block;
+    padding-top: 16px;
+    margin-top: 12px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .creative-portfolio .creative-gallery-heading {
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .creative-portfolio .creative-gallery-heading h2 {
+    margin: 0 0 24px;
+    font: 700 clamp(32px, 4vw, 52px) / 1.1 Geist, sans-serif;
+    letter-spacing: -0.045em;
+  }
+
+  .creative-portfolio .creative-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+
+  .creative-portfolio .creative-categories a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 15px;
+    text-decoration: none;
+  }
+
+  .creative-portfolio .creative-categories a[aria-current] {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 6px;
+  }
+
+  .creative-portfolio .creative-category-intro {
+    max-width: 65ch;
+    margin: 16px 0 24px;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
+  .creative-portfolio .creative-gallery-status {
+    margin: 12px 0 16px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .creative-portfolio .creative-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 240px;
+  }
+
+  .creative-portfolio .creative-gallery-row {
+    display: flex;
+    gap: 16px;
+    align-items: start;
+  }
+
+  .creative-portfolio .creative-gallery-item {
+    position: relative;
+    display: block;
+    flex: none;
+    padding: 0;
+    color: var(--ink);
+    background: none;
+    border: 0;
+  }
+
+  .creative-portfolio .creative-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .creative-portfolio .creative-gallery-item:hover {
+    outline: 1px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  .creative-portfolio .creative-gallery-item:focus-visible, .creative-portfolio button:focus-visible, .creative-portfolio a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+
+  .creative-portfolio .creative-media-indicator {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    padding: 4px 6px;
+    font-size: 12px;
+    line-height: 1.2;
+    color: #f3f2ed;
+    background: #242424;
+  }
+
+  .creative-portfolio .creative-show-more {
+    display: block;
+    min-height: 44px;
+    padding: 8px 0;
+    margin: 24px auto 0;
+    font: 500 17px/1.4 Geist, sans-serif;
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    cursor: pointer;
+    background: none;
+    border: 0;
+  }
+
+  .creative-portfolio [hidden] {
+    display: none !important;
+  }
+
+  .creative-portfolio .creative-no-script {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+
+
+  @media (width <= 1023px) {
+    .creative-portfolio .creative-feature-link {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    .creative-portfolio .creative-feature-art {
+      max-width: 720px;
+    }
+
+    .creative-portfolio .creative-feature-slot {
+      min-height: 360px;
+    }
+
+  }
+
+  @media (width <= 767px) {
+    .creative-portfolio .creative-gallery, .creative-portfolio .creative-gallery-row {
+      gap: 12px;
+    }
+
+    .creative-portfolio .creative-feature-art {
+      max-width: 100%;
+    }
+
+
+
+
+  }
+</style>

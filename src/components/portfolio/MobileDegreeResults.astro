@@ -1,0 +1,104 @@
+---
+import EditorialSection from './EditorialSection.astro';
+const positive = [
+  { title: 'Clear navigation', text: 'Students found the learning experience easy to navigate.' },
+  { title: 'Ease of use', text: 'Positive feedback across different levels of technical comfort.' },
+];
+const refinements = [
+  { title: 'Typography', text: 'Refine font sizing.' },
+  { title: 'Video playback', text: 'Improve progress indicators.' },
+  { title: 'Offline access', text: 'Address access to learning materials.' },
+  { title: 'Locked content', text: 'Better explain content availability.' },
+];
+---
+<EditorialSection number="04" label="Results" id="results">
+  <div class="degree-beta-results">
+    <header>
+      <h3>What we learned from the private beta</h3>
+      <p>The platform entered private beta shortly after my involvement concluded.</p>
+    </header>
+    <section class="beta-group" aria-labelledby="beta-positive-title">
+      <h4 id="beta-positive-title" class="beta-label">Positive findings</h4>
+      <div class="beta-positive">
+        {positive.map(item => <div><h5>{item.title}</h5><p>{item.text}</p></div>)}
+      </div>
+    </section>
+    <section class="beta-group" aria-labelledby="beta-refinement-title">
+      <h4 id="beta-refinement-title" class="beta-label">Areas for refinement</h4>
+      <div class="beta-refinements">
+        {refinements.map(item => <div><h5>{item.title}</h5><p>{item.text}</p></div>)}
+      </div>
+    </section>
+    <p class="beta-disclosure">Feedback is paraphrased, not quoted. Broader release outcomes were unavailable.</p>
+  </div>
+</EditorialSection>
+
+<style>
+  .degree-beta-results {
+    width: 100%;
+    max-width: 65ch;
+    color: #242424;
+  }
+
+  .degree-beta-results h3 {
+    margin: 0 0 16px;
+    font: 600 26px/1.2 Geist, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .degree-beta-results p {
+    margin: 0;
+    font: 400 17px/1.55 Geist, sans-serif;
+  }
+
+  .beta-group {
+    padding-top: 16px;
+    margin-top: 24px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .degree-beta-results .beta-label {
+    margin: 0 0 20px;
+    font: 600 14px/1.4 Geist, sans-serif;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .beta-positive, .beta-refinements {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 32px;
+  }
+
+  .degree-beta-results h5 {
+    margin: 0 0 8px;
+    font: 600 26px/1.2 Geist, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .beta-refinements {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .beta-refinements h5 {
+    font-size: 18px;
+    letter-spacing: 0;
+  }
+
+  .degree-beta-results .beta-disclosure {
+    padding-top: 12px;
+    margin-top: 24px;
+    font: 400 13px/1.45 Geist, sans-serif;
+    color: #656560;
+    border-top: 1px solid var(--rule);
+  }
+
+  @media (width <= 767px) {
+    .beta-positive, .beta-refinements {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 20px;
+    }
+  }
+</style>

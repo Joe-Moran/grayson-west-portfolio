@@ -54,6 +54,7 @@ const about = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    intro: z.string(),
   }),
 });
 
@@ -83,7 +84,10 @@ const footer = defineCollection({
 });
 
 // NOTE: added `about` here
+const creative = defineCollection({ type: 'content', schema: z.object({ title: z.string() }) });
+
 export const collections = {
+  creative,
   personality,
   writing: writingCollection,
   portfolio,

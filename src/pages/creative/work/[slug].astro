@@ -1,0 +1,12 @@
+---
+import { creativeWorks } from '../../../lib/creative/catalogue';
+import CreativeWorkPage from '../../../components/creative/CreativeWorkPage.astro';
+import OmniShowNarrative from '../../../content/creative/omni-show-narrative.mdx';
+const work = creativeWorks.find(work => work.slug === Astro.params.slug);
+if (!work) return Astro.rewrite('/404');
+if (work.redirect) return Astro.redirect(work.redirect, 301);
+if (work.destination !== Astro.url.pathname) return Astro.redirect(work.destination, 301);
+---
+<CreativeWorkPage work={work}>
+  {work.narrative === 'omni-show' && <OmniShowNarrative />}
+</CreativeWorkPage>

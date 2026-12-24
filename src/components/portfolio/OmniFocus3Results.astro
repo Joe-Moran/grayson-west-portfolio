@@ -1,0 +1,300 @@
+---
+const growth = [
+  { platform: 'Mac', value: 12, tone: 'mac' },
+  { platform: 'iOS', value: 17, tone: 'ios' },
+];
+const store = [
+  { platform: 'Mac', value: 4, tone: 'mac' },
+  { platform: 'iOS', value: 6, tone: 'ios' },
+];
+---
+
+<section id="results" class="editorial-section of3-results" aria-labelledby="results-marker results-title">
+  <h2 id="results-marker" class="editorial-marker"><span>04 /</span> Results</h2>
+  <div class="results-body">
+  <header class="results-lead">
+    <h3 id="results-title">A stronger release.</h3>
+    <p>OmniFocus 3 exceeded OmniFocus 2’s sales and active-user numbers.</p>
+  </header>
+
+  <div class="results-quantitative">
+    <div class="results-comparisons">
+      <section class="results-group results-growth" aria-labelledby="results-growth-title">
+        <h4 id="results-growth-title" class="results-label">01 / Daily active users</h4>
+        <div class="results-growth-values">
+          {growth.map(item => <div class:list={['results-growth-platform', `results-platform-${item.tone}`]}>
+            <p class="results-growth-value results-number" data-metric={item.value}>{item.value}%</p>
+            <p class="results-platform">{item.platform}</p>
+            <div class="results-growth-track" aria-hidden="true"><span class="results-bar" style={{ width: `${item.value / 17 * 100}%` }} /></div>
+          </div>)}
+        </div>
+        <p class="results-description">Increase in daily active users</p>
+      </section>
+
+      <section class="results-group results-store" aria-labelledby="results-store-title">
+        <h4 id="results-store-title" class="results-label">02 / App Store performance</h4>
+        <div class="results-store-values">
+          {store.map(item => <div class:list={['results-store-row', `results-platform-${item.tone}`]}>
+            <div class="results-store-line">
+              <p class="results-store-amount"><span class="results-store-value results-number" data-metric={item.value}>{item.value}</span> <span class="results-unit">weeks</span></p>
+              <p class="results-platform">{item.platform}</p>
+            </div>
+            <div class="results-store-track" aria-hidden="true"><span class="results-bar" style={{ width: `${item.value / 6 * 100}%` }} /></div>
+          </div>)}
+        </div>
+        <p class="results-description">Time as a top-25 grossing app on the App Store</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="results-response" aria-label="Customer response">
+    <div class="results-response-grid">
+      <div>
+        <h4>More control.</h4>
+        <p>Customer feedback was particularly positive around customizable inspectors and the expanded perspectives.</p>
+      </div>
+      <div>
+        <h4>Familiar language.</h4>
+        <p>The transition from contexts to tags also received few requests to restore the previous terminology.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="results-end-rule" aria-hidden="true"></div>
+  </div>
+</section>
+
+<style>
+  section.of3-results {
+    row-gap: 32px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .of3-results .editorial-marker {
+    color: var(--ink);
+  }
+
+  .of3-results .editorial-marker span {
+    color: var(--accent);
+  }
+
+  .results-body {
+    display: grid;
+    grid-column: 3 / -1;
+    gap: 32px;
+    min-width: 0;
+    max-width: 65ch;
+    font-size: 17px;
+  }
+
+  .results-lead h3 {
+    margin: 0;
+    font-size: 43px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+  }
+
+  .results-lead p {
+    max-width: 65ch;
+    margin-top: 12px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .results-quantitative, .results-response, .results-end-rule {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+
+  .results-comparisons {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
+    padding-block: 24px 32px;
+    border-block: 1px solid var(--rule);
+  }
+
+  .results-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .results-label {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.11em;
+  }
+
+  .results-growth-values {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+    margin-top: 24px;
+  }
+
+  .results-platform-mac {
+    --platform-color: var(--ink);
+  }
+
+  .results-platform-ios {
+    --platform-color: var(--accent);
+  }
+
+  .results-number {
+    font-weight: 700;
+    font-variant-numeric: lining-nums tabular-nums;
+    line-height: 1;
+    color: var(--platform-color);
+  }
+
+  /* 10.4% of the 65ch reading measure, without resize containment. */
+  .results-growth-value {
+    margin: 0;
+    font-size: clamp(64px, 6.76ch, 106px);
+    letter-spacing: -0.055em;
+  }
+
+  .results-platform {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .results-growth-platform .results-platform {
+    margin-top: 12px;
+  }
+
+  .results-growth-track {
+    width: min(100%, 204px);
+    margin-top: 16px;
+  }
+
+  .results-bar {
+    display: block;
+    height: 9px;
+    background: var(--platform-color);
+  }
+
+  .results-description {
+    padding-top: 24px;
+    margin: auto 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--muted);
+  }
+
+  .results-store {
+    padding-left: 32px;
+    border-left: 1px solid var(--rule);
+  }
+
+  .results-store-values {
+    display: grid;
+    gap: 24px;
+    margin-top: 24px;
+  }
+
+  .results-store-line {
+    display: flex;
+    gap: 16px;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .results-store-amount {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    margin: 0;
+  }
+
+  .results-store-value {
+    font-size: 54px;
+    letter-spacing: -0.035em;
+  }
+
+  .results-unit {
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  .results-store-track {
+    width: min(100%, 450px);
+    margin-top: 10px;
+  }
+
+  .results-response {
+    margin-top: 8px;
+  }
+
+  .results-response-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .results-response-grid h4 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  .results-response-grid p {
+    max-width: 45ch;
+    margin-top: 16px;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
+  .results-end-rule {
+    margin: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  @media (width <= 1023px) {
+    .results-comparisons {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    .results-store {
+      padding-top: 32px;
+      padding-left: 0;
+      border-top: 1px solid var(--rule);
+      border-left: 0;
+    }
+
+    .results-growth-value {
+      font-size: clamp(76px, 14vw, 106px);
+    }
+  }
+
+  @media (width <= 767px) {
+    .results-body {
+      grid-column: 1 / -1;
+    }
+
+    .results-lead h3 {
+      font-size: 36px;
+    }
+
+    .results-response-grid {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+
+  @media (width <= 374px) {
+    .results-growth-value {
+      font-size: 64px;
+    }
+  }
+</style>

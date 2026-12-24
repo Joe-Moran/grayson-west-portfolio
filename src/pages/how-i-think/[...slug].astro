@@ -1,57 +1,9 @@
 ---
-import { getEntry, getCollection } from 'astro:content';
-import Layout from '../../layouts/Layout.astro';
-import PostPageLayout from '../../layouts/PostPageLayout.astro';
-import { Image } from 'astro:assets';
-import BackgroundImage from '../../components/BackgroundImage.astro';
-
+import { getEntry } from 'astro:content';
+import PortfolioLayout from '../../layouts/PortfolioLayout.astro';
 const { slug } = Astro.params;
-if (slug === undefined) {
-  throw new Error('Slug is required');
-}
-const entry = await getEntry('writing', slug);
-if (entry === undefined) {
-  return Astro.redirect('/404');
-}
+const entry = slug && await getEntry('writing', slug);
+if (!entry || entry.data.title.toLowerCase() === 'template') return Astro.rewrite('/404');
 const { Content } = await entry.render();
-
-const writingCollection = await getCollection('writing');
-const pages = writingCollection
-  .filter((item) => item.data.title.toLowerCase() !== 'template') // TODO: can I do this in the getCollection settings so I only have to filter once in one file?
-  .map((item) => ({
-    title: item.data.title,
-    path: `/how-i-think/${item.slug}`,
-  }));
 ---
-
-<Layout title={entry.data.title} description={entry.data.summary} subPages={pages}>
-  <PostPageLayout title={entry.data.title} pages={pages}>
-    <Content slot='content' />
-    <BackgroundImage image={entry.data.background} alt='' />
-    {entry.data.icon && <Image src={entry.data.icon} alt='' class='icon' />}
-  </PostPageLayout></Layout
->
-
-<style>
-  .icon {
-    position: relative;
-    height: 30%;
-  }
-
-  .image-container {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-
-    picture,
-    picture img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-  }
-</style>
+<PortfolioLayout title={entry.data.title} description={entry.data.summary || `${entry.data.title} — writing by Grayson West.`}><article class="page-width"><header class="creative-intro"><a href="/how-i-think">← Writing</a><h1>{entry.data.title}</h1></header><div class="about-prose"><Content /></div><nav class="text-links about-links" aria-label="Return to writing"><a href="/how-i-think">All writing ↗</a><a href="/">Product Design ↗</a></nav></article></PortfolioLayout>

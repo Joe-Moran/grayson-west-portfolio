@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="650" viewBox="0 0 1440 650" role="img" aria-labelledby="title desc">
+<title id="title">Indoor mapping and mobile navigation</title><desc id="desc">Conceptual floor plan with a vermilion route connecting a starting point to a destination, alongside illustrative mobile navigation guidance.</desc>
+<rect width="1440" height="650" fill="#F3F2ED"/>
+<g transform="translate(80 100)">
+<rect width="860" height="450" fill="#E4E3DE" stroke="#242424" stroke-width="4"/>
+<rect x="2" y="172" width="856" height="106" fill="#FAFAF8"/>
+<g fill="none" stroke="#242424" stroke-width="4">
+<path d="M280 0V172 M570 0V172 M280 278V450 M570 278V450 M0 172H140 M200 172H420 M480 172H710 M770 172H860 M0 278H140 M200 278H420 M480 278H710 M770 278H860"/>
+</g>
+<g stroke="#9A9992" stroke-width="2" stroke-dasharray="7 8" fill="none"><path d="M170 172V278 M450 172V278 M740 172V278 M70 225H800"/></g>
+<g fill="none" stroke="#C74330" stroke-width="8" stroke-linejoin="miter"><path d="M170 360V225H740V85"/></g>
+<g fill="#F3F2ED" stroke="#C74330" stroke-width="4"><circle cx="170" cy="225" r="10"/><circle cx="450" cy="225" r="10"/><circle cx="740" cy="225" r="10"/><circle cx="740" cy="85" r="16"/></g>
+<g fill="#C74330"><circle cx="170" cy="360" r="12"/><circle cx="740" cy="85" r="6"/></g>
+</g>
+<path d="M965 325H1050" stroke="#C74330" stroke-width="3" stroke-dasharray="5 8"/>
+<g transform="translate(1080 85)"><rect width="250" height="480" rx="34" fill="#FAFAF8" stroke="#242424" stroke-width="8"/><rect x="83" y="17" width="84" height="10" rx="5" fill="#242424"/>
+<path d="M125 230V105 M80 150L125 105L170 150" fill="none" stroke="#C74330" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
+<g font-family="Geist,Arial,sans-serif" text-anchor="middle" fill="#242424"><text x="125" y="305" font-size="56" font-weight="700">30 ft</text><text x="125" y="345" font-size="21">Continue straight</text></g><rect x="85" y="450" width="80" height="5" rx="2.5" fill="#242424"/></g>
+</svg>

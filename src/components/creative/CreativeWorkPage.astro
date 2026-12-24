@@ -1,0 +1,412 @@
+---
+import PortfolioLayout from '../../layouts/PortfolioLayout.astro';
+import { categories, creativeWorks, workById, type CreativeWork } from '../../lib/creative/catalogue';
+interface Props { work: CreativeWork; showSupporting?: boolean; }
+const { work, showSupporting = true } = Astro.props;
+const supporting = showSupporting ? work.supporting : [];
+const categoryLabel = categories.find(category => category.id === work.category)?.label;
+const primaryAsset = {id: `${work.id}-primary`, thumbnail:work.thumbnail, full:work.full, alt:work.alt, caption:work.caption, width:work.width, height:work.height, aspect:work.aspect};
+const images = [...(work.kind !== 'video' ? [primaryAsset] : []), ...supporting.filter(asset => !asset.kind || asset.kind === 'image')];
+const payload = JSON.stringify({work, works:creativeWorks, images}).replaceAll('<', '\\u003c');
+const parent = work.collectionId ? workById(work.collectionId) : undefined;
+const showCaption = work.caption && work.caption !== work.title && !work.description.includes(work.caption);
+const hasCopy = work.description.length > 0 || showCaption || Boolean(work.metadata?.length) || parent || work.kind === 'video' || work.kind === 'music';
+const description = work.description.join(' ') || work.caption || work.alt;
+---
+<PortfolioLayout title={work.title} description={description} theme="dark" socialImage={work.thumbnail} socialImageAlt={work.alt}>
+  <article class="page-width creative-work-page" data-creative-work-page>
+    <a class="work-return" href="/creative" data-work-return>← Back to Creative Work</a>
+    <section class:list={['work-primary', `work-primary-${work.composition}`, { 'work-primary-no-copy': !hasCopy }]} aria-labelledby="work-title">
+      <header class="work-heading"><p class="work-label">{categoryLabel}{work.subcategory && ` / ${work.subcategory}`}</p><h1 id="work-title">{work.title}</h1>{work.subtitle && <p>{work.subtitle}</p>}</header>
+      <div class="work-primary-art">
+        {work.kind === 'video' ? <iframe class="work-video" src={work.embed} title={work.title} style={`aspect-ratio: ${work.mediaAspect || work.aspect}`} allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" /> :
+          <button class="work-image-button" type="button" data-image-id={primaryAsset.id} aria-label={`Enlarge: ${work.title}`}><img src={work.thumbnail} width={work.width} height={work.height} alt={work.alt} fetchpriority="high" decoding="async" /></button>}
+      </div>
+      {hasCopy && <div class="work-copy">
+        {work.description.map(paragraph => <p>{paragraph}</p>)}
+        {showCaption && <p class="work-caption">{work.caption}</p>}
+        {work.metadata?.length && <dl>{work.metadata.map(item => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl>}
+        {parent && <p class="work-association"><a href={parent.destination}>Art direction at The Omni Group →</a></p>}
+        {work.kind === 'video' && <p><a href={work.embed?.replace('player.vimeo.com/video','vimeo.com')} target="_blank" rel="noopener">Watch on Vimeo →</a></p>}
+        {work.kind === 'music' && <><iframe class="work-music" src={work.embed} title={`Listen to ${work.title}`} loading="lazy" /><p><a href={work.mediaLink} target="_blank" rel="noopener">Listen on Bandcamp →</a></p></>}
+      </div>}
+    </section>
+    {supporting.length > 0 && <div class="work-supporting" data-work-supporting>
+      {supporting.map(asset => <figure id={asset.id} data-support-id={asset.id} data-aspect={asset.aspect} data-presentation={asset.presentation || 'row'}>
+        {asset.kind === 'video' ? <iframe class="work-video" src={asset.embed} title={asset.alt} style={`aspect-ratio:${asset.aspect}`} loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen /> :
+          <button class="work-image-button" type="button" data-image-id={asset.id} aria-label={`Enlarge: ${asset.alt}`}><img src={asset.thumbnail} width={asset.width} height={asset.height} alt={asset.alt} loading="lazy" decoding="async" /></button>}
+        {asset.caption && <figcaption>{asset.caption}</figcaption>}
+      </figure>)}
+    </div>}
+    <div class="work-narrative"><slot /></div>
+    <nav class="work-sequence" aria-label="Sequential creative work"><a href="/creative" data-work-prev>Previous work</a><a href="/creative" data-work-next>Next work</a></nav>
+    <section class="work-discovery" aria-labelledby="work-discover-title"><header><h2 id="work-discover-title">Discover more.</h2><a href="/creative" data-discovery-return>View all creative work</a></header><div class="work-discover-gallery" data-work-discovery></div></section>
+    <dialog class="work-enlargement" aria-label="Artwork enlargement" data-work-enlargement>
+      <header><span data-image-position></span><button type="button" data-image-close autofocus>Close ×</button></header>
+      <div class="work-enlargement-stage" data-image-stage></div>
+      <footer><button type="button" data-image-prev>← Previous image</button><button type="button" data-image-zoom aria-pressed="false">Zoom in</button><button type="button" data-image-next>Next image →</button></footer>
+    </dialog>
+    <script is:inline type="application/json" data-work-data set:html={payload} />
+  </article>
+</PortfolioLayout>
+<script>
+  import { mountCreativeWorkPage } from '../../lib/creative/work-page';
+  document.querySelectorAll<HTMLElement>('[data-creative-work-page]').forEach(mountCreativeWorkPage);
+</script>
+<style is:global>
+  .creative-work-page {
+    padding-bottom: 64px;
+  }
+
+  .creative-work-page a:focus-visible, .creative-work-page button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+
+  .creative-work-page .work-return {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block: 24px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .creative-work-page .work-primary {
+    display: grid;
+    gap: 24px 48px;
+    align-items: start;
+  }
+
+  .creative-work-page .work-primary-split {
+    grid-template: 'art heading' auto 'art copy' 1fr / minmax(0, 7fr) minmax(0, 5fr);
+  }
+
+  .creative-work-page .work-primary-split.work-primary-no-copy {
+    grid-template-areas: 'art heading';
+    grid-template-rows: auto;
+  }
+
+  .creative-work-page .work-heading {
+    grid-area: heading;
+  }
+
+  .creative-work-page .work-label {
+    margin: 0 0 12px;
+    font: 600 13px/1.4 Geist, sans-serif;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .creative-work-page h1 {
+    margin: 0;
+    font: 700 clamp(32px, 4vw, 56px) / 1.07 Geist, sans-serif;
+    letter-spacing: -0.045em;
+    overflow-wrap: anywhere;
+  }
+
+  .creative-work-page .work-primary-art {
+    display: flex;
+    grid-area: art;
+    align-items: start;
+    justify-content: center;
+    min-width: 0;
+  }
+
+  .creative-work-page .work-image-button {
+    display: block;
+    max-width: 100%;
+    padding: 0;
+    cursor: zoom-in;
+    background: none;
+    border: 0;
+  }
+
+  .creative-work-page .work-primary-art img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 80dvh;
+    object-fit: contain;
+  }
+
+  .creative-work-page .work-copy {
+    grid-area: copy;
+    min-width: 0;
+  }
+
+  .creative-work-page .work-copy p, .creative-work-page .work-narrative p {
+    max-width: 65ch;
+    margin: 0 0 20px;
+    font: 400 17px/1.55 Geist, sans-serif;
+  }
+
+  .creative-work-page .work-copy .work-caption, .creative-work-page figcaption {
+    margin-top: 8px;
+    font: 400 13px/1.45 Geist, sans-serif;
+    color: var(--muted);
+  }
+
+  .creative-work-page .work-association {
+    padding-top: 16px;
+    font-size: 14px !important;
+    border-top: 1px solid var(--rule);
+  }
+
+  .creative-work-page .work-primary-artwork-first {
+    display: block;
+  }
+
+  .creative-work-page .work-primary-artwork-first .work-primary-art {
+    max-width: 1120px;
+    margin: 24px auto;
+  }
+
+  .creative-work-page .work-primary-artwork-first .work-copy {
+    max-width: 65ch;
+  }
+
+  .creative-work-page .work-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 0;
+  }
+
+  .creative-work-page .work-music {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 871px;
+    margin-block: 24px;
+    border: 0;
+  }
+
+  .creative-work-page .work-supporting {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 16px;
+    align-items: start;
+    margin-top: 32px;
+  }
+
+  .creative-work-page .work-support-row {
+    display: flex;
+    gap: 16px;
+    align-items: start;
+    width: 100%;
+  }
+
+  .creative-work-page .work-supporting figure {
+    flex: none;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .creative-work-page .work-supporting img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .creative-work-page .work-narrative:empty {
+    display: none;
+  }
+
+  .creative-work-page .work-narrative h2, .creative-work-page .work-narrative h3 {
+    margin: 32px 0 16px;
+    font: 600 26px/1.2 Geist, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .creative-work-page .work-sequence {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 16px;
+    margin-top: 40px;
+    border-block: 1px solid var(--rule);
+  }
+
+  .creative-work-page .work-sequence a, .creative-work-page .work-sequence span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 15px;
+  }
+
+  .creative-work-page .work-sequence [aria-disabled] {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .creative-work-page .work-discovery {
+    margin-top: 32px;
+  }
+
+  .creative-work-page .work-discovery > header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 24px;
+  }
+
+  .creative-work-page .work-discovery h2 {
+    margin: 0;
+    font: 700 32px/1.1 Geist, sans-serif;
+    letter-spacing: -0.03em;
+  }
+
+  .creative-work-page .work-discovery header a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 14px;
+  }
+
+  .creative-work-page .work-discover-gallery, .creative-work-page .work-discover-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: start;
+  }
+
+  .creative-work-page .work-discover-row {
+    flex-wrap: nowrap;
+    width: 100%;
+  }
+
+  .creative-work-page .work-recommendation {
+    display: block;
+    flex: none;
+    max-width: 100%;
+    text-decoration: none;
+  }
+
+  .creative-work-page .work-recommendation img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .creative-work-page .work-recommendation span {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .creative-work-page .work-recommendation:hover span {
+    color: var(--accent);
+  }
+
+  .creative-work-page .work-enlargement {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    padding: 16px 24px;
+    margin: 0;
+    color: #f3f2ed;
+    background: #242424;
+    border: 0;
+  }
+
+  .creative-work-page .work-enlargement::backdrop {
+    background: #242424;
+  }
+
+  .creative-work-page .work-enlargement[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .creative-work-page .work-enlargement header, .creative-work-page .work-enlargement footer {
+    display: flex;
+    flex-shrink: 0;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .creative-work-page .work-enlargement button {
+    min-height: 44px;
+    padding: 8px;
+    font: 500 14px/1.4 Geist, sans-serif;
+    color: inherit;
+    cursor: pointer;
+    background: none;
+    border: 0;
+  }
+
+  .creative-work-page .work-enlargement button:disabled {
+    color: var(--muted);
+    cursor: default;
+  }
+
+  .creative-work-page .work-enlargement-stage {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+    overflow: auto;
+  }
+
+  .creative-work-page .work-enlargement-stage img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .creative-work-page .work-enlargement-stage[data-zoomed] {
+    align-items: start;
+    justify-content: start;
+  }
+
+  .creative-work-page .work-enlargement-stage[data-zoomed] img {
+    max-width: none;
+    max-height: none;
+  }
+
+
+
+  @media (width <= 1023px) {
+    .creative-work-page .work-primary-split {
+      grid-template: 'heading' auto 'art' auto 'copy' auto / minmax(0, 1fr);
+    }
+
+    .creative-work-page .work-primary-split.work-primary-no-copy {
+      grid-template: 'heading' auto 'art' auto / minmax(0, 1fr);
+    }
+
+    .creative-work-page .work-primary-art img {
+      max-height: 72dvh;
+    }
+  }
+
+  @media (width <= 767px) {
+    .creative-work-page .work-primary {
+      gap: 24px;
+    }
+
+    .creative-work-page h1 {
+      font-size: 32px;
+    }
+
+    .creative-work-page .work-enlargement {
+      padding-inline: 12px;
+    }
+  }
+</style>

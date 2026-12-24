@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="692" viewBox="0 0 760 365">
+<rect width="760" height="365" fill="#F3F2ED"/>
+<g font-family="Geist, Arial, sans-serif" fill="#242424">
+<text x="24" y="36" font-size="28" font-weight="700" fill="#242424" letter-spacing="-1">From research to design.</text>
+<path d="M24 57 H736" stroke="#242424" stroke-width="1.4" fill="none"/>
+<text x="64" y="84" font-size="11" font-weight="700" fill="#242424" letter-spacing="1.4">RESEARCH FINDING</text>
+<text x="425" y="84" font-size="11" font-weight="700" fill="#C74330" letter-spacing="1.4">DESIGN RESPONSE</text>
+<path d="M24 111 H736" stroke="#B9B8B1" stroke-width="1" fill="none"/>
+<text x="24" y="141" font-size="12" font-weight="700" fill="#C74330" >01</text>
+<text x="64" y="141" font-size="20" font-weight="400" fill="#242424" >Familiar email</text>
+<text x="64" y="164" font-size="20" font-weight="400" fill="#242424" >workflows</text>
+<path d="M369 127 V173" stroke="#C74330" stroke-width="3" fill="none"/>
+<text x="425" y="141" font-size="20" font-weight="700" fill="#242424" >An inbox-style</text>
+<text x="425" y="164" font-size="20" font-weight="700" fill="#242424" >workspace</text>
+<path d="M24 190 H736" stroke="#B9B8B1" stroke-width="1" fill="none"/>
+<text x="24" y="220" font-size="12" font-weight="700" fill="#C74330" >02</text>
+<text x="64" y="220" font-size="20" font-weight="400" fill="#242424" >Work across</text>
+<text x="64" y="243" font-size="20" font-weight="400" fill="#242424" >multiple tools</text>
+<path d="M369 206 V252" stroke="#C74330" stroke-width="3" fill="none"/>
+<text x="425" y="220" font-size="20" font-weight="700" fill="#242424" >Information alongside</text>
+<text x="425" y="243" font-size="20" font-weight="700" fill="#242424" >the report</text>
+<path d="M24 269 H736" stroke="#B9B8B1" stroke-width="1" fill="none"/>
+<text x="24" y="299" font-size="12" font-weight="700" fill="#C74330" >03</text>
+<text x="64" y="299" font-size="20" font-weight="400" fill="#242424" >Shared visibility and</text>
+<text x="64" y="322" font-size="20" font-weight="400" fill="#242424" >individual focus</text>
+<path d="M369 285 V331" stroke="#C74330" stroke-width="3" fill="none"/>
+<text x="425" y="299" font-size="20" font-weight="700" fill="#242424" >One queue with</text>
+<text x="425" y="322" font-size="20" font-weight="700" fill="#242424" >focused views</text>
+<path d="M24 348 H736" stroke="#242424" stroke-width="1.4" fill="none"/>
+</g></svg>

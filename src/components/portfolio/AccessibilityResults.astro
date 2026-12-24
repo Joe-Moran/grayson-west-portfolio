@@ -1,0 +1,99 @@
+---
+import EditorialSection from './EditorialSection.astro';
+const outcomes = [
+  { label: 'Internal evaluation', title: 'Encouraging feedback', text: 'Internal testing with our facilities manager provided encouraging feedback on the revised interactions.' },
+  { label: 'Design & engineering', title: 'More productive collaboration', text: 'Low-fidelity wireframes gave us a way to compare alternatives and discuss implementation constraints.' },
+];
+---
+<EditorialSection number="04" label="Results" id="results">
+  <div class="accessibility-results">
+    <h3>What the revised approach established.</h3>
+    <div class="evaluation-outcomes">
+      {outcomes.map((outcome, index) => <section aria-labelledby={`evaluation-outcome-${index}`}>
+        <p class="evaluation-label">{outcome.label}</p>
+        <h4 id={`evaluation-outcome-${index}`}>{outcome.title}</h4>
+        <p>{outcome.text}</p>
+      </section>)}
+    </div>
+    <section class="evaluation-scope" aria-labelledby="evaluation-scope-title">
+      <h4 id="evaluation-scope-title" class="evaluation-label">Scope of evaluation</h4>
+      <p>Development was later paused because of funding constraints. The project did not reach a broader release during my involvement, so the available feedback reflects internal evaluation rather than demonstrated outcomes for the wider user population.</p>
+    </section>
+  </div>
+</EditorialSection>
+
+<style>
+  .accessibility-results {
+    width: 100%;
+    max-width: 65ch;
+  }
+
+  .accessibility-results h3 {
+    margin: 0 0 24px;
+    font: 600 26px/1.2 Geist, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .evaluation-outcomes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-block: 24px;
+    border-block: 1px solid var(--rule);
+  }
+
+  .evaluation-outcomes > section + section {
+    padding-left: 24px;
+    border-left: 1px solid var(--rule);
+  }
+
+  .evaluation-outcomes > section:first-child {
+    padding-right: 24px;
+  }
+
+  .accessibility-results p {
+    margin: 0;
+    font: 400 17px/1.55 Geist, sans-serif;
+  }
+
+  .accessibility-results .evaluation-label {
+    margin: 0 0 16px;
+    font: 600 14px/1.4 Geist, sans-serif;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .evaluation-outcomes h4 {
+    margin: 0 0 12px;
+    font: 700 32px/1.1 Geist, sans-serif;
+    letter-spacing: -0.03em;
+  }
+
+  .evaluation-scope {
+    margin-top: 24px;
+    color: var(--muted);
+  }
+
+  .evaluation-scope .evaluation-label {
+    margin-bottom: 8px;
+    color: inherit;
+  }
+
+  @media (width <= 767px) {
+    .evaluation-outcomes {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .evaluation-outcomes > section + section {
+      padding-top: 24px;
+      padding-left: 0;
+      border-top: 1px solid var(--rule);
+      border-left: 0;
+    }
+
+    .evaluation-outcomes > section:first-child {
+      padding-right: 0;
+      padding-bottom: 24px;
+    }
+  }
+</style>
